@@ -33,7 +33,7 @@ export default function FoundationsPage() {
       <section className="container page-head">
         <h1 className="heading-2">Foundations</h1>
         <p className="page-lead body-8">
-          The tokens behind this site, under one theme: Warm Ivory. Use the theme button in the navigation bar to switch
+          The tokens behind this site, under one theme: UIT Teal. Use the theme button in the navigation bar to switch
           between light and dark. Every sample below is bound to its token, so it follows the change.
         </p>
       </section>

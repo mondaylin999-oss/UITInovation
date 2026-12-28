@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
 /**
- * Tailwind mirror of the Warm Ivory tokens in src/app/tokens.css.
+ * Tailwind mirror of the UIT Teal tokens in src/app/tokens.css.
  * Components read the CSS custom properties directly, so this file is
  * kept in sync for utility use inside src.
  */

@@ -77,7 +77,7 @@ export const semanticTokens: SemanticToken[] = [
   { group: "Text", name: "Text/Inverted", cssVar: "--color-text-inverted", light: "Grayscale/00", dark: "Grayscale/1000" },
   { group: "Text", name: "Text/On-Strong", cssVar: "--color-text-on-strong", light: "Grayscale/00", dark: "Grayscale/00" },
   { group: "Text", name: "Text/On-Strong-Muted", cssVar: "--color-text-on-strong-muted", light: "Grayscale/300", dark: "Grayscale/300" },
-  { group: "Text", name: "Text/On-Accent", cssVar: "--color-text-on-accent", light: "Grayscale/1000", dark: "Grayscale/1000" },
+  { group: "Text", name: "Text/On-Accent", cssVar: "--color-text-on-accent", light: "Grayscale/00", dark: "Grayscale/00" },
   { group: "Text", name: "Text/Error", cssVar: "--color-text-error", light: "Red/600", dark: "Red/300" },
   { group: "Text", name: "Text/Success", cssVar: "--color-text-success", light: "Green/700", dark: "Green/300" },
   { group: "Text", name: "Text/Info", cssVar: "--color-text-info", light: "Secondary/700", dark: "Secondary/300" },
@@ -98,8 +98,8 @@ export const semanticTokens: SemanticToken[] = [
 
   // Action
   { group: "Action", name: "Action/Primary", cssVar: "--color-action-primary", light: "Primary/500", dark: "Primary/500" },
-  { group: "Action", name: "Action/Primary-Hover", cssVar: "--color-action-primary-hover", light: "Primary/400", dark: "Primary/400" },
-  { group: "Action", name: "Action/Primary-Click", cssVar: "--color-action-primary-click", light: "Primary/300", dark: "Primary/300" },
+  { group: "Action", name: "Action/Primary-Hover", cssVar: "--color-action-primary-hover", light: "Primary/600", dark: "Primary/600" },
+  { group: "Action", name: "Action/Primary-Click", cssVar: "--color-action-primary-click", light: "Primary/700", dark: "Primary/700" },
   { group: "Action", name: "Action/Primary-Disabled", cssVar: "--color-action-primary-disabled", light: "Grayscale/200", dark: "Grayscale/700" },
   { group: "Action", name: "Action/Secondary", cssVar: "--color-action-secondary", light: "Grayscale/1000", dark: "Grayscale/00" },
   { group: "Action", name: "Action/Secondary-Hover", cssVar: "--color-action-secondary-hover", light: "Grayscale/900", dark: "Grayscale/100" },
@@ -124,7 +124,7 @@ export const semanticTokens: SemanticToken[] = [
   { group: "Icon", name: "Icon/Subtle", cssVar: "--color-icon-subtle", light: "Grayscale/500", dark: "Grayscale/400" },
   { group: "Icon", name: "Icon/Disabled", cssVar: "--color-icon-disabled", light: "Grayscale/300", dark: "Grayscale/700" },
   { group: "Icon", name: "Icon/On-Strong", cssVar: "--color-icon-on-strong", light: "Grayscale/00", dark: "Grayscale/00" },
-  { group: "Icon", name: "Icon/On-Accent", cssVar: "--color-icon-on-accent", light: "Grayscale/1000", dark: "Grayscale/1000" },
+  { group: "Icon", name: "Icon/On-Accent", cssVar: "--color-icon-on-accent", light: "Grayscale/00", dark: "Grayscale/00" },
   { group: "Icon", name: "Icon/Info", cssVar: "--color-icon-info", light: "Secondary/500", dark: "Secondary/300" },
   { group: "Icon", name: "Icon/Success", cssVar: "--color-icon-success", light: "Green/600", dark: "Green/300" },
 

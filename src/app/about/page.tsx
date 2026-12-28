@@ -66,8 +66,8 @@ export default function AboutPage() {
               How this site is built
             </h2>
             <p className="body-7">
-              The site uses one named theme, Warm Ivory. It has Poppins headings, Lora body text, and a light and dark
-              token set.{" "}
+              The site uses the UIT teal identity from the university logo. It has Poppins headings, Lora body text, and a
+              light and dark token set.{" "}
               <Link className="text-link" href="/foundations">
                 Open the foundations page
               </Link>{" "}

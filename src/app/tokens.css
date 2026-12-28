@@ -1,6 +1,6 @@
 /* ==========================================================================
    UIT Innovation design tokens
-   Theme: Warm Ivory (Anthropic brand palette)
+   Theme: UIT Teal, taken from the University of Information Technology logo
    1. Core Colors    raw palettes, no roles
    2. Color System   semantic aliases, Light on :root, Dark on [data-theme="dark"]
    3. Spacing        spacing/* tokens
@@ -12,67 +12,74 @@
 :root {
   color-scheme: light;
 
-  /* Core Colors / Primary: clay orange (Anthropic orange at 500) */
-  --color-primary-00: #fdf1ec;
-  --color-primary-100: #fbe1d6;
-  --color-primary-200: #f7c8b6;
-  --color-primary-300: #f0ab92;
-  --color-primary-400: #e5906f;
-  --color-primary-500: #d97757;
-  --color-primary-600: #c4623f;
-  --color-primary-700: #a34c2d;
-  --color-primary-800: #7d3a22;
-  --color-primary-900: #572819;
-  --color-primary-1000: #30160d;
+  /* Core Colors / Primary: UIT logo teal (#077D8A at 500) */
+  --color-primary-00: #e7f6f8;
+  --color-primary-100: #c5eaee;
+  --color-primary-200: #8fd4dc;
+  --color-primary-300: #52b8c3;
+  --color-primary-400: #1d97a6;
+  --color-primary-500: #077d8a;
+  --color-primary-600: #066773;
+  --color-primary-700: #05515b;
+  --color-primary-800: #043c44;
+  --color-primary-900: #03282d;
+  --color-primary-1000: #021518;
 
-  /* Core Colors / Secondary: sky blue (Anthropic blue at 500) */
-  --color-secondary-00: #f2f7fc;
-  --color-secondary-100: #e1eef9;
-  --color-secondary-200: #c7ddf2;
-  --color-secondary-300: #a5c6e6;
-  --color-secondary-400: #87b0da;
-  --color-secondary-500: #6a9bcc;
-  --color-secondary-600: #4f80b3;
-  --color-secondary-700: #3b6591;
-  --color-secondary-800: #2c4c6f;
-  --color-secondary-900: #1e344d;
-  --color-secondary-1000: #111d2b;
+  /* Core Colors / Secondary: deep academic navy */
+  --color-secondary-00: #eef3f8;
+  --color-secondary-100: #d5e2ee;
+  --color-secondary-200: #adc4d9;
+  --color-secondary-300: #7fa3c0;
+  --color-secondary-400: #5484a6;
+  --color-secondary-500: #2f678c;
+  --color-secondary-600: #245474;
+  --color-secondary-700: #1b415b;
+  --color-secondary-800: #143044;
+  --color-secondary-900: #0e2130;
+  --color-secondary-1000: #08141d;
 
-  /* Core Colors / Accent: sage green (Anthropic green at 500) */
-  --color-accent-00: #f4f6ef;
-  --color-accent-100: #e7ecdd;
-  --color-accent-200: #cfd9bc;
-  --color-accent-300: #b4c39a;
-  --color-accent-400: #96aa7b;
-  --color-accent-500: #788c5d;
-  --color-accent-600: #5e7146;
-  --color-accent-700: #475736;
-  --color-accent-800: #323d26;
-  --color-accent-900: #1f2618;
-  --color-accent-1000: #0f130c;
+  /* Core Colors / Accent: UIT logo silver */
+  --color-accent-00: #f7f8f8;
+  --color-accent-100: #eceeef;
+  --color-accent-200: #d8dcde;
+  --color-accent-300: #c0c6c9;
+  --color-accent-400: #a7afb3;
+  --color-accent-500: #8d979c;
+  --color-accent-600: #727c81;
+  --color-accent-700: #596266;
+  --color-accent-800: #41484b;
+  --color-accent-900: #2a2f31;
+  --color-accent-1000: #16191a;
 
-  /* Core Colors / Grayscale: warm gray built on Anthropic ink and ivory */
-  --color-grayscale-00: #faf9f5;
-  --color-grayscale-50: #f4f2ec;
-  --color-grayscale-100: #e8e6dc;
-  --color-grayscale-200: #d6d3c8;
-  --color-grayscale-300: #b0aea5;
-  --color-grayscale-400: #8c8a81;
-  --color-grayscale-500: #6f6d66;
-  --color-grayscale-600: #55534e;
-  --color-grayscale-700: #3b3a36;
-  --color-grayscale-800: #272727;
-  --color-grayscale-850: #313131;
-  --color-grayscale-900: #1f1f1f;
-  --color-grayscale-950: #181818;
-  --color-grayscale-1000: #141413;
+  /* Core Colors / Grayscale: cool gray built on UIT ink and ice */
+  --color-grayscale-00: #f4f8f8;
+  --color-grayscale-50: #e8eef0;
+  --color-grayscale-100: #d5e0e3;
+  --color-grayscale-200: #b7c6cb;
+  --color-grayscale-300: #8fa3aa;
+  --color-grayscale-400: #6d848c;
+  --color-grayscale-500: #547078;
+  --color-grayscale-600: #3f585f;
+  --color-grayscale-700: #2c4148;
+  --color-grayscale-800: #1c2e34;
+  --color-grayscale-850: #24383f;
+  --color-grayscale-900: #14242a;
+  --color-grayscale-950: #0e1a1f;
+  --color-grayscale-1000: #0a1418;
 
   /* Core Colors / Grayscale-Alpha: transparent tones for overlays and soft borders */
-  --color-grayscale-alpha-700-16: rgba(59, 58, 54, 0.16);
-  --color-grayscale-alpha-700-32: rgba(59, 58, 54, 0.32);
-  --color-grayscale-alpha-700-48: rgba(59, 58, 54, 0.48);
-  --color-grayscale-alpha-700-64: rgba(59, 58, 54, 0.64);
-  --color-grayscale-alpha-700-80: rgba(59, 58, 54, 0.8);
+  --color-grayscale-alpha-700-16: rgba(44, 65, 72, 0.16);
+  --color-grayscale-alpha-700-32: rgba(44, 65, 72, 0.32);
+  --color-grayscale-alpha-700-48: rgba(44, 65, 72, 0.48);
+  --color-grayscale-alpha-700-64: rgba(44, 65, 72, 0.64);
+  --color-grayscale-alpha-700-80: rgba(44, 65, 72, 0.8);
+
+  /* Glass and hero overlays */
+  --glass-blur: 18px;
+  --glass-bg: color-mix(in srgb, var(--color-grayscale-00) 62%, transparent);
+  --glass-border: color-mix(in srgb, var(--color-primary-500) 22%, transparent);
+  --hero-ink: #f4f8f8;
+  --hero-muted: rgba(244, 248, 248, 0.78);
 
   /* Core Colors / Red: error */
   --color-red-00: #fcf3f0;
@@ -176,7 +183,7 @@
   --color-text-inverted: var(--color-grayscale-00);
   --color-text-on-strong: var(--color-grayscale-00);
   --color-text-on-strong-muted: var(--color-grayscale-300);
-  --color-text-on-accent: var(--color-grayscale-1000);
+  --color-text-on-accent: var(--color-grayscale-00);
   --color-text-error: var(--color-red-600);
   --color-text-success: var(--color-green-700);
   --color-text-info: var(--color-secondary-700);
@@ -197,8 +204,8 @@
 
   /* Action */
   --color-action-primary: var(--color-primary-500);
-  --color-action-primary-hover: var(--color-primary-400);
-  --color-action-primary-click: var(--color-primary-300);
+  --color-action-primary-hover: var(--color-primary-600);
+  --color-action-primary-click: var(--color-primary-700);
   --color-action-primary-disabled: var(--color-grayscale-200);
   --color-action-secondary: var(--color-grayscale-1000);
   --color-action-secondary-hover: var(--color-grayscale-900);
@@ -223,7 +230,7 @@
   --color-icon-subtle: var(--color-grayscale-500);
   --color-icon-disabled: var(--color-grayscale-300);
   --color-icon-on-strong: var(--color-grayscale-00);
-  --color-icon-on-accent: var(--color-grayscale-1000);
+  --color-icon-on-accent: var(--color-grayscale-00);
   --color-icon-info: var(--color-secondary-500);
   --color-icon-success: var(--color-green-600);
 
@@ -238,6 +245,8 @@
 /* Color System / Dark mode */
 [data-theme="dark"] {
   color-scheme: dark;
+  --glass-bg: color-mix(in srgb, var(--color-grayscale-900) 58%, transparent);
+  --glass-border: color-mix(in srgb, var(--color-primary-300) 28%, transparent);
 
   /* Surface */
   --color-surface-primary: var(--color-grayscale-950);
@@ -260,7 +269,7 @@
   --color-text-inverted: var(--color-grayscale-1000);
   --color-text-on-strong: var(--color-grayscale-00);
   --color-text-on-strong-muted: var(--color-grayscale-300);
-  --color-text-on-accent: var(--color-grayscale-1000);
+  --color-text-on-accent: var(--color-grayscale-00);
   --color-text-error: var(--color-red-300);
   --color-text-success: var(--color-green-300);
   --color-text-info: var(--color-secondary-300);
@@ -281,8 +290,8 @@
 
   /* Action */
   --color-action-primary: var(--color-primary-500);
-  --color-action-primary-hover: var(--color-primary-400);
-  --color-action-primary-click: var(--color-primary-300);
+  --color-action-primary-hover: var(--color-primary-600);
+  --color-action-primary-click: var(--color-primary-700);
   --color-action-primary-disabled: var(--color-grayscale-700);
   --color-action-secondary: var(--color-grayscale-00);
   --color-action-secondary-hover: var(--color-grayscale-100);
@@ -307,7 +316,7 @@
   --color-icon-subtle: var(--color-grayscale-400);
   --color-icon-disabled: var(--color-grayscale-700);
   --color-icon-on-strong: var(--color-grayscale-00);
-  --color-icon-on-accent: var(--color-grayscale-1000);
+  --color-icon-on-accent: var(--color-grayscale-00);
   --color-icon-info: var(--color-secondary-300);
   --color-icon-success: var(--color-green-300);
 

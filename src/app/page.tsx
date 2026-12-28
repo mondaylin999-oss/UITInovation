@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { FaqList } from "@/components/FaqList";
 import { GroundTrack } from "@/components/GroundTrack";
+import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { ProjectGrid } from "@/components/ProjectGrid";
 import { Reveal } from "@/components/Reveal";
 import { TaglineReveal } from "@/components/TaglineReveal";
@@ -13,8 +14,10 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd()) }} />
 
       <section className="hero" aria-labelledby="hero-title">
+        <HeroBackdrop />
         <div className="container hero-grid">
           <div className="hero-copy">
+            <p className="hero-kicker caption-1">University of Information Technology · Yangon</p>
             <h1 className="heading-1 hero-title" id="hero-title">
               <span className="hero-line">Four student tools</span>
               <span className="hero-line">for Earth and orbit</span>
@@ -33,6 +36,7 @@ export default function HomePage() {
               ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. No account is
               needed, and every live website opens in a new tab.
             </p>
+            <p className="hero-credit caption-5">Earth at night imagery: NASA Scientific Visualization Studio</p>
           </div>
           <GroundTrack />
         </div>

@@ -1,6 +1,6 @@
 export function GroundTrack() {
   return (
-    <figure className="track-panel">
+    <figure className="track-panel glass-card">
       <div className="track-head">
         <span className="caption-4 mono text-muted-on-strong">Ground track</span>
         <span className="caption-4 mono text-muted-on-strong">Yangon, Myanmar</span>
@@ -16,6 +16,9 @@ export function GroundTrack() {
         <path className="track-lat" d="M 50 252 Q 240 188 430 252" strokeWidth="1" />
         <ellipse className="track-orbit" cx="240" cy="176" rx="208" ry="74" transform="rotate(-15 240 176)" strokeWidth="1.25" />
         <path className="track-path" d="M 28 300 C 120 272 150 160 252 128 S 412 100 456 56" />
+        <circle className="track-sat" r="5">
+          <animateMotion dur="14s" repeatCount="indefinite" path="M 28 300 C 120 272 150 160 252 128 S 412 100 456 56" />
+        </circle>
         <g>
           <circle className="track-pin-ring" cx="252" cy="128" r="10" strokeWidth="1.25" />
           <circle className="track-pin-dot" cx="252" cy="128" r="4" />

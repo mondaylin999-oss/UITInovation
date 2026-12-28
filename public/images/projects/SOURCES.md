@@ -4,3 +4,4 @@
 - `chainsa/chainsa-logo.png` is the ChainSa brand icon from the ChainSa project files.
 - Other cover and logo SVGs are showcase identity graphics created for this directory. They are not screenshots of the live project websites and can be replaced with official project images.
 - Current project slugs: `chainsa`, `moonbound`, `anyar`, `lunaspis`.
+- Hero video `public/media/earth-night.mp4` and poster `public/images/hero/earth-night.jpg` are NASA Scientific Visualization Studio media: Rotating Earth at Night, visualization 30082. NASA media is generally not subject to copyright in the United States. Credit: NASA/GSFC Scientific Visualization Studio.

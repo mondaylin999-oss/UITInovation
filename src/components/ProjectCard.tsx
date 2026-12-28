@@ -5,7 +5,7 @@ import type { Project } from "@/data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="mission" aria-labelledby={`project-${project.slug}`}>
+    <article className="mission glass-card" aria-labelledby={`project-${project.slug}`}>
       <div className="mission-media">
         <Image src={project.coverImage} alt={`Cover art for ${project.title}`} width={800} height={500} />
       </div>
