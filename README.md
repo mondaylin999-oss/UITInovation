@@ -17,14 +17,15 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Update project information
 
-Project records live in `src/data/projects.ts`. Edit that file to change titles, awards, descriptions, technologies, images, live demo URLs, and GitHub URLs. The pages read from this file.
+Project records live in `src/data/projects.ts`. Edit that file to change titles, awards, descriptions, technologies, screenshots, demo videos, team details, timelines, images, live demo URLs, and GitHub URLs. The pages read from this file.
 
 Replace a live website by setting `liveDemoUrl` to the exact project URL. Leave it as `null` until the real URL is confirmed.
 
 ## Replace images
 
 - University logo: `public/images/uit-logo.png`
-- Project covers and logos: `public/images/projects/<slug>/`
+- Project covers, logos, and live screenshots: `public/images/projects/<slug>/`
+- Project walkthrough videos: `public/media/demos/`
 
 The current university logo was taken from the official UIT website so it can be replaced with a local official file at any time.
 

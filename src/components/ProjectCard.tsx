@@ -7,7 +7,7 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="mission glass-card" aria-labelledby={`project-${project.slug}`}>
       <div className="mission-media">
-        <Image src={project.coverImage} alt={`Cover art for ${project.title}`} width={800} height={500} />
+        <Image src={project.coverImage} alt={`Live screenshot of ${project.title}`} width={1440} height={900} />
       </div>
       <div className="mission-body">
         <p className="mission-award caption-1">{project.award}</p>
