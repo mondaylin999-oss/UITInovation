@@ -4,7 +4,7 @@ Official showcase website for award-winning NASA Space Apps Challenge projects f
 
 This site is a central directory. It does not rebuild the individual project websites.
 
-The visual system uses the UIT logo teal, a light and dark theme, glass cards, and a NASA Earth-at-night hero. Press Ctrl+K or Command+K to search pages and projects.
+The visual system uses the UIT logo teal, a light and dark theme, glass cards, and a NASA Earth-at-night hero. Visitors can switch English and Myanmar, and press Ctrl+K or Command+K to search pages and projects. Myanmar text uses the SIL Open Font License Noto Sans Myanmar files in `src/fonts`.
 
 ## Run locally
 

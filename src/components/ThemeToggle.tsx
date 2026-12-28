@@ -2,10 +2,12 @@
 
 import { Moon, Sun } from "@phosphor-icons/react/dist/ssr";
 import { useEffect, useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 type Theme = "light" | "dark";
 
 export function ThemeToggle() {
+  const { t } = useLanguage();
   const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
@@ -24,7 +26,7 @@ export function ThemeToggle() {
     setTheme(next);
   }
 
-  const label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+  const label = theme === "dark" ? t("switchToLight") : t("switchToDark");
 
   return (
     <button type="button" className="icon-button theme-toggle" onClick={toggleTheme} aria-label={label} title={label}>

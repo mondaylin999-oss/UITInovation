@@ -12,7 +12,7 @@ export const faqs: Faq[] = [
   {
     question: "Who built these projects?",
     answer:
-      "Student teams from the University of Information Technology in Yangon built all four. Mission: Moonbound comes from Team Star Devs, and Lunaspis comes from Team INTERFELLAS. ChainSa and Anyar do not list a team name on this site.",
+      "Student teams from the University of Information Technology in Yangon built all four. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, and Lunaspis comes from Team INTERFELLAS. Anyar does not list a team name on this site.",
   },
   {
     question: "Which projects won awards?",

@@ -6,7 +6,8 @@ import { GroundTrack } from "@/components/GroundTrack";
 import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { ProjectGrid } from "@/components/ProjectGrid";
 import { Reveal } from "@/components/Reveal";
-import { TaglineReveal } from "@/components/TaglineReveal";
+import { T } from "@/components/T";
+import { TaglineSection } from "@/components/TaglineSection";
 import { faqJsonLd } from "@/lib/faq";
 
 export default function HomePage() {
@@ -18,26 +19,32 @@ export default function HomePage() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <p className="hero-kicker caption-1">University of Information Technology · Yangon</p>
+            <p className="hero-kicker caption-1">
+              <T k="homeKicker" />
+            </p>
             <h1 className="heading-1 hero-title" id="hero-title">
-              <span className="hero-line">Four student tools</span>
-              <span className="hero-line">for Earth and orbit</span>
+              <span className="hero-line">
+                <T k="homeTitle1" />
+              </span>
+              <span className="hero-line">
+                <T k="homeTitle2" />
+              </span>
             </h1>
             <p className="hero-sub body-8">
-              Teams from the University of Information Technology built them for the NASA Space Apps Challenge. Open
-              each project and try its live website.
+              <T k="homeLead" />
             </p>
             <div className="hero-actions">
               <Link className="button button--primary button-md" href="/projects">
-                See the projects
+                <T k="seeProjects" />
                 <ArrowRight size={16} weight="regular" aria-hidden="true" />
               </Link>
             </div>
             <p className="hero-proof body-6">
-              ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. No account is
-              needed, and every live website opens in a new tab.
+              <T k="homeProof" />
             </p>
-            <p className="hero-credit caption-5">Earth at night imagery: NASA Scientific Visualization Studio</p>
+            <p className="hero-credit caption-5">
+              <T k="homeCredit" />
+            </p>
           </div>
           <GroundTrack />
         </div>
@@ -45,7 +52,7 @@ export default function HomePage() {
 
       <section className="tagline-section" aria-label="Showcase tagline">
         <div className="container">
-          <TaglineReveal lines={["They turned open data", "into four working tools."]} />
+          <TaglineSection />
         </div>
       </section>
 
@@ -56,11 +63,10 @@ export default function HomePage() {
           <Reveal>
             <div className="section-head">
               <h2 className="heading-2" id="projects-title">
-                What you can try
+                <T k="tryTitle" />
               </h2>
               <p className="body-7">
-                Four projects from UIT teams. Each project page gives the award, the goal, and the link to the live
-                website.
+                <T k="tryLead" />
               </p>
             </div>
             <ProjectGrid />
@@ -72,31 +78,45 @@ export default function HomePage() {
         <div className="container band-grid">
           <Reveal className="band-intro">
             <h2 className="heading-2 text-on-strong" id="how-title">
-              From this page to the team&apos;s website
+              <T k="howTitle" />
             </h2>
-            <p className="body-7">The showcase is a directory. Each team still builds and runs its own project.</p>
+            <p className="body-7">
+              <T k="howLead" />
+            </p>
           </Reveal>
           <Reveal>
             <ol className="steps">
               <li>
                 <span className="step-no caption-4 mono">01</span>
                 <div>
-                  <h3 className="title-2">Open a project</h3>
-                  <p className="body-3">Read the award, the goal, the main features, and the tools the team used.</p>
+                  <h3 className="title-2">
+                    <T k="step1Title" />
+                  </h3>
+                  <p className="body-3">
+                    <T k="step1Body" />
+                  </p>
                 </div>
               </li>
               <li>
                 <span className="step-no caption-4 mono">02</span>
                 <div>
-                  <h3 className="title-2">Read the project file</h3>
-                  <p className="body-3">Team, tools, and source code, where the team shared them.</p>
+                  <h3 className="title-2">
+                    <T k="step2Title" />
+                  </h3>
+                  <p className="body-3">
+                    <T k="step2Body" />
+                  </p>
                 </div>
               </li>
               <li>
                 <span className="step-no caption-4 mono">03</span>
                 <div>
-                  <h3 className="title-2">Open the live site</h3>
-                  <p className="body-3">The live link opens the team&apos;s own website in a new tab.</p>
+                  <h3 className="title-2">
+                    <T k="step3Title" />
+                  </h3>
+                  <p className="body-3">
+                    <T k="step3Body" />
+                  </p>
                 </div>
               </li>
             </ol>
@@ -108,9 +128,11 @@ export default function HomePage() {
         <div className="container faq-grid">
           <Reveal className="faq-intro">
             <h2 className="heading-2" id="faq-title">
-              Questions people ask
+              <T k="faqTitle" />
             </h2>
-            <p className="body-7">Short answers about the teams, the awards, and the live websites.</p>
+            <p className="body-7">
+              <T k="faqLead" />
+            </p>
           </Reveal>
           <Reveal>
             <FaqList />
@@ -122,14 +144,18 @@ export default function HomePage() {
         <div className="container">
           <Reveal className="final-cta-inner">
             <h2 className="heading-2" id="cta-title">
-              Start with one of the four projects
+              <T k="ctaTitle" />
             </h2>
-            <p className="body-7">Read the project file, then open the team&apos;s live website.</p>
+            <p className="body-7">
+              <T k="ctaLead" />
+            </p>
             <Link className="button button--primary button-md" href="/projects">
-              See the projects
+              <T k="seeProjects" />
               <ArrowRight size={16} weight="regular" aria-hidden="true" />
             </Link>
-            <p className="final-cta-note body-6">No account needed. Every live site opens in a new tab.</p>
+            <p className="final-cta-note body-6">
+              <T k="ctaNote" />
+            </p>
           </Reveal>
         </div>
       </section>

@@ -1,18 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
+import type { MessageKey } from "@/lib/i18n";
 
-const sections = [
-  { id: "overview", label: "Overview" },
-  { id: "story", label: "Problem" },
-  { id: "gallery", label: "Gallery" },
-  { id: "demo", label: "Demo" },
-  { id: "timeline", label: "Timeline" },
-  { id: "team", label: "Team" },
-  { id: "tools", label: "Tools" },
+const sections: { id: string; key: MessageKey }[] = [
+  { id: "overview", key: "overview" },
+  { id: "story", key: "problem" },
+  { id: "gallery", key: "gallery" },
+  { id: "demo", key: "demoShort" },
+  { id: "timeline", key: "timeline" },
+  { id: "team", key: "team" },
+  { id: "tools", key: "tools" },
 ];
 
 export function SectionNav() {
+  const { t } = useLanguage();
   const [active, setActive] = useState(sections[0].id);
 
   useEffect(() => {
@@ -35,7 +38,7 @@ export function SectionNav() {
   }, []);
 
   return (
-    <nav className="section-nav" aria-label="Project sections">
+    <nav className="section-nav" aria-label={t("sections")}>
       <ul>
         {sections.map((section) => (
           <li key={section.id}>
@@ -53,7 +56,7 @@ export function SectionNav() {
                 setActive(section.id);
               }}
             >
-              {section.label}
+              {t(section.key)}
             </a>
           </li>
         ))}

@@ -2,8 +2,10 @@
 
 import { ArrowUp } from "@phosphor-icons/react/dist/ssr";
 import { useEffect, useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 export function BackToTop() {
+  const { t } = useLanguage();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -30,7 +32,7 @@ export function BackToTop() {
     <button
       className="back-to-top icon-button"
       type="button"
-      aria-label="Back to top"
+      aria-label={t("backToTop")}
       onClick={() => {
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });

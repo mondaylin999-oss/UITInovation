@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { MagnifyingGlass, X } from "@phosphor-icons/react/dist/ssr";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
 import { projects } from "@/data/projects";
-import { navLinks, secondaryLinks } from "@/lib/site";
+import { localizeProject } from "@/lib/project-copy";
 
 type SearchItem = {
   href: string;
@@ -14,44 +15,49 @@ type SearchItem = {
   haystack: string;
 };
 
-const pages: SearchItem[] = [...navLinks, ...secondaryLinks].map((link) => ({
-  href: link.href,
-  title: link.label,
-  detail: "Showcase page",
-  haystack: `${link.label} ${link.href}`.toLowerCase(),
-}));
-
-const projectItems: SearchItem[] = projects.map((project) => ({
-  href: `/projects/${project.slug}`,
-  title: project.title,
-  detail: project.award,
-  haystack: [
-    project.title,
-    project.tagline,
-    project.award,
-    project.teamName ?? "",
-    project.shortDescription,
-    ...project.technologies,
-  ]
-    .join(" ")
-    .toLowerCase(),
-}));
-
-const catalog = [...pages, ...projectItems];
-
 export function SearchDialog() {
   const router = useRouter();
+  const { t, lang } = useLanguage();
   const titleId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
+
+  const catalog = useMemo<SearchItem[]>(() => {
+    const pages: SearchItem[] = [
+      { href: "/", title: t("home"), detail: t("searchShowcase"), haystack: `${t("home")} home /` },
+      { href: "/projects", title: t("projects"), detail: t("searchShowcase"), haystack: `${t("projects")} projects` },
+      { href: "/about", title: t("about"), detail: t("searchShowcase"), haystack: `${t("about")} about` },
+      { href: "/foundations", title: t("foundations"), detail: t("searchShowcase"), haystack: `${t("foundations")} foundations` },
+    ];
+    const projectItems = projects.map((project) => {
+      const localized = localizeProject(project, lang);
+      return {
+        href: `/projects/${project.slug}`,
+        title: project.title,
+        detail: localized.award,
+        haystack: [
+          project.title,
+          localized.tagline,
+          localized.award,
+          project.teamName ?? "",
+          localized.shortDescription,
+          ...project.technologies,
+        ]
+          .join(" ")
+          .toLowerCase(),
+      };
+    });
+    return [...pages, ...projectItems];
+  }, [lang, t]);
 
   const results = useMemo(() => {
     const needle = query.trim().toLowerCase();
     if (!needle) return catalog;
     return catalog.filter((item) => item.haystack.includes(needle));
-  }, [query]);
+  }, [catalog, query]);
 
   useEffect(() => {
     const openSearch = () => setOpen(true);
@@ -88,6 +94,19 @@ export function SearchDialog() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setOpen(false);
+        return;
+      }
+      if (event.key !== "Tab" || !dialogRef.current) return;
+      const focusable = [...dialogRef.current.querySelectorAll<HTMLElement>("a, button, input")];
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -115,6 +134,7 @@ export function SearchDialog() {
   return (
     <div className="search-overlay" role="presentation" onClick={() => setOpen(false)}>
       <div
+        ref={dialogRef}
         className="search-dialog"
         role="dialog"
         aria-modal="true"
@@ -123,15 +143,15 @@ export function SearchDialog() {
       >
         <div className="search-dialog-bar">
           <p className="title-3" id={titleId}>
-            Search the showcase
+            {t("searchShowcase")}
           </p>
-          <button className="icon-button" type="button" aria-label="Close search" onClick={() => setOpen(false)}>
+          <button className="icon-button" type="button" aria-label={t("closeSearch")} onClick={() => setOpen(false)}>
             <X size={20} weight="regular" aria-hidden="true" />
           </button>
         </div>
         <label className="search-field">
           <MagnifyingGlass size={18} weight="regular" aria-hidden="true" />
-          <span className="sr-only">Search projects and pages</span>
+          <span className="sr-only">{t("searchPlaceholder")}</span>
           <input
             ref={inputRef}
             value={query}
@@ -150,16 +170,22 @@ export function SearchDialog() {
                 go(results[active].href);
               }
             }}
-            placeholder="Search projects, awards, and tools"
+            placeholder={t("searchPlaceholder")}
             autoComplete="off"
           />
           <kbd className="caption-5">Esc</kbd>
         </label>
-        <ul className="search-results" role="listbox" aria-label="Search results">
-          {results.length === 0 ? (
-            <li className="body-7">No matching pages or projects.</li>
-          ) : (
-            results.map((item, index) => (
+        {results.length === 0 ? (
+          <div className="empty-state">
+            <p className="title-2">{t("searchEmptyTitle")}</p>
+            <p className="body-7">{t("searchEmptyBody")}</p>
+            <Link className="button button--primary button-md" href="/projects" onClick={() => setOpen(false)}>
+              {t("browseProjects")}
+            </Link>
+          </div>
+        ) : (
+          <ul className="search-results" role="listbox" aria-label={t("searchShowcase")}>
+            {results.map((item, index) => (
               <li key={item.href}>
                 <Link
                   className={`search-result${index === active ? " is-active" : ""}`}
@@ -173,9 +199,9 @@ export function SearchDialog() {
                   <span className="caption-1 text-tertiary">{item.detail}</span>
                 </Link>
               </li>
-            ))
-          )}
-        </ul>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );

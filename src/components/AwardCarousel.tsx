@@ -1,17 +1,20 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Trophy } from "@phosphor-icons/react/dist/ssr";
 import { useEffect, useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
+import { MediaImage } from "@/components/MediaImage";
 import { getAwardProjects } from "@/data/projects";
+import { localizeProject } from "@/lib/project-copy";
 
 const awards = getAwardProjects();
 
 export function AwardCarousel() {
+  const { lang, t } = useLanguage();
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
-  const current = awards[index];
+  const current = awards[index] ? localizeProject(awards[index], lang) : null;
 
   useEffect(() => {
     if (paused || awards.length < 2) return;
@@ -35,9 +38,9 @@ export function AwardCarousel() {
       <div className="container">
         <div className="section-head">
           <h2 className="heading-2" id="award-carousel-title">
-            Award-winning entries
+            {t("awardsTitle")}
           </h2>
-          <p className="body-7">Browse the Yangon awards confirmed in public sources, then open the project page.</p>
+          <p className="body-7">{t("awardsLead")}</p>
         </div>
 
         <div
@@ -55,9 +58,9 @@ export function AwardCarousel() {
           }}
         >
           <div className="award-carousel-media">
-            <Image
+            <MediaImage
               src={current.coverImage}
-              alt={`Live screenshot of ${current.title}`}
+              alt={t("screenshotOf", { title: current.title })}
               width={1440}
               height={900}
             />
@@ -74,14 +77,14 @@ export function AwardCarousel() {
             </h3>
             <p className="body-7">{current.achievement.detail}</p>
             <p className="caption-1 text-tertiary">
-              {current.teamName ? `Team ${current.teamName} · ` : ""}
+              {current.teamName ? `${t("teamPrefix")} ${current.teamName} · ` : ""}
               {current.achievement.date}
             </p>
             <div className="award-carousel-controls">
-              <button className="icon-button" type="button" aria-label="Previous award" onClick={() => move(-1)}>
+              <button className="icon-button" type="button" aria-label={t("previousAward")} onClick={() => move(-1)}>
                 <ArrowLeft size={18} weight="regular" aria-hidden="true" />
               </button>
-              <div className="award-carousel-dots" role="tablist" aria-label="Award slides">
+              <div className="award-carousel-dots" role="tablist" aria-label={t("awardSlides")}>
                 {awards.map((project, slide) => (
                   <button
                     key={project.slug}
@@ -97,7 +100,7 @@ export function AwardCarousel() {
                   />
                 ))}
               </div>
-              <button className="icon-button" type="button" aria-label="Next award" onClick={() => move(1)}>
+              <button className="icon-button" type="button" aria-label={t("nextAward")} onClick={() => move(1)}>
                 <ArrowRight size={18} weight="regular" aria-hidden="true" />
               </button>
             </div>

@@ -79,7 +79,7 @@
   --glass-bg: color-mix(in srgb, var(--color-grayscale-00) 62%, transparent);
   --glass-border: color-mix(in srgb, var(--color-primary-500) 22%, transparent);
   --hero-ink: #f4f8f8;
-  --hero-muted: rgba(244, 248, 248, 0.78);
+  --hero-muted: rgba(244, 248, 248, 0.92);
 
   /* Core Colors / Red: error */
   --color-red-00: #fcf3f0;
@@ -179,7 +179,7 @@
   /* Text */
   --color-text-primary: var(--color-grayscale-1000);
   --color-text-secondary: var(--color-grayscale-700);
-  --color-text-tertiary: var(--color-grayscale-600);
+  --color-text-tertiary: var(--color-grayscale-700);
   --color-text-inverted: var(--color-grayscale-00);
   --color-text-on-strong: var(--color-grayscale-00);
   --color-text-on-strong-muted: var(--color-grayscale-300);
@@ -264,8 +264,8 @@
 
   /* Text */
   --color-text-primary: var(--color-grayscale-00);
-  --color-text-secondary: var(--color-grayscale-300);
-  --color-text-tertiary: var(--color-grayscale-400);
+  --color-text-secondary: var(--color-grayscale-200);
+  --color-text-tertiary: var(--color-grayscale-300);
   --color-text-inverted: var(--color-grayscale-1000);
   --color-text-on-strong: var(--color-grayscale-00);
   --color-text-on-strong-muted: var(--color-grayscale-300);
@@ -281,7 +281,7 @@
   --color-border-primary: var(--color-grayscale-700);
   --color-border-secondary: var(--color-grayscale-800);
   --color-border-strong: var(--color-grayscale-500);
-  --color-border-focus: var(--color-primary-500);
+  --color-border-focus: var(--color-primary-300);
   --color-border-on-strong: var(--color-grayscale-700);
   --color-border-error: var(--color-red-300);
   --color-border-success: var(--color-green-300);
@@ -313,7 +313,7 @@
   /* Icon */
   --color-icon-default: var(--color-grayscale-00);
   --color-icon-secondary: var(--color-grayscale-300);
-  --color-icon-subtle: var(--color-grayscale-400);
+  --color-icon-subtle: var(--color-grayscale-300);
   --color-icon-disabled: var(--color-grayscale-700);
   --color-icon-on-strong: var(--color-grayscale-00);
   --color-icon-on-accent: var(--color-grayscale-00);
@@ -487,20 +487,20 @@
 }
 
 .body-6 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 26px;
   font-weight: 400;
 }
 
 .body-7 {
   font-size: 18px;
-  line-height: 28px;
+  line-height: 30px;
   font-weight: 400;
 }
 
 .body-8 {
   font-size: 20px;
-  line-height: 28px;
+  line-height: 32px;
   font-weight: 400;
 }
 
@@ -543,32 +543,32 @@
 }
 
 .caption-1 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 500;
 }
 
 .caption-2 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 400;
 }
 
 .caption-3 {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: 14px;
+  line-height: 20px;
   font-weight: 600;
 }
 
 .caption-4 {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: 14px;
+  line-height: 20px;
   font-weight: 500;
 }
 
 .caption-5 {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: 14px;
+  line-height: 20px;
   font-weight: 400;
 }
 

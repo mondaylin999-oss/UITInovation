@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useLanguage } from "@/components/LanguageProvider";
 import { isNavActive } from "@/lib/nav";
 import { navLinks, secondaryLinks, site } from "@/lib/site";
 
@@ -10,6 +11,7 @@ const exploreLinks = [...navLinks, ...secondaryLinks];
 
 export function Footer() {
   const pathname = usePathname();
+  const { t } = useLanguage();
 
   return (
     <footer className="site-footer">
@@ -20,16 +22,14 @@ export function Footer() {
               <Image src={site.logo} alt="University of Information Technology logo" width={40} height={40} />
               <strong className="title-1 text-on-strong">UIT Innovation</strong>
             </div>
-            <p className="body-6">
-              NASA Space Apps Challenge projects from the University of Information Technology, Yangon, including the
-              teams that received awards.
-            </p>
+            <p className="body-6">{t("footerBlurb")}</p>
           </div>
 
-          <nav className="footer-col" aria-label="Explore">
-            <h2 className="title-4 text-muted-on-strong">Explore</h2>
+          <nav className="footer-col" aria-label={t("explore")}>
+            <h2 className="title-4 text-muted-on-strong">{t("explore")}</h2>
             {exploreLinks.map((link) => {
               const active = isNavActive(link.href, pathname);
+              const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
               return (
                 <Link
                   key={link.href}
@@ -37,14 +37,14 @@ export function Footer() {
                   className={`title-3${active ? " is-active" : ""}`}
                   aria-current={active ? "page" : undefined}
                 >
-                  {link.label}
+                  {label}
                 </Link>
               );
             })}
           </nav>
 
           <div className="footer-col">
-            <h2 className="title-4 text-muted-on-strong">University</h2>
+            <h2 className="title-4 text-muted-on-strong">{t("university")}</h2>
             <a className="title-3" href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
               uit.edu.mm
             </a>

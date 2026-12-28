@@ -5,6 +5,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { List, MagnifyingGlass, X } from "@phosphor-icons/react/dist/ssr";
 import { useEffect, useRef, useState } from "react";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useLanguage } from "@/components/LanguageProvider";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { isNavActive } from "@/lib/nav";
 import { navLinks, secondaryLinks, site } from "@/lib/site";
@@ -13,6 +15,7 @@ const links = [...navLinks, ...secondaryLinks];
 
 export function Header() {
   const pathname = usePathname();
+  const { t } = useLanguage();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -95,13 +98,14 @@ export function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`} style={{ viewTransitionName: "site-header" }}>
       <div className="nav-pill">
-        <Link href="/" className="brand" aria-label={`${site.name} home`} onClick={() => setOpen(false)}>
+        <Link href="/" className="brand" aria-label={t("uitHome")} onClick={() => setOpen(false)}>
           <Image src={site.logo} alt="" width={32} height={32} className="brand-logo" priority />
           <span className="brand-name title-3">UIT Innovation</span>
         </Link>
-        <nav className="nav-desktop" aria-label="Primary">
+        <nav className="nav-desktop" aria-label={t("primaryNav")}>
           {links.map((link) => {
             const active = isNavActive(link.href, pathname);
+            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
             return (
               <Link
                 key={link.href}
@@ -109,7 +113,7 @@ export function Header() {
                 className={`nav-link title-4${active ? " is-active" : ""}`}
                 aria-current={active ? "page" : undefined}
               >
-                {link.label}
+                {label}
               </Link>
             );
           })}
@@ -118,13 +122,14 @@ export function Header() {
           <button
             className="search-trigger"
             type="button"
-            aria-label="Search the showcase"
+            aria-label={t("searchShowcase")}
             onClick={() => window.dispatchEvent(new Event("uit-open-search"))}
           >
             <MagnifyingGlass size={18} weight="regular" aria-hidden="true" />
-            <span className="search-trigger-label caption-1">Search</span>
+            <span className="search-trigger-label caption-1">{t("search")}</span>
             <kbd className="caption-5">{shortcut}</kbd>
           </button>
+          <LanguageSwitcher />
           <ThemeToggle />
           <button
             ref={menuButtonRef}
@@ -132,7 +137,7 @@ export function Header() {
             type="button"
             aria-expanded={open}
             aria-controls="mobile-navigation"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("closeMenu") : t("openMenu")}
             onClick={() => setOpen((value) => !value)}
           >
             <span className="menu-icon menu-icon-open" aria-hidden="true">
@@ -157,14 +162,15 @@ export function Header() {
         aria-hidden={!open}
       >
         <div className="mobile-drawer-head">
-          <p className="title-3">Menu</p>
-          <button className="icon-button" type="button" aria-label="Close menu" onClick={() => setOpen(false)}>
+          <p className="title-3">{t("menu")}</p>
+          <button className="icon-button" type="button" aria-label={t("closeMenu")} onClick={() => setOpen(false)}>
             <X size={20} weight="regular" aria-hidden="true" />
           </button>
         </div>
-        <nav className="mobile-drawer-nav" aria-label="Mobile">
+        <nav className="mobile-drawer-nav" aria-label={t("mobileNav")}>
           {links.map((link, index) => {
             const active = isNavActive(link.href, pathname);
+            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
             return (
               <Link
                 key={link.href}
@@ -175,11 +181,12 @@ export function Header() {
                 tabIndex={open ? undefined : -1}
                 onClick={() => setOpen(false)}
               >
-                {link.label}
+                {label}
               </Link>
             );
           })}
         </nav>
+        <LanguageSwitcher />
         <button
           className="button button--tertiary button-md"
           type="button"
@@ -190,9 +197,9 @@ export function Header() {
           }}
         >
           <MagnifyingGlass size={16} weight="regular" aria-hidden="true" />
-          Search
+          {t("search")}
         </button>
-        <p className="mobile-menu-note body-6">University of Information Technology, Yangon</p>
+        <p className="mobile-menu-note body-6">{t("universityYangon")}</p>
       </div>
     </header>
   );

@@ -2,6 +2,7 @@
 
 import { Check, Copy, ShareNetwork } from "@phosphor-icons/react/dist/ssr";
 import { useState } from "react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 type ShareButtonProps = {
   title: string;
@@ -9,6 +10,7 @@ type ShareButtonProps = {
 };
 
 export function ShareButton({ title, text }: ShareButtonProps) {
+  const { t } = useLanguage();
   const [status, setStatus] = useState<"idle" | "copied" | "shared">("idle");
 
   async function copyLink() {
@@ -49,14 +51,14 @@ export function ShareButton({ title, text }: ShareButtonProps) {
     <div className="share-actions">
       <button className="button button--tertiary button-md" type="button" onClick={shareProject}>
         {status === "shared" ? <Check size={16} weight="regular" aria-hidden="true" /> : <ShareNetwork size={16} weight="regular" aria-hidden="true" />}
-        {status === "shared" ? "Shared" : "Share"}
+        {status === "shared" ? t("shared") : t("share")}
       </button>
       <button className="button button--tertiary button-md" type="button" onClick={copyLink}>
         {status === "copied" ? <Check size={16} weight="regular" aria-hidden="true" /> : <Copy size={16} weight="regular" aria-hidden="true" />}
-        {status === "copied" ? "Copied" : "Copy link"}
+        {status === "copied" ? t("copied") : t("copyLink")}
       </button>
       <span className="sr-only" aria-live="polite">
-        {status === "copied" ? "Project link copied" : status === "shared" ? "Project shared" : ""}
+        {status === "copied" ? t("linkCopied") : status === "shared" ? t("projectShared") : ""}
       </span>
     </div>
   );

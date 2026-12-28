@@ -1,7 +1,13 @@
+"use client";
+
 import { Fragment } from "react";
-import { faqs } from "@/lib/faq";
+import { useLanguage } from "@/components/LanguageProvider";
+import { faqsByLang } from "@/lib/i18n";
 
 export function FaqList() {
+  const { lang } = useLanguage();
+  const faqs = faqsByLang[lang];
+
   return (
     <div className="faq-list">
       {faqs.map((faq) => (

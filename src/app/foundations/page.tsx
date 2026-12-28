@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fragment } from "react";
+import { T } from "@/components/T";
 import {
   buttonStates,
   buttonTypes,
@@ -31,10 +32,11 @@ export default function FoundationsPage() {
   return (
     <>
       <section className="container page-head">
-        <h1 className="heading-2">Foundations</h1>
+        <h1 className="heading-2">
+          <T k="foundationsTitle" />
+        </h1>
         <p className="page-lead body-8">
-          The tokens behind this site, under one theme: UIT Teal. Use the theme button in the navigation bar to switch
-          between light and dark. Every sample below is bound to its token, so it follows the change.
+          <T k="foundationsLead" />
         </p>
       </section>
 

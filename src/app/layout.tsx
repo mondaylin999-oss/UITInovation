@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Lora, Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import { Suspense } from "react";
 import { BackToTop } from "@/components/BackToTop";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { LanguageProvider } from "@/components/LanguageProvider";
 import { SearchDialog } from "@/components/SearchDialog";
+import { SkipLink } from "@/components/SkipLink";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -28,7 +31,17 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const themeScript = `(function(){try{var t=localStorage.getItem("uit-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();`;
+const myanmar = localFont({
+  src: [
+    { path: "../fonts/NotoSansMyanmar-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../fonts/NotoSansMyanmar-Medium.ttf", weight: "500", style: "normal" },
+    { path: "../fonts/NotoSansMyanmar-SemiBold.ttf", weight: "600", style: "normal" },
+  ],
+  variable: "--font-myanmar",
+  display: "swap",
+});
+
+const themeScript = `(function(){try{var t=localStorage.getItem("uit-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;var l=localStorage.getItem("uit-lang");if(l!=="en"&&l!=="my"){l="en";}document.documentElement.lang=l;document.documentElement.dataset.lang=l;}catch(e){}})();`;
 
 export const metadata: Metadata = {
   title: {
@@ -57,26 +70,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${poppins.variable} ${lora.variable} ${geistMono.variable}`}
+      className={`${poppins.variable} ${lora.variable} ${geistMono.variable} ${myanmar.variable}`}
       suppressHydrationWarning
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
-        <a className="skip-link button-md" href="#main">
-          Skip to content
-        </a>
-        <Header />
-        <main id="main">
-          <Suspense fallback={null}>
-            <Breadcrumbs />
-          </Suspense>
-          {children}
-        </main>
-        <Footer />
-        <BackToTop />
-        <SearchDialog />
+        <LanguageProvider>
+          <SkipLink />
+          <Header />
+          <main id="main" tabIndex={-1}>
+            <Suspense fallback={null}>
+              <Breadcrumbs />
+            </Suspense>
+            {children}
+          </main>
+          <Footer />
+          <BackToTop />
+          <SearchDialog />
+        </LanguageProvider>
       </body>
     </html>
   );
