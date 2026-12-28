@@ -9,15 +9,20 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <section className="section">
-      <div className="container">
-        <div className="section-heading">
-          <p className="eyebrow">University of Information Technology</p>
-          <h1>Projects</h1>
-          <p>Each card opens a dedicated project page with the award, overview, features, technologies, and live demonstration link.</p>
+    <>
+      <section className="container page-head">
+        <p className="hero-kicker">Project index</p>
+        <h1>Four projects to explore.</h1>
+        <p className="page-lead">
+          Every project here was presented for the NASA Space Apps Challenge. Open a page to read the details, or use
+          the live link to visit the team&apos;s own website.
+        </p>
+      </section>
+      <section className="section section-flush-top">
+        <div className="container">
+          <ProjectGrid />
         </div>
-        <ProjectGrid />
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

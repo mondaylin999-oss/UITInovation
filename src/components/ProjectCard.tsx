@@ -1,22 +1,31 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import type { Project } from "@/data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="project-card">
-      <Link href={`/projects/${project.slug}`} className="card-media" aria-label={`View ${project.title}`}>
-        <Image src={project.coverImage} alt="" width={640} height={400} />
-      </Link>
-      <div className="card-body">
-        <p className="award">{project.award}</p>
-        <h3>{project.title}</h3>
-        <p>{project.shortDescription}</p>
-        <Link className="button button-navy" href={`/projects/${project.slug}`}>
-          View Project
-          <ArrowRight size={16} aria-hidden="true" />
-        </Link>
+    <article className="mission">
+      <div className="mission-media">
+        <Image src={project.coverImage} alt={`${project.title} cover`} width={800} height={500} />
+      </div>
+      <div className="mission-body">
+        <p className="mission-award">{project.award}</p>
+        <h3>
+          <Link href={`/projects/${project.slug}`}>{project.title}</Link>
+        </h3>
+        <p className="mission-desc">{project.shortDescription}</p>
+        <div className="mission-links">
+          <Link className="link-arrow" href={`/projects/${project.slug}`}>
+            Read the project
+          </Link>
+          {project.liveDemoUrl ? (
+            <a className="link-quiet" href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
+              Open live site
+              <ExternalLink size={14} aria-hidden="true" />
+            </a>
+          ) : null}
+        </div>
       </div>
     </article>
   );

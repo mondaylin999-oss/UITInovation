@@ -3,7 +3,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 
 export function ProjectGrid() {
   return (
-    <div className="project-grid">
+    <div className="mission-list">
       {projects.map((project) => (
         <ProjectCard key={project.id} project={project} />
       ))}

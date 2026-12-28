@@ -4,14 +4,13 @@ export default function NotFound() {
   return (
     <section className="section">
       <div className="container">
-        <div className="section-heading">
-          <p className="eyebrow">University of Information Technology</p>
-          <h1>Page not found</h1>
-          <p>The page you requested is not part of this showcase.</p>
+        <div className="not-found">
+          <h1>This page is off the map.</h1>
+          <p>The address you opened is not part of the showcase. Go back to the project list to find all four projects.</p>
+          <Link className="btn btn-solid" href="/projects">
+            See all projects
+          </Link>
         </div>
-        <Link className="button button-navy" href="/projects">
-          Back to All Projects
-        </Link>
       </div>
     </section>
   );

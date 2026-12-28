@@ -5,22 +5,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: {
-          950: "#071628",
-          900: "#0c2340",
-          800: "#143456",
-          700: "#1d4a73",
-        },
-        paper: "#f6f3ec",
-        ink: "#142033",
-        tide: "#1f6f8b",
-        gold: "#9a7840",
+        paper: "#e9ecdf",
+        "paper-deep": "#dce2d1",
+        ink: "#0d2a29",
+        teal: "#0a2625",
+        lacquer: "#b8351c",
+        thanaka: "#e2bd63",
+        orbit: "#8ac7d1",
+        chalk: "#eef1e6",
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
-      },
-      boxShadow: {
-        card: "0 10px 30px rgba(12, 35, 64, 0.08)",
+        display: ["var(--font-display)", "system-ui", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
     },
   },

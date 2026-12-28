@@ -1,61 +1,92 @@
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { GroundTrack } from "@/components/GroundTrack";
 import { ProjectGrid } from "@/components/ProjectGrid";
-import { site } from "@/lib/site";
 
 export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <div className="container hero-inner">
-          <p className="hero-kicker">
-            <Image src={site.logo} alt="" width={42} height={42} priority />
-            {site.universityShort} · Yangon, Myanmar
-          </p>
-          <h1>University of Information Technology</h1>
-          <p className="hero-event">NASA Space Apps Challenge</p>
-          <p className="hero-tagline">Celebrating Innovation, Creativity &amp; Student Excellence.</p>
-          <p>
-            This platform showcases award-winning student projects in one place, so visitors can discover the work,
-            understand each project, and open its live website.
-          </p>
-          <div className="hero-actions">
-            <Link className="button button-primary" href="/projects">
-              Explore Projects
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-            <Link className="button button-secondary" href="/about">
-              About the showcase
-            </Link>
+        <div className="container hero-grid">
+          <div>
+            <p className="hero-kicker">NASA Space Apps Challenge · Yangon</p>
+            <h1>Four student missions from Yangon.</h1>
+            <p className="hero-lead">
+              Teams from the University of Information Technology built these projects with open NASA data. They read
+              Myanmar&apos;s land and weather, train junior astronauts for a lunar mission, and simulate life on a
+              space station.
+            </p>
+            <div className="hero-actions">
+              <Link className="btn btn-solid" href="#projects">
+                See the projects
+              </Link>
+              <Link className="btn btn-line" href="/about">
+                About the showcase
+              </Link>
+            </div>
           </div>
+          <GroundTrack />
         </div>
       </section>
 
-      <section className="section" id="projects">
+      <section className="section section-rule" id="projects">
         <div className="container">
-          <div className="section-heading">
-            <p className="eyebrow">Project showcase</p>
-            <h2>Award-winning projects</h2>
-            <p>Browse each project, read its purpose and features, then open the team’s live website.</p>
+          <div className="section-head">
+            <h2>Four teams. Four working websites.</h2>
+            <p>Open a project to read its award, goal, features, and tools. Each project page links to the team&apos;s live website.</p>
           </div>
           <ProjectGrid />
         </div>
       </section>
 
-      <section className="section" id="about">
-        <div className="container">
-          <div className="section-heading">
-            <p className="eyebrow">About this platform</p>
-            <h2>A university showcase of student innovation</h2>
-          </div>
-          <div className="about-panel">
+      <section className="band" aria-labelledby="how-title">
+        <div className="container band-grid">
+          <div className="band-intro">
+            <h2 id="how-title">A directory, not a rebuild.</h2>
             <p>
-              This platform brings together innovative projects developed by students of the University of Information
-              Technology for the NASA Space Apps Challenge. Each project represents the creativity, collaboration,
-              technical skills, and problem-solving capabilities of our students in addressing real-world challenges
-              through technology and innovation.
+              The showcase gathers the teams&apos; work in one place. Each project keeps its own website, built and run
+              by its team.
             </p>
+            <Link className="btn btn-light" href="/projects">
+              Browse all projects
+            </Link>
+          </div>
+          <ol className="steps">
+            <li>
+              <span className="step-no">01</span>
+              <div>
+                <h3>Open a project</h3>
+                <p>Read the award, the goal, the main features, and the tools the team used.</p>
+              </div>
+            </li>
+            <li>
+              <span className="step-no">02</span>
+              <div>
+                <h3>Check the team</h3>
+                <p>Where a team shared its members or source code, the project page lists them.</p>
+              </div>
+            </li>
+            <li>
+              <span className="step-no">03</span>
+              <div>
+                <h3>Visit the live site</h3>
+                <p>Use the live site link to open the team&apos;s own website in a new tab.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container about-grid">
+          <h2>Built at UIT, in Yangon.</h2>
+          <div className="about-copy">
+            <p className="about-lead">
+              The University of Information Technology brings these projects together for the NASA Space Apps
+              Challenge. Each one shows what students can do with open data, careful research, and teamwork.
+            </p>
+            <Link className="link-arrow" href="/about">
+              About the showcase
+            </Link>
           </div>
         </div>
       </section>

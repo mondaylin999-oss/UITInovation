@@ -6,34 +6,35 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container">
-        <div className="footer-grid">
+        <div className="footer-top">
           <div className="footer-brand">
-            <Image src={site.logo} alt="University of Information Technology logo" width={52} height={52} />
-            <div>
-              <strong>{site.university}</strong>
-              <p>NASA Space Apps Challenge project showcase</p>
-              <p>{site.address}</p>
+            <div className="footer-mark">
+              <Image src={site.logo} alt="University of Information Technology logo" width={44} height={44} />
+              <strong>{site.name}</strong>
             </div>
+            <p>
+              Award-winning NASA Space Apps Challenge projects from the University of Information Technology, Yangon.
+            </p>
           </div>
-          <div>
-            <strong>Explore</strong>
-            <div className="footer-links">
-              <Link href="/">Home</Link>
-              <Link href="/projects">Projects</Link>
-              <Link href="/about">About</Link>
-            </div>
-          </div>
-          <div>
-            <strong>University</strong>
-            <div className="footer-links">
-              <a href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
-                uit.edu.mm
-              </a>
-              <a href={`mailto:${site.email}`}>{site.email}</a>
-            </div>
+          <nav className="footer-col" aria-label="Footer">
+            <h2>Explore</h2>
+            <Link href="/">Home</Link>
+            <Link href="/projects">Projects</Link>
+            <Link href="/about">About</Link>
+          </nav>
+          <div className="footer-col">
+            <h2>University</h2>
+            <a href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
+              uit.edu.mm
+            </a>
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+            <p>{site.address}</p>
           </div>
         </div>
-        <p className="copyright">© {new Date().getFullYear()} University of Information Technology. UIT Innovation showcase.</p>
+        <p className="copyright">
+          <span>© {new Date().getFullYear()} University of Information Technology</span>
+          <span>UIT Innovation showcase</span>
+        </p>
       </div>
     </footer>
   );

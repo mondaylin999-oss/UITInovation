@@ -21,10 +21,13 @@ export function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Link href="/" className="brand" onClick={() => setOpen(false)}>
-          <Image src={site.logo} alt="University of Information Technology logo" width={48} height={48} priority />
+          <Image src={site.logo} alt="University of Information Technology logo" width={40} height={40} priority />
           <span className="brand-text">
-            <strong>University of Information Technology</strong>
-            <span>UIT Innovation · NASA Space Apps Showcase</span>
+            <strong>
+              <span className="brand-full">University of Information Technology</span>
+              <span className="brand-short">UIT Innovation</span>
+            </strong>
+            <span>NASA Space Apps Showcase, Yangon</span>
           </span>
         </Link>
         <nav className="nav-desktop" aria-label="Primary">
@@ -45,7 +48,11 @@ export function Header() {
           {open ? <X size={20} /> : <Menu size={20} />}
         </button>
       </div>
-      <nav id="mobile-navigation" className={`nav-mobile${open ? " open" : ""}`} aria-label="Mobile">
+      <nav
+        id="mobile-navigation"
+        className={`container nav-mobile${open ? " open" : ""}`}
+        aria-label="Mobile"
+      >
         {links.map((link) => (
           <Link
             key={link.href}
