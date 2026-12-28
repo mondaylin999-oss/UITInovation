@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
+import { AwardCarousel } from "@/components/AwardCarousel";
 import { FaqList } from "@/components/FaqList";
 import { GroundTrack } from "@/components/GroundTrack";
 import { HeroBackdrop } from "@/components/HeroBackdrop";
@@ -47,6 +48,8 @@ export default function HomePage() {
           <TaglineReveal lines={["They turned open data", "into four working tools."]} />
         </div>
       </section>
+
+      <AwardCarousel />
 
       <section className="section" id="projects" aria-labelledby="projects-title">
         <div className="container">

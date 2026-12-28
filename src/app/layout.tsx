@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Lora, Poppins } from "next/font/google";
+import { Suspense } from "react";
+import { BackToTop } from "@/components/BackToTop";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { SearchDialog } from "@/components/SearchDialog";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -64,8 +68,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Header />
-        <main id="main">{children}</main>
+        <main id="main">
+          <Suspense fallback={null}>
+            <Breadcrumbs />
+          </Suspense>
+          {children}
+        </main>
         <Footer />
+        <BackToTop />
+        <SearchDialog />
       </body>
     </html>
   );

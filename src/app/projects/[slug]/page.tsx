@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowSquareOut, Trophy } from "@phosphor-icons/react/dist/ssr";
 import { Reveal } from "@/components/Reveal";
 import { ScreenshotGallery } from "@/components/ScreenshotGallery";
+import { SectionNav } from "@/components/SectionNav";
+import { ShareButton } from "@/components/ShareButton";
 import { getAdjacentProjects, getProject, getProjectsByTechnology, projects } from "@/data/projects";
 
 type ProjectPageProps = {
@@ -69,6 +71,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       ) : null}
 
       <div className="container">
+        <SectionNav />
         <header className="detail-hero">
           <div className="detail-title-block">
             <p className={`achievement-kicker caption-1${project.achievement.confirmed ? " is-award" : ""}`}>
@@ -80,6 +83,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             <div className="detail-meta">
               {project.teamName ? <p className="caption-1 text-tertiary">Team {project.teamName}</p> : null}
             </div>
+            <ShareButton title={project.title} text={project.shortDescription} />
           </div>
           <figure className="detail-cover">
             <Image
@@ -103,14 +107,14 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
         <div className="project-layout">
           <Reveal className="project-body">
-            <section className="project-section" aria-labelledby="overview-title">
+            <section className="project-section" id="overview" aria-labelledby="overview-title">
               <h2 className="heading-5" id="overview-title">
                 Overview
               </h2>
               <p className="body-7">{project.fullDescription}</p>
             </section>
 
-            <section className="story-grid" aria-label="Problem and solution">
+            <section className="story-grid" id="story" aria-label="Problem and solution">
               <article className="story-card story-card-problem">
                 <p className="caption-4">Problem</p>
                 <h2 className="heading-5" id="problem-title">
@@ -153,7 +157,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               </div>
             </section>
 
-            <section className="project-section" aria-labelledby="gallery-title">
+            <section className="project-section" id="gallery" aria-labelledby="gallery-title">
               <h2 className="heading-5" id="gallery-title">
                 Screenshot gallery
               </h2>
@@ -161,7 +165,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               <ScreenshotGallery screenshots={project.screenshots} projectTitle={project.title} />
             </section>
 
-            <section className="project-section" aria-labelledby="demo-title">
+            <section className="project-section" id="demo" aria-labelledby="demo-title">
               <h2 className="heading-5" id="demo-title">
                 Demo video
               </h2>
@@ -187,7 +191,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               </video>
             </section>
 
-            <section className="project-section" aria-labelledby="timeline-title">
+            <section className="project-section" id="timeline" aria-labelledby="timeline-title">
               <h2 className="heading-5" id="timeline-title">
                 Project timeline
               </h2>
@@ -202,7 +206,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               </ol>
             </section>
 
-            <section className="project-section" aria-labelledby="team-title">
+            <section className="project-section" id="team" aria-labelledby="team-title">
               <h2 className="heading-5" id="team-title">
                 Team
               </h2>
@@ -231,7 +235,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               {project.teamNote ? <p className="body-6 text-tertiary">{project.teamNote}</p> : null}
             </section>
 
-            <section className="project-section" aria-labelledby="tools-title">
+            <section className="project-section" id="tools" aria-labelledby="tools-title">
               <h2 className="heading-5" id="tools-title">
                 Technologies
               </h2>
@@ -309,6 +313,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                     <ArrowSquareOut size={16} weight="regular" aria-hidden="true" />
                   </a>
                 ) : null}
+                <ShareButton title={project.title} text={project.shortDescription} />
               </div>
             ) : (
               <p className="pending-note body-6">

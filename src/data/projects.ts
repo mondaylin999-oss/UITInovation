@@ -451,3 +451,7 @@ export function getAdjacentProjects(slug: string) {
 export function getProjectsByTechnology(technology: string) {
   return projects.filter((project) => project.technologies.includes(technology));
 }
+
+export function getAwardProjects() {
+  return projects.filter((project) => project.achievement.confirmed);
+}

@@ -1,10 +1,16 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { isNavActive } from "@/lib/nav";
 import { navLinks, secondaryLinks, site } from "@/lib/site";
 
 const exploreLinks = [...navLinks, ...secondaryLinks];
 
 export function Footer() {
+  const pathname = usePathname();
+
   return (
     <footer className="site-footer">
       <div className="container">
@@ -22,11 +28,19 @@ export function Footer() {
 
           <nav className="footer-col" aria-label="Explore">
             <h2 className="title-4 text-muted-on-strong">Explore</h2>
-            {exploreLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="title-3">
-                {link.label}
-              </Link>
-            ))}
+            {exploreLinks.map((link) => {
+              const active = isNavActive(link.href, pathname);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`title-3${active ? " is-active" : ""}`}
+                  aria-current={active ? "page" : undefined}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="footer-col">
