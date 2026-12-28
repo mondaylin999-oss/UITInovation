@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Anyar cover">
-  <rect width="800" height="500" fill="#143024"/>
-  <path d="M0 340c120-40 220-20 340 10s240 20 460-30v180H0z" fill="#1f6f4a"/>
-  <path d="M0 390c140-30 250-10 380 16s250 8 420-24v118H0z" fill="#2f8a5b"/>
-  <rect x="470" y="150" width="210" height="140" rx="12" fill="none" stroke="#e7c56a" stroke-width="3"/>
-  <path d="M470 196h210M540 150v140" fill="none" stroke="#e7c56a" stroke-width="2" opacity="0.7"/>
-  <circle cx="640" cy="92" r="36" fill="#e7c56a"/>
-  <text x="64" y="140" fill="#f6f3ec" font-family="Georgia, serif" font-size="42">Anyar</text>
-  <text x="64" y="184" fill="#d7eadf" font-family="Arial, sans-serif" font-size="20">Know your land. Plan your future.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Anyar cover art">
+  <rect width="800" height="500" fill="#f4f2ec"/>
+  <circle cx="176" cy="150" r="58" fill="#d97757"/>
+  <rect x="428" y="104" width="264" height="184" rx="16" fill="none" stroke="#788c5d" stroke-width="8"/>
+  <path d="M516 104 V288 M604 104 V288 M428 196 H692" fill="none" stroke="#788c5d" stroke-width="5"/>
+  <path d="M0 386 C 150 344 280 352 420 388 S 660 424 800 372 V500 H0 Z" fill="#788c5d"/>
+  <path d="M0 424 C 170 388 310 406 452 438 S 676 464 800 426 V500 H0 Z" fill="#6a9bcc"/>
+  <circle cx="604" cy="196" r="10" fill="#d97757"/>
+  <circle cx="88" cy="366" r="6" fill="#141413"/>
 </svg>

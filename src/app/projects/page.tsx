@@ -1,26 +1,28 @@
 import type { Metadata } from "next";
 import { ProjectGrid } from "@/components/ProjectGrid";
+import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Browse the award-winning NASA Space Apps Challenge projects presented by the University of Information Technology.",
+    "Browse the NASA Space Apps Challenge projects presented by the University of Information Technology, Yangon.",
 };
 
 export default function ProjectsPage() {
   return (
     <>
       <section className="container page-head">
-        <p className="hero-kicker">Project index</p>
-        <h1>Four projects to explore.</h1>
-        <p className="page-lead">
-          Every project here was presented for the NASA Space Apps Challenge. Open a page to read the details, or use
-          the live link to visit the team&apos;s own website.
+        <h1 className="heading-2">Four projects to explore</h1>
+        <p className="page-lead body-8">
+          Every project here was presented for the NASA Space Apps Challenge. Open a project page for the details, or
+          use the live link to visit the team&apos;s own website.
         </p>
       </section>
-      <section className="section section-flush-top">
+      <section className="section section-flush-top" aria-label="Project list">
         <div className="container">
-          <ProjectGrid />
+          <Reveal>
+            <ProjectGrid />
+          </Reveal>
         </div>
       </section>
     </>

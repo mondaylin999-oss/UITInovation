@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { navLinks, secondaryLinks, site } from "@/lib/site";
+
+const exploreLinks = [...navLinks, ...secondaryLinks];
 
 export function Footer() {
   return (
@@ -9,32 +11,42 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="footer-mark">
-              <Image src={site.logo} alt="University of Information Technology logo" width={44} height={44} />
-              <strong>{site.name}</strong>
+              <Image src={site.logo} alt="University of Information Technology logo" width={40} height={40} />
+              <strong className="title-1 text-on-strong">UIT Innovation</strong>
             </div>
-            <p>
-              Award-winning NASA Space Apps Challenge projects from the University of Information Technology, Yangon.
+            <p className="body-6">
+              NASA Space Apps Challenge projects from the University of Information Technology, Yangon, including the
+              teams that received awards.
             </p>
           </div>
-          <nav className="footer-col" aria-label="Footer">
-            <h2>Explore</h2>
-            <Link href="/">Home</Link>
-            <Link href="/projects">Projects</Link>
-            <Link href="/about">About</Link>
+
+          <nav className="footer-col" aria-label="Explore">
+            <h2 className="title-4 text-muted-on-strong">Explore</h2>
+            {exploreLinks.map((link) => (
+              <Link key={link.href} href={link.href} className="title-3">
+                {link.label}
+              </Link>
+            ))}
           </nav>
+
           <div className="footer-col">
-            <h2>University</h2>
-            <a href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
+            <h2 className="title-4 text-muted-on-strong">University</h2>
+            <a className="title-3" href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
               uit.edu.mm
             </a>
-            <a href={`mailto:${site.email}`}>{site.email}</a>
-            <p>{site.address}</p>
+            <a className="title-3" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>
+            <p className="body-6">{site.address}</p>
           </div>
         </div>
-        <p className="copyright">
-          <span>© {new Date().getFullYear()} University of Information Technology</span>
-          <span>UIT Innovation showcase</span>
-        </p>
+
+        <div className="footer-bottom">
+          <hr className="rule rule--on-strong" />
+          <p className="copyright caption-5 mono">
+            © {new Date().getFullYear()} University of Information Technology
+          </p>
+        </div>
       </div>
     </footer>
   );

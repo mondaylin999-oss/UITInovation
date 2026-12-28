@@ -1,30 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ExternalLink } from "lucide-react";
+import { ArrowSquareOut, ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import type { Project } from "@/data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="mission">
+    <article className="mission" aria-labelledby={`project-${project.slug}`}>
       <div className="mission-media">
-        <Image src={project.coverImage} alt={`${project.title} cover`} width={800} height={500} />
+        <Image src={project.coverImage} alt={`Cover art for ${project.title}`} width={800} height={500} />
       </div>
       <div className="mission-body">
-        <p className="mission-award">{project.award}</p>
-        <h3>
-          <Link href={`/projects/${project.slug}`}>{project.title}</Link>
-        </h3>
-        <p className="mission-desc">{project.shortDescription}</p>
-        <div className="mission-links">
-          <Link className="link-arrow" href={`/projects/${project.slug}`}>
-            Read the project
+        <p className="mission-award caption-1">{project.award}</p>
+        <h3 className="heading-4" id={`project-${project.slug}`}>
+          <Link className="text-link" href={`/projects/${project.slug}`}>
+            {project.title}
           </Link>
+        </h3>
+        <p className="mission-desc body-7">{project.shortDescription}</p>
+        <div className="mission-actions">
           {project.liveDemoUrl ? (
-            <a className="link-quiet" href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              className="button button--primary button-md"
+              href={project.liveDemoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Open live site
-              <ExternalLink size={14} aria-hidden="true" />
+              <ArrowSquareOut size={16} weight="regular" aria-hidden="true" />
             </a>
-          ) : null}
+          ) : (
+            <Link className="button button--tertiary button-md" href={`/projects/${project.slug}`}>
+              Read the project
+              <ArrowRight size={16} weight="regular" aria-hidden="true" />
+            </Link>
+          )}
         </div>
       </div>
     </article>

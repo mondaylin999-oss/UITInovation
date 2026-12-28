@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="ChainSa cover">
+  <rect width="800" height="500" fill="#0c2340"/>
+  <circle cx="620" cy="120" r="180" fill="#1f6f8b" opacity="0.35"/>
+  <circle cx="180" cy="420" r="160" fill="#9a7840" opacity="0.18"/>
+  <path d="M80 340c80-90 170-90 250 0s170 90 250 0 140-70 220-20" fill="none" stroke="#d7e6ee" stroke-width="3" opacity="0.7"/>
+  <path d="M80 380c80-70 170-70 250 0s170 70 250 0 140-50 220-10" fill="none" stroke="#7eb7c9" stroke-width="2" opacity="0.55"/>
+  <text x="64" y="120" fill="#f6f3ec" font-family="Georgia, serif" font-size="42">ChainSa</text>
+  <text x="64" y="164" fill="#d7e6ee" font-family="Arial, sans-serif" font-size="20">Myanmar EarthLens</text>
+</svg>

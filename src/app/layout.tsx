@@ -1,48 +1,66 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, IBM_Plex_Mono, Newsreader } from "next/font/google";
+import { Geist_Mono, Lora, Poppins } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-display",
+  weight: ["400", "500", "600"],
+  variable: "--font-poppins",
   display: "swap",
 });
 
-const serif = Newsreader({
+const lora = Lora({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
+  variable: "--font-lora",
   display: "swap",
 });
 
-const mono = IBM_Plex_Mono({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-mono",
+  variable: "--font-geist-mono",
   display: "swap",
 });
+
+const themeScript = `(function(){try{var t=localStorage.getItem("uit-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();`;
 
 export const metadata: Metadata = {
   title: {
-    default: "University of Information Technology | NASA Space Apps Showcase",
-    template: "%s | University of Information Technology",
+    default: "UIT Innovation | NASA Space Apps projects from Yangon",
+    template: "%s | UIT Innovation",
   },
   description: site.description,
   icons: { icon: site.logo },
+  openGraph: {
+    title: "UIT Innovation | NASA Space Apps projects from Yangon",
+    description: site.description,
+    siteName: site.name,
+    type: "website",
+    locale: "en_US",
+  },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#e9ecdf",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#faf9f5" },
+    { media: "(prefers-color-scheme: dark)", color: "#181818" },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${serif.variable} ${mono.variable}`}>
+    <html
+      lang="en"
+      className={`${poppins.variable} ${lora.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
-        <a className="skip-link" href="#main">
+        <a className="skip-link button-md" href="#main">
           Skip to content
         </a>
         <Header />

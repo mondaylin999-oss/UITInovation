@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Garvesty cover">
+  <rect width="800" height="500" fill="#143024"/>
+  <path d="M0 340c120-40 220-20 340 10s240 20 460-30v180H0z" fill="#1f6f4a"/>
+  <path d="M0 390c140-30 250-10 380 16s250 8 420-24v118H0z" fill="#2f8a5b"/>
+  <circle cx="640" cy="120" r="54" fill="#e7c56a"/>
+  <text x="64" y="140" fill="#f6f3ec" font-family="Georgia, serif" font-size="42">Garvesty</text>
+  <text x="64" y="184" fill="#d7eadf" font-family="Arial, sans-serif" font-size="20">Field rotation support</text>
+</svg>

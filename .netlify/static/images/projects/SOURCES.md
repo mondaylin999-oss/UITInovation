@@ -1,0 +1,5 @@
+# Project image sources
+
+- `uit-logo.png` is the official University of Information Technology logo downloaded from https://www.uit.edu.mm/wp-content/uploads/2020/04/UIT-Logo-big.png
+- `chainsa/chainsa-logo.png` is the ChainSa brand icon from the ChainSa project files.
+- Other cover and logo SVGs are showcase identity graphics created for this directory. They are not screenshots of the live project websites and can be replaced with official project images.

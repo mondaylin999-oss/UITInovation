@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Mission: Moonbound cover">
-  <rect width="800" height="500" fill="#071628"/>
-  <circle cx="180" cy="250" r="78" fill="#1f6f8b"/>
-  <circle cx="168" cy="236" r="22" fill="#7eb7c9" opacity="0.55"/>
-  <circle cx="620" cy="210" r="54" fill="#d9e2ea"/>
-  <circle cx="636" cy="198" r="10" fill="#b7c4ce"/>
-  <path d="M258 250c90-70 190-70 308-40" fill="none" stroke="#f0e2c4" stroke-width="3" stroke-dasharray="8 10"/>
-  <circle cx="430" cy="214" r="7" fill="#f0e2c4"/>
-  <text x="64" y="420" fill="#f6f3ec" font-family="Georgia, serif" font-size="42">Mission: Moonbound</text>
-  <text x="64" y="458" fill="#d7e6ee" font-family="Arial, sans-serif" font-size="20">Junior astronaut mission trainer</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Mission: Moonbound cover art">
+  <rect width="800" height="500" fill="#f4f2ec"/>
+  <circle cx="228" cy="252" r="96" fill="#d97757"/>
+  <path d="M324 252 C 390 168 498 138 568 196" fill="none" stroke="#6a9bcc" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <circle cx="462" cy="160" r="10" fill="#141413"/>
+  <circle cx="646" cy="206" r="76" fill="#788c5d"/>
+  <circle cx="678" cy="184" r="68" fill="#f4f2ec"/>
+  <circle cx="140" cy="112" r="10" fill="#6a9bcc"/>
+  <circle cx="382" cy="398" r="14" fill="#788c5d"/>
+  <circle cx="708" cy="402" r="7" fill="#d97757"/>
 </svg>
