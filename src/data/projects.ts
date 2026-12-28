@@ -13,6 +13,7 @@ export type Project = {
   coverImage: string;
   projectLogo: string;
   liveDemoUrl: string | null;
+  githubUrl?: string;
   teamName?: string;
   teamMembers?: string[];
   detailsPending?: boolean;
@@ -54,72 +55,76 @@ export const projects: Project[] = [
     ],
     coverImage: "/images/projects/chainsa/cover.svg",
     projectLogo: "/images/projects/chainsa/chainsa-logo.png",
-    liveDemoUrl: "https://chainsa.vercel.app",
+    liveDemoUrl: "https://chainsa.vercel.app/",
+    githubUrl: "https://github.com/mondaylin999-oss/ChainSa",
   },
   {
-    id: "astromed",
-    slug: "astromed",
-    title: "AstroMed",
-    award: "Best Presentation Award",
-    tagline: "Healthy all the way to Mars.",
+    id: "moonbound",
+    slug: "moonbound",
+    title: "Mission: Moonbound",
+    award: "NASA Space Apps Challenge 2026",
+    tagline: "A junior astronaut mission trainer for a journey to the Moon.",
     shortDescription:
-      "An offline-first astronaut health monitoring console designed for missions where real-time medical support from Earth is delayed or unavailable.",
+      "An interactive junior astronaut trainer from Team Star Devs that walks players through launch, a lunar journey, an outpost mission, and the return to Earth.",
     fullDescription:
-      "AstroMed was built by Team Planet Coders for the NASA Space Apps Challenge Yangon 2026 and received the Best Presentation Award. The team described it as an offline-first astronaut health monitoring console grounded in NASA-STD-3001, NASA’s five spaceflight hazards known as RIDGE, and SpaceX Inspiration4 baseline data from NASA OSDR. It is a research and educational prototype, not official NASA or medical advice.",
+      "Mission: Moonbound is Team Star Devs’ junior astronaut mission trainer, built for the NASA Space Apps Challenge 2026 challenge “Build a Junior Astronaut Mission Trainer.” The live site opens with a 3D journey from Earth to the Moon. Players then take part in a lunar outpost mission that uses real Sun and sunlight context, crew roles, and mission choices, followed by a return journey home.",
     problemStatement:
-      "On a Mars transit, astronauts can be about twenty light-minutes from Earth and cannot rely on an immediate conversation with a ground flight surgeon. AstroMed was developed so crew members can review health changes and follow traceable guidance when real-time Earth support is unavailable.",
+      "Young learners often meet spaceflight as a set of facts rather than as a sequence of decisions. Mission: Moonbound was developed so junior astronauts can experience launch, travel, life on a lunar outpost, and return through a playable mission trainer.",
     objectives: [
-      "Help astronauts monitor health changes during delayed or interrupted communication with Earth.",
-      "Present spaceflight health risks in a form crew, commanders, and flight surgeons can review.",
-      "Keep mission guidance traceable to published NASA health and hazard references used by the team.",
+      "Help young players experience a lunar mission as a connected journey, outpost stay, and return.",
+      "Use real space context, including Earth–Moon distance and NASA solar observations, inside an educational simulation.",
+      "Let players practice mission choices such as power, life support, supplies, and crew safety.",
     ],
     keyFeatures: [
-      "Guided daily self-checks and telemetry views for measures such as ECG, HRV, and SpO₂.",
-      "Trend alerts over 7, 14, and 30 days, compared with personal pre-flight baselines.",
-      "Interactive 3D body map filtered by RIDGE spaceflight hazards.",
-      "Cabin context, including ppCO₂, radiation, NOAA space weather, exercise logs, and a cognitive alertness test.",
-      "Offline AI flight-surgeon co-pilot with a deterministic fallback, plus oversight views for commanders and ground doctors.",
+      "Opening journey from Earth toward the Moon, with a launch countdown and destination choice.",
+      "3D lunar outpost game with power, life support, supplies, radiation, and mission-day meters.",
+      "Crew roles, mission jobs, solar-storm responses, and a return journey with re-entry and splashdown.",
+      "Cadet and Commander guidance, NASA facts, and save/resume of mission progress.",
+    ],
+    technologies: ["React", "Three.js", "Vite", "NASA SDO", "NASA DONKI"],
+    coverImage: "/images/projects/moonbound/cover.svg",
+    projectLogo: "/images/projects/moonbound/logo.svg",
+    liveDemoUrl: "https://stardevsnasa.vercel.app/",
+    githubUrl: "https://github.com/Zagaw/Build_A_Junior_Astronaut_Mission_Trainer",
+    teamName: "Star Devs",
+  },
+  {
+    id: "anyar",
+    slug: "anyar",
+    title: "Anyar",
+    award: "NASA Space Apps Challenge 2026",
+    tagline: "Know your land. Plan your future.",
+    shortDescription:
+      "A farm-planning platform that maps a field, shows NASA weather signals, and helps visitors compare crop calendars, prices, and next field checks.",
+    fullDescription:
+      "Anyar is a farm decision-support application presented for NASA Space Apps Challenge 2026 in Magway. Visitors can draw a field on satellite imagery, review NASA weather and Earth-observation context, compare crop-calendar options, check crop prices, and ask a public AI advisor about crops, pests, and weather. The live site describes the guidance as exploratory: satellite context supports local judgment and does not replace field checks or agronomic advice.",
+    problemStatement:
+      "Farmers need a practical way to connect a specific field with weather history, crop calendars, and market information. Anyar was developed so a visitor can start from a mapped field and inspect evidence they can check locally before planning a season.",
+    objectives: [
+      "Let a visitor map and save a farm boundary on satellite imagery.",
+      "Present NASA rainfall, temperature, and related Earth-observation signals for that field.",
+      "Support crop-calendar comparison, crop-price lookup, and a public agriculture advisor.",
+    ],
+    keyFeatures: [
+      "Smart farm mapping: draw and save a field boundary on satellite imagery.",
+      "NASA Earth observations, including POWER weather history, GPM rainfall, and labeled MODIS and SMAP layers.",
+      "Crop planning with local crop-calendar options and what-if season plans.",
+      "Crop prices by crop, region, and market.",
+      "Public AI advisor for crops, pests, weather, and plant photos, with no account required.",
     ],
     technologies: [
-      "IndexedDB",
-      "Llama 3.2",
-      "NASA OSDR",
-      "NOAA space weather",
-      "NASA-STD-3001",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Leaflet",
+      "NASA POWER",
+      "GPM IMERG",
+      "FAO Crop Calendar",
     ],
-    coverImage: "/images/projects/astromed/cover.svg",
-    projectLogo: "/images/projects/astromed/logo.svg",
-    liveDemoUrl: null,
-    teamName: "Planet Coders",
-  },
-  {
-    id: "garvesty",
-    slug: "garvesty",
-    title: "Garvesty",
-    award: "Outstanding Solution Award",
-    tagline: "Climate-adaptive crop rotation support for smallholder farmers.",
-    shortDescription:
-      "An interactive decision-support platform that turns NASA Earth observations, local soil profiles, and farmer priorities into field-specific crop rotation recommendations.",
-    fullDescription:
-      "Garvesty was built by Team Phantom6 for the NASA Space Apps Challenge Yangon 2026 and received the Outstanding Solution Award. The team described it as a climate-adaptive platform that helps smallholder farmers review crop rotation options before planting. Garvesty also advanced to the global judging stage of the NASA Space Apps Challenge.",
-    problemStatement:
-      "Smallholder farmers need practical ways to compare crop choices against local soil, climate, and field conditions. Garvesty was developed so those farmers can inspect recommendations and try rotation scenarios before making a real planting decision.",
-    objectives: [
-      "Recommend crops that fit a field’s geographical and environmental conditions.",
-      "Make the reasoning behind a rotation recommendation transparent to the farmer.",
-      "Let farmers simulate crop rotation strategies before planting.",
-    ],
-    keyFeatures: [
-      "Field-specific crop rotation recommendations.",
-      "Use of NASA Earth observations together with local soil profiles and farmer priorities.",
-      "Interactive 3D simulation of crop rotation scenarios.",
-      "Support for comparing planting strategies before a real-world decision.",
-    ],
-    technologies: ["NASA Earth observations"],
-    coverImage: "/images/projects/garvesty/cover.svg",
-    projectLogo: "/images/projects/garvesty/logo.svg",
-    liveDemoUrl: null,
-    teamName: "Phantom6",
+    coverImage: "/images/projects/anyar/cover.svg",
+    projectLogo: "/images/projects/anyar/logo.svg",
+    liveDemoUrl: "https://anyar-eta.vercel.app/",
+    githubUrl: "https://github.com/felixpotar66/anyar",
   },
   {
     id: "lunaspis",
@@ -128,25 +133,27 @@ export const projects: Project[] = [
     award: "Youth Scientific Excellence Award",
     tagline: "Orbital transit and ISS simulator.",
     shortDescription:
-      "An orbital transit and International Space Station simulator created by Team INTERFELLAS for the NASA Space Apps Challenge Yangon 2026.",
+      "A real-time cooperative 3D space simulator created by Team INTERFELLAS for walking a space station, flying orbital transit, and running crew missions.",
     fullDescription:
-      "Lunaspis was built by Team INTERFELLAS and received the Youth Scientific Excellence Award at the NASA Space Apps Challenge Yangon 2026, presented by the Myanmar Space Agency. The live project site identifies Lunaspis as an orbital transit and ISS simulator. The team described the work as a solution recognized for its potential to create meaningful, positive impact.",
+      "Lunaspis was built by Team INTERFELLAS and received the Youth Scientific Excellence Award at the NASA Space Apps Challenge Yangon 2026, presented by the Myanmar Space Agency. The live project is a real-time 6-player cooperative 3D simulator: visitors can walk the space station, team up with friends, and build a space mission. The public site includes orbital transit, an ISS interior, crew roles, and team rooms.",
     problemStatement:
       "Orbital motion and space-station operations are difficult to picture from textbook descriptions alone. Lunaspis was developed as an interactive simulator so visitors can explore orbital transit and the International Space Station through the project’s live website.",
     objectives: [
-      "Present orbital transit and ISS concepts through an interactive simulator.",
-      "Give visitors a live project they can open and explore directly.",
+      "Present orbital transit and ISS concepts through an interactive 3D simulator.",
+      "Give visitors a live project they can open, join with friends, and explore directly.",
       "Share a student-built space science experience from the Yangon local event.",
     ],
     keyFeatures: [
-      "Orbital transit simulation.",
-      "International Space Station simulation.",
-      "Public live website for exploring the project.",
+      "Walkable space-station interior and orbital transit simulation.",
+      "Team rooms for up to six players, with crew roles for Earth and space teams.",
+      "Mission flow covering briefing, crew setup, and launch.",
+      "All-crew voice communication and public live website for exploring the project.",
     ],
-    technologies: ["Three.js"],
+    technologies: ["Three.js", "Express", "Socket.IO", "WebRTC", "WebGL"],
     coverImage: "/images/projects/lunaspis/cover.svg",
     projectLogo: "/images/projects/lunaspis/logo.svg",
     liveDemoUrl: "https://lunaspis.com",
+    githubUrl: "https://github.com/DevHuang1/lunaspis",
     teamName: "INTERFELLAS",
     teamMembers: [
       "Thu Ta Sitt",
@@ -156,54 +163,6 @@ export const projects: Project[] = [
       "Kaung Htet Thar",
       "Yan Myo Thura Ko",
     ],
-  },
-  {
-    id: "project-five",
-    slug: "project-five",
-    title: "Project details pending",
-    award: "Award details pending",
-    tagline: "This showcase card is reserved for the fifth award-winning project.",
-    shortDescription:
-      "The project name, award title, description, and live website will be published here when they are confirmed.",
-    fullDescription:
-      "This page is reserved for one of the six award-winning projects in the UIT Innovation showcase. The confirmed project name, award, description, and live website have not been published yet.",
-    problemStatement:
-      "The problem statement will be published when the confirmed project information is available.",
-    objectives: [
-      "Confirmed project objectives will be published with the project record.",
-    ],
-    keyFeatures: [
-      "Confirmed project features will be published with the project record.",
-    ],
-    technologies: [],
-    coverImage: "/images/projects/project-five/cover.svg",
-    projectLogo: "/images/projects/project-five/logo.svg",
-    liveDemoUrl: null,
-    detailsPending: true,
-  },
-  {
-    id: "project-six",
-    slug: "project-six",
-    title: "Project details pending",
-    award: "Award details pending",
-    tagline: "This showcase card is reserved for the sixth award-winning project.",
-    shortDescription:
-      "The project name, award title, description, and live website will be published here when they are confirmed.",
-    fullDescription:
-      "This page is reserved for one of the six award-winning projects in the UIT Innovation showcase. The confirmed project name, award, description, and live website have not been published yet.",
-    problemStatement:
-      "The problem statement will be published when the confirmed project information is available.",
-    objectives: [
-      "Confirmed project objectives will be published with the project record.",
-    ],
-    keyFeatures: [
-      "Confirmed project features will be published with the project record.",
-    ],
-    technologies: [],
-    coverImage: "/images/projects/project-six/cover.svg",
-    projectLogo: "/images/projects/project-six/logo.svg",
-    liveDemoUrl: null,
-    detailsPending: true,
   },
 ];
 

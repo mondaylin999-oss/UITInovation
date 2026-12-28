@@ -17,7 +17,7 @@ export default function HomePage() {
           <p className="hero-event">NASA Space Apps Challenge</p>
           <p className="hero-tagline">Celebrating Innovation, Creativity &amp; Student Excellence.</p>
           <p>
-            This platform showcases six award-winning student projects in one place, so visitors can discover the work,
+            This platform showcases award-winning student projects in one place, so visitors can discover the work,
             understand each project, and open its live website.
           </p>
           <div className="hero-actions">
@@ -36,7 +36,7 @@ export default function HomePage() {
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Project showcase</p>
-            <h2>Six award-winning projects</h2>
+            <h2>Award-winning projects</h2>
             <p>Browse each project, read its purpose and features, then open the team’s live website.</p>
           </div>
           <ProjectGrid />
@@ -51,7 +51,7 @@ export default function HomePage() {
           </div>
           <div className="about-panel">
             <p>
-              This platform brings together six innovative projects developed by students of the University of Information
+              This platform brings together innovative projects developed by students of the University of Information
               Technology for the NASA Space Apps Challenge. Each project represents the creativity, collaboration,
               technical skills, and problem-solving capabilities of our students in addressing real-world challenges
               through technology and innovation.

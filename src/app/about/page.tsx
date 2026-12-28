@@ -19,7 +19,7 @@ export default function AboutPage() {
           <article className="detail-panel">
             <h2>Purpose</h2>
             <p>
-              This platform brings together six innovative projects developed by students of the University of Information
+              This platform brings together innovative projects developed by students of the University of Information
               Technology for the NASA Space Apps Challenge. Each project represents the creativity, collaboration,
               technical skills, and problem-solving capabilities of our students in addressing real-world challenges
               through technology and innovation.

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Project details pending">
-  <rect width="800" height="500" fill="#e7eef2"/>
-  <rect x="48" y="48" width="704" height="404" rx="24" fill="none" stroke="#0c2340" stroke-dasharray="10 10" opacity="0.35"/>
-  <text x="80" y="240" fill="#0c2340" font-family="Georgia, serif" font-size="36">Project details pending</text>
-  <text x="80" y="286" fill="#4d5d70" font-family="Arial, sans-serif" font-size="20">Add the confirmed project record</text>
-</svg>

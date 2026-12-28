@@ -111,10 +111,18 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           {project.liveDemoUrl ? (
             <>
               <p>Open the team’s existing project website in a new tab.</p>
-              <a className="button button-navy" href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
-                Explore Live Demo
-                <ExternalLink size={16} aria-hidden="true" />
-              </a>
+              <div className="hero-actions">
+                <a className="button button-navy" href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
+                  Explore Live Demo
+                  <ExternalLink size={16} aria-hidden="true" />
+                </a>
+                {project.githubUrl ? (
+                  <a className="button button-outline" href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                    View GitHub
+                    <ExternalLink size={16} aria-hidden="true" />
+                  </a>
+                ) : null}
+              </div>
             </>
           ) : (
             <p className="pending-note">

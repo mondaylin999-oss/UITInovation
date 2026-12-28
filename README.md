@@ -15,7 +15,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Update project information
 
-All six project records live in `src/data/projects.ts`. Edit that file to change titles, awards, descriptions, technologies, images, and live demo URLs. The pages read from this file.
+Project records live in `src/data/projects.ts`. Edit that file to change titles, awards, descriptions, technologies, images, live demo URLs, and GitHub URLs. The pages read from this file.
 
 Replace a live website by setting `liveDemoUrl` to the exact project URL. Leave it as `null` until the real URL is confirmed.
 
@@ -28,11 +28,9 @@ The current university logo was taken from the official UIT website so it can be
 
 ## Current project records
 
-Confirmed from published sources:
+Four project websites are published now. Two more will be added later, for a total of six.
 
-- ChainSa — Best Innovation Award — https://chainsa.vercel.app
-- AstroMed — Best Presentation Award — live URL still needs to be added
-- Garvesty — Outstanding Solution Award — live URL still needs to be added
-- Lunaspis — Youth Scientific Excellence Award — https://lunaspis.com
-
-Two showcase slots remain as clearly marked placeholders until the remaining project names, awards, and URLs are supplied.
+- ChainSa — Best Innovation Award — https://chainsa.vercel.app/ — https://github.com/mondaylin999-oss/ChainSa
+- Mission: Moonbound — Junior Astronaut Mission Trainer — https://stardevsnasa.vercel.app/ — https://github.com/Zagaw/Build_A_Junior_Astronaut_Mission_Trainer
+- Anyar — https://anyar-eta.vercel.app/ — https://github.com/felixpotar66/anyar
+- Lunaspis — Youth Scientific Excellence Award — https://lunaspis.com — https://github.com/DevHuang1/lunaspis
