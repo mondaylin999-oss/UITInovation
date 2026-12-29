@@ -8,7 +8,6 @@ export const messages = {
     home: "Home",
     projects: "Projects",
     about: "About",
-    foundations: "Foundations",
     search: "Search",
     searchShowcase: "Search the showcase",
     searchPlaceholder: "Search projects, awards, and tools",
@@ -68,23 +67,23 @@ export const messages = {
     projectCountOne: "project",
     projectCountMany: "projects",
     homeKicker: "University of Information Technology · Yangon",
-    homeTitle1: "Four student tools",
+    homeTitle1: "Five student tools",
     homeTitle2: "for Earth and orbit",
     homeLead:
       "Teams from the University of Information Technology built them for the NASA Space Apps Challenge. Open each project and try its live website.",
     seeProjects: "See the projects",
     homeProof:
-      "ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. No account is needed, and every live website opens in a new tab.",
+      "ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. Garvesty won the Outstanding Solution Award. No account is needed, and every live website opens in a new tab.",
     homeCredit: "Earth at night imagery: NASA Scientific Visualization Studio",
     tagline1: "They turned open data",
-    tagline2: "into four working tools.",
+    tagline2: "into five working tools.",
     awardsTitle: "Award-winning entries",
     awardsLead: "Browse the Yangon awards confirmed in public sources, then open the project page.",
     previousAward: "Previous award",
     nextAward: "Next award",
     awardSlides: "Award slides",
     tryTitle: "What you can try",
-    tryLead: "Four projects from UIT teams. Each project page gives the award, the goal, and the link to the live website.",
+    tryLead: "Five projects from UIT teams. Each project page gives the award, the goal, and the link to the live website.",
     howTitle: "From this page to the team's website",
     howLead: "The showcase is a directory. Each team still builds and runs its own project.",
     step1Title: "Open a project",
@@ -95,17 +94,17 @@ export const messages = {
     step3Body: "The live link opens the team's own website in a new tab.",
     faqTitle: "Questions people ask",
     faqLead: "Short answers about the teams, the awards, and the live websites.",
-    ctaTitle: "Start with one of the four projects",
+    ctaTitle: "Start with one of the five projects",
     ctaLead: "Read the project file, then open the team's live website.",
     ctaNote: "No account needed. Every live site opens in a new tab.",
-    projectsTitle: "Four projects to explore",
+    projectsTitle: "Five projects to explore",
     projectsLead:
       "Every project here was presented for the NASA Space Apps Challenge. Open a project page for the details, or use the live link to visit the team's own website.",
     projectsUsing: "Projects using {tech}",
     projectsUsingLead: "These showcase projects list the same tool. Open a project page for screenshots, the demo, and the live website.",
     showAllProjects: "Show all projects",
     techEmptyTitle: "No showcase project lists {tech}",
-    techEmptyBody: "That tool is not in the current four project records. Open the full list to compare the teams and their published technologies.",
+    techEmptyBody: "That tool is not in the current five project records. Open the full list to compare the teams and their published technologies.",
     aboutTitle: "About the showcase",
     aboutLead:
       "One place to find the UIT student projects that took part in the NASA Space Apps Challenge, and to open each team's live work.",
@@ -119,11 +118,6 @@ export const messages = {
     universityBody: "The University of Information Technology is located at Parami Road, Hlaing Campus, Yangon, Myanmar. The official website is",
     builtTitle: "How this site is built",
     builtBody: "The site uses the UIT teal identity from the university logo. It has Poppins headings, Lora body text, and a light and dark token set.",
-    openFoundations: "Open the foundations page",
-    builtBodyEnd: "to see every colour, spacing step, radius, text style, and button state.",
-    foundationsTitle: "Foundations",
-    foundationsLead:
-      "The tokens behind this site, under one theme: UIT Teal. Use the theme button in the navigation bar to switch between light and dark. Every sample below is bound to its token, so it follows the change.",
     notFoundTitle: "This page is off the map",
     notFoundBody: "The address you opened is not part of the showcase. Use one of the links below to get back to a known page.",
     goHome: "Go to the home page",
@@ -154,7 +148,6 @@ export const messages = {
     home: "ပင်မ",
     projects: "ပရောဂျက်များ",
     about: "အကြောင်း",
-    foundations: "အခြေခံများ",
     search: "ရှာရန်",
     searchShowcase: "ပြခန်းကို ရှာရန်",
     searchPlaceholder: "ပရောဂျက်၊ ဆုနှင့် ကိရိယာများကို ရှာရန်",
@@ -214,23 +207,23 @@ export const messages = {
     projectCountOne: "ပရောဂျက်",
     projectCountMany: "ပရောဂျက်",
     homeKicker: "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် · ရန်ကုန်",
-    homeTitle1: "ကျောင်းသားကိရိယာ လေးခု",
+    homeTitle1: "ကျောင်းသားကိရိယာ ငါးခု",
     homeTitle2: "ကမ္ဘာနှင့် ပတ်လမ်းအတွက်",
     homeLead:
       "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်မှ အဖွဲ့များက NASA Space Apps Challenge အတွက် တည်ဆောက်ခဲ့သည်။ ပရောဂျက်တစ်ခုချင်းကို ဖွင့်ပြီး တိုက်ရိုက်ဝဘ်ဆိုက်ကို စမ်းကြည့်ပါ။",
     seeProjects: "ပရောဂျက်များကို ကြည့်ရန်",
     homeProof:
-      "ChainSa သည် Best Innovation Award ရရှိခဲ့သည်။ Lunaspis သည် Youth Scientific Excellence Award ရရှိခဲ့သည်။ အကောင့် မလိုအပ်ဘဲ တိုက်ရိုက်ဝဘ်ဆိုက်တိုင်းကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
+      "ChainSa သည် Best Innovation Award ရရှိခဲ့သည်။ Lunaspis သည် Youth Scientific Excellence Award ရရှိခဲ့သည်။ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ အကောင့် မလိုအပ်ဘဲ တိုက်ရိုက်ဝဘ်ဆိုက်တိုင်းကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
     homeCredit: "ညအချိန် ကမ္ဘာပုံ- NASA Scientific Visualization Studio",
     tagline1: "ဖွင့်ထားသော ဒေတာကို",
-    tagline2: "အလုပ်လုပ်သော ကိရိယာ လေးခု ဖြစ်စေခဲ့သည်။",
+    tagline2: "အလုပ်လုပ်သော ကိရိယာ ငါးခု ဖြစ်စေခဲ့သည်။",
     awardsTitle: "ဆုရ ပရောဂျက်များ",
     awardsLead: "အများပြည်သူ ရင်းမြစ်များတွင် အတည်ပြုထားသော ရန်ကုန်ဆုများကို ကြည့်ပြီး ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ။",
     previousAward: "ယခင် ဆု",
     nextAward: "နောက် ဆု",
     awardSlides: "ဆု ဆလိုက်များ",
     tryTitle: "စမ်းကြည့်နိုင်သည်များ",
-    tryLead: "UIT အဖွဲ့များ၏ ပရောဂျက် လေးခု။ ပရောဂျက်စာမျက်နှာတိုင်းတွင် ဆု၊ ရည်မှန်းချက်နှင့် တိုက်ရိုက်ဝဘ်ဆိုက် လင့်ခ် ပါသည်။",
+    tryLead: "UIT အဖွဲ့များ၏ ပရောဂျက် ငါးခု။ ပရောဂျက်စာမျက်နှာတိုင်းတွင် ဆု၊ ရည်မှန်းချက်နှင့် တိုက်ရိုက်ဝဘ်ဆိုက် လင့်ခ် ပါသည်။",
     howTitle: "ဤစာမျက်နှာမှ အဖွဲ့ဝဘ်ဆိုက်သို့",
     howLead: "ဤပြခန်းသည် လမ်းညွှန်ဖြစ်သည်။ အဖွဲ့တစ်ဖွဲ့ချင်းက မိမိပရောဂျက်ကို ဆက်လက် တည်ဆောက်ပြီး လည်ပတ်သည်။",
     step1Title: "ပရောဂျက် ဖွင့်ရန်",
@@ -241,17 +234,17 @@ export const messages = {
     step3Body: "တိုက်ရိုက်လင့်ခ်သည် အဖွဲ့၏ ကိုယ်ပိုင်ဝဘ်ဆိုက်ကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
     faqTitle: "မေးလေ့ရှိသော မေးခွန်းများ",
     faqLead: "အဖွဲ့များ၊ ဆုများနှင့် တိုက်ရိုက်ဝဘ်ဆိုက်များအကြောင်း အတိုချုပ် အဖြေများ။",
-    ctaTitle: "ပရောဂျက် လေးခုအနက် တစ်ခုဖြင့် စတင်ပါ",
+    ctaTitle: "ပရောဂျက် ငါးခုအနက် တစ်ခုဖြင့် စတင်ပါ",
     ctaLead: "ပရောဂျက်ဖိုင်ကို ဖတ်ပြီး အဖွဲ့၏ တိုက်ရိုက်ဝဘ်ဆိုက်ကို ဖွင့်ပါ။",
     ctaNote: "အကောင့် မလိုအပ်ပါ။ တိုက်ရိုက်ဆိုက်တိုင်း တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
-    projectsTitle: "လေ့လာရန် ပရောဂျက် လေးခု",
+    projectsTitle: "လေ့လာရန် ပရောဂျက် ငါးခု",
     projectsLead:
       "ဤနေရာရှိ ပရောဂျက်တိုင်းကို NASA Space Apps Challenge အတွက် တင်ပြခဲ့သည်။ အသေးစိတ်အတွက် ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ၊ သို့မဟုတ် အဖွဲ့ဝဘ်ဆိုက်သို့ တိုက်ရိုက်လင့်ခ်ကို သုံးပါ။",
     projectsUsing: "{tech} သုံးထားသော ပရောဂျက်များ",
     projectsUsingLead: "ဤပြခန်းပရောဂျက်များသည် တူညီသော ကိရိယာကို ဖော်ပြထားသည်။ ဓာတ်ပုံ၊ သရုပ်ပြနှင့် တိုက်ရိုက်ဝဘ်ဆိုက်အတွက် ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ။",
     showAllProjects: "ပရောဂျက်အားလုံး ပြရန်",
     techEmptyTitle: "{tech} ကို ဖော်ပြထားသော ပြခန်းပရောဂျက် မရှိပါ",
-    techEmptyBody: "ထိုကိရိယာသည် လက်ရှိ ပရောဂျက် လေးခု၏ မှတ်တမ်းတွင် မပါဝင်ပါ။ အဖွဲ့များနှင့် ဖော်ပြထားသော နည်းပညာများကို နှိုင်းယှဉ်ရန် စာရင်းအပြည့်ကို ဖွင့်ပါ။",
+    techEmptyBody: "ထိုကိရိယာသည် လက်ရှိ ပရောဂျက် ငါးခု၏ မှတ်တမ်းတွင် မပါဝင်ပါ။ အဖွဲ့များနှင့် ဖော်ပြထားသော နည်းပညာများကို နှိုင်းယှဉ်ရန် စာရင်းအပြည့်ကို ဖွင့်ပါ။",
     aboutTitle: "ပြခန်းအကြောင်း",
     aboutLead:
       "NASA Space Apps Challenge တွင် ပါဝင်ခဲ့သော UIT ကျောင်းသားပရောဂျက်များကို ရှာပြီး အဖွဲ့တစ်ဖွဲ့ချင်း၏ တိုက်ရိုက်အလုပ်ကို ဖွင့်ရန် တစ်နေရာတည်း။",
@@ -265,11 +258,6 @@ export const messages = {
     universityBody: "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်သည် ပရမီလမ်း၊ လှိုင်နယ်မြေ၊ ရန်ကုန်၊ မြန်မာနိုင်ငံတွင် တည်ရှိသည်။ တရားဝင် ဝဘ်ဆိုက်မှာ",
     builtTitle: "ဤဆိုက်ကို တည်ဆောက်ပုံ",
     builtBody: "ဤဆိုက်သည် တက္ကသိုလ်လိုဂိုမှ UIT စိမ်းပြာအမှတ်အသားကို သုံးသည်။ Poppins ခေါင်းစဉ်၊ Lora စာကိုယ်နှင့် အလင်း/အမှောင် တိုကင်များ ရှိသည်။",
-    openFoundations: "အခြေခံစာမျက်နှာ ဖွင့်ရန်",
-    builtBodyEnd: "အရောင်၊ အကွာအဝေး၊ ထောင့်ကွေး၊ စာပုံစံနှင့် ခလုတ်အခြေအနေတိုင်းကို ကြည့်ရန်။",
-    foundationsTitle: "အခြေခံများ",
-    foundationsLead:
-      "ဤဆိုက်၏ တိုကင်များ၊ UIT Teal အပြင်အဆင်တစ်ခုအောက်တွင်။ အလင်းနှင့် အမှောင် ပြောင်းရန် လမ်းညွှန်ဘားရှိ အပြင်အဆင်ခလုတ်ကို သုံးပါ။ အောက်ပါ နမူနာတိုင်းသည် ၎င်း၏ တိုကင်နှင့် ချိတ်ထားသောကြောင့် ပြောင်းလဲမှုကို လိုက်နာသည်။",
     notFoundTitle: "ဤစာမျက်နှာသည် မြေပုံပေါ်တွင် မရှိပါ",
     notFoundBody: "ဖွင့်လိုက်သော လိပ်စာသည် ပြခန်း၏ အစိတ်အပိုင်း မဟုတ်ပါ။ သိပြီးသား စာမျက်နှာသို့ ပြန်ရန် အောက်ပါ လင့်ခ်တစ်ခုကို သုံးပါ။",
     goHome: "ပင်မစာမျက်နှာသို့ သွားရန်",
@@ -322,12 +310,12 @@ export const faqsByLang = {
     {
       question: "Who built these projects?",
       answer:
-        "Student teams from the University of Information Technology in Yangon built all four. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, and Lunaspis comes from Team INTERFELLAS. Anyar does not list a team name on this site.",
+        "Student teams from the University of Information Technology in Yangon built all five. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, Lunaspis comes from Team INTERFELLAS, and Garvesty comes from Team Phantom6. Anyar does not list a team name on this site.",
     },
     {
       question: "Which projects won awards?",
       answer:
-        "ChainSa won the Best Innovation Award, and Lunaspis won the Youth Scientific Excellence Award. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
+        "ChainSa won the Best Innovation Award, Lunaspis won the Youth Scientific Excellence Award, and Garvesty won the Outstanding Solution Award. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
     },
     {
       question: "Do the projects run on this website?",
@@ -337,7 +325,7 @@ export const faqsByLang = {
     {
       question: "What NASA data do the projects use?",
       answer:
-        "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station.",
+        "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station. Garvesty uses NASA POWER, GPM IMERG, SMAP, and MODIS.",
     },
     {
       question: "Do I need an account to open a live project?",
@@ -358,12 +346,12 @@ export const faqsByLang = {
     {
       question: "ဤပရောဂျက်များကို မည်သူ တည်ဆောက်ခဲ့သနည်း။",
       answer:
-        "ရန်ကုန်ရှိ သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် ကျောင်းသားအဖွဲ့များက လေးခုလုံးကို တည်ဆောက်ခဲ့သည်။ ChainSa သည် Team DUWIN မှ ဖြစ်ပြီး Mission: Moonbound သည် Team Star Devs မှ ဖြစ်ကာ Lunaspis သည် Team INTERFELLAS မှ ဖြစ်သည်။ Anyar အတွက် အဖွဲ့အမည်ကို ဤဆိုက်တွင် မဖော်ပြထားပါ။",
+        "ရန်ကုန်ရှိ သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် ကျောင်းသားအဖွဲ့များက ငါးခုလုံးကို တည်ဆောက်ခဲ့သည်။ ChainSa သည် Team DUWIN မှ ဖြစ်ပြီး Mission: Moonbound သည် Team Star Devs မှ ဖြစ်ကာ Lunaspis သည် Team INTERFELLAS မှ ဖြစ်သည်။ Garvesty သည် Team Phantom6 မှ ဖြစ်သည်။ Anyar အတွက် အဖွဲ့အမည်ကို ဤဆိုက်တွင် မဖော်ပြထားပါ။",
     },
     {
       question: "မည်သည့် ပရောဂျက်များ ဆုရခဲ့သနည်း။",
       answer:
-        "ChainSa သည် Best Innovation Award ရရှိပြီး Lunaspis သည် Youth Scientific Excellence Award ရရှိခဲ့သည်။ Mission: Moonbound နှင့် Anyar ကို NASA Space Apps Challenge 2026 အတွက် တင်ပြခဲ့သည်။",
+        "ChainSa သည် Best Innovation Award ရရှိပြီး Lunaspis သည် Youth Scientific Excellence Award ရရှိကာ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ Mission: Moonbound နှင့် Anyar ကို NASA Space Apps Challenge 2026 အတွက် တင်ပြခဲ့သည်။",
     },
     {
       question: "ပရောဂျက်များသည် ဤဝဘ်ဆိုက်ပေါ်တွင် အလုပ်လုပ်သလား။",
@@ -373,7 +361,7 @@ export const faqsByLang = {
     {
       question: "ပရောဂျက်များက မည်သည့် NASA ဒေတာကို သုံးသနည်း။",
       answer:
-        "ChainSa သည် NASA POWER လေ့လာချက်များကို သုံးသည်။ Mission: Moonbound သည် NASA SDO နှင့် NASA DONKI ကို သုံးသည်။ Anyar သည် NASA POWER, GPM IMERG, MODIS, SMAP နှင့် FAO သီးနှံပြက္ခဒိန်ကို သုံးသည်။ Lunaspis သည် ပတ်လမ်းကူးပြောင်းမှုနှင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းကို အာရုံစိုက်သည်။",
+        "ChainSa သည် NASA POWER လေ့လာချက်များကို သုံးသည်။ Mission: Moonbound သည် NASA SDO နှင့် NASA DONKI ကို သုံးသည်။ Anyar သည် NASA POWER, GPM IMERG, MODIS, SMAP နှင့် FAO သီးနှံပြက္ခဒိန်ကို သုံးသည်။ Lunaspis သည် ပတ်လမ်းကူးပြောင်းမှုနှင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းကို အာရုံစိုက်သည်။ Garvesty သည် NASA POWER, GPM IMERG, SMAP နှင့် MODIS ကို သုံးသည်။",
     },
     {
       question: "တိုက်ရိုက်ပရောဂျက် ဖွင့်ရန် အကောင့် လိုအပ်သလား။",

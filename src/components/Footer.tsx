@@ -5,9 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "@/components/LanguageProvider";
 import { isNavActive } from "@/lib/nav";
-import { navLinks, secondaryLinks, site } from "@/lib/site";
+import { navLinks, site } from "@/lib/site";
 
-const exploreLinks = [...navLinks, ...secondaryLinks];
+const exploreLinks = navLinks;
 
 export function Footer() {
   const pathname = usePathname();
@@ -29,7 +29,7 @@ export function Footer() {
             <h2 className="title-4 text-muted-on-strong">{t("explore")}</h2>
             {exploreLinks.map((link) => {
               const active = isNavActive(link.href, pathname);
-              const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
+              const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : "about");
               return (
                 <Link
                   key={link.href}

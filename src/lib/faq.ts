@@ -12,12 +12,12 @@ export const faqs: Faq[] = [
   {
     question: "Who built these projects?",
     answer:
-      "Student teams from the University of Information Technology in Yangon built all four. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, and Lunaspis comes from Team INTERFELLAS. Anyar does not list a team name on this site.",
+      "Student teams from the University of Information Technology in Yangon built all five. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, Lunaspis comes from Team INTERFELLAS, and Garvesty comes from Team Phantom6. Anyar does not list a team name on this site.",
   },
   {
     question: "Which projects won awards?",
     answer:
-      "ChainSa won the Best Innovation Award, and Lunaspis won the Youth Scientific Excellence Award. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
+      "ChainSa won the Best Innovation Award, Lunaspis won the Youth Scientific Excellence Award, and Garvesty won the Outstanding Solution Award. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
   },
   {
     question: "Do the projects run on this website?",
@@ -27,7 +27,7 @@ export const faqs: Faq[] = [
   {
     question: "What NASA data do the projects use?",
     answer:
-      "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station.",
+      "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station. Garvesty uses NASA POWER, GPM IMERG, SMAP, and MODIS.",
   },
   {
     question: "Do I need an account to open a live project?",

@@ -30,7 +30,6 @@ export function SearchDialog() {
       { href: "/", title: t("home"), detail: t("searchShowcase"), haystack: `${t("home")} home /` },
       { href: "/projects", title: t("projects"), detail: t("searchShowcase"), haystack: `${t("projects")} projects` },
       { href: "/about", title: t("about"), detail: t("searchShowcase"), haystack: `${t("about")} about` },
-      { href: "/foundations", title: t("foundations"), detail: t("searchShowcase"), haystack: `${t("foundations")} foundations` },
     ];
     const projectItems = projects.map((project) => {
       const localized = localizeProject(project, lang);

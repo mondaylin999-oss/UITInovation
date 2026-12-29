@@ -9,9 +9,9 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { useLanguage } from "@/components/LanguageProvider";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { isNavActive } from "@/lib/nav";
-import { navLinks, secondaryLinks, site } from "@/lib/site";
+import { navLinks, site } from "@/lib/site";
 
-const links = [...navLinks, ...secondaryLinks];
+const links = navLinks;
 
 export function Header() {
   const pathname = usePathname();
@@ -105,7 +105,7 @@ export function Header() {
         <nav className="nav-desktop" aria-label={t("primaryNav")}>
           {links.map((link) => {
             const active = isNavActive(link.href, pathname);
-            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
+            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : "about");
             return (
               <Link
                 key={link.href}
@@ -170,7 +170,7 @@ export function Header() {
         <nav className="mobile-drawer-nav" aria-label={t("mobileNav")}>
           {links.map((link, index) => {
             const active = isNavActive(link.href, pathname);
-            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : link.href === "/about" ? "about" : "foundations");
+            const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : "about");
             return (
               <Link
                 key={link.href}

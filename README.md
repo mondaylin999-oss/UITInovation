@@ -31,9 +31,10 @@ The current university logo was taken from the official UIT website so it can be
 
 ## Current project records
 
-Four project websites are published now. Two more will be added later, for a total of six.
+Five project websites are published now. One more can be added later, for a total of six.
 
 - ChainSa — Best Innovation Award — https://chainsa.vercel.app/ — https://github.com/mondaylin999-oss/ChainSa
 - Mission: Moonbound — Junior Astronaut Mission Trainer — https://stardevsnasa.vercel.app/ — https://github.com/Zagaw/Build_A_Junior_Astronaut_Mission_Trainer
 - Anyar — https://anyar-eta.vercel.app/ — https://github.com/felixpotar66/anyar
 - Lunaspis — Youth Scientific Excellence Award — https://lunaspis.com — https://github.com/DevHuang1/lunaspis
+- Garvesty — Outstanding Solution Award — https://velluz-dev.github.io/NASA/ — https://github.com/Alphathanlwin/NASA

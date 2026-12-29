@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 import { T } from "@/components/T";
 import { site } from "@/lib/site";
@@ -59,16 +58,12 @@ export default function AboutPage() {
           </section>
 
           <hr className="rule" />
-          <section className="about-section" aria-labelledby="foundations-title">
-            <h2 className="heading-4" id="foundations-title">
+          <section className="about-section" aria-labelledby="built-title">
+            <h2 className="heading-4" id="built-title">
               <T k="builtTitle" />
             </h2>
             <p className="body-7">
-              <T k="builtBody" />{" "}
-              <Link className="text-link" href="/foundations">
-                <T k="openFoundations" />
-              </Link>{" "}
-              <T k="builtBodyEnd" />
+              <T k="builtBody" />
             </p>
           </section>
           <hr className="rule" />

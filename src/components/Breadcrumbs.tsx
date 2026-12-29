@@ -35,11 +35,6 @@ function crumbsFor(pathname: string, tech: string | null, t: (key: MessageKey) =
     return crumbs;
   }
 
-  if (pathname === "/foundations") {
-    crumbs.push({ label: t("foundations") });
-    return crumbs;
-  }
-
   crumbs.push({ label: t("pageNotFound") });
   return crumbs;
 }

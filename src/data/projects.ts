@@ -434,6 +434,128 @@ export const projects: Project[] = [
         "Team INTERFELLAS received the Youth Scientific Excellence Award for Lunaspis, presented by the Myanmar Space Agency.",
     },
   },
+  {
+    id: "garvesty",
+    slug: "garvesty",
+    title: "Garvesty",
+    award: "Outstanding Solution Award",
+    tagline: "Seasonal crop-rotation support for the Ayeyarwady Delta, built on NASA Earth data.",
+    shortDescription:
+      "A bilingual decision-support tool that helps rice farmers in Myanmar’s Ayeyarwady Delta compare dry-season crop rotations with NASA observations.",
+    fullDescription:
+      "Garvesty was built for NASA Space Apps Challenge 2026, challenge 07, Field Shift: Adapting Farms with NASA Data. Public award posts name the team Phantom6. The repository README and submission notes use the name Team Garvesty. The live site is a public demo with no login. It builds a field profile from NASA POWER, GPM IMERG, SMAP, and MODIS, then ranks rice-to-rice, rice-to-mung-bean, and rice-to-black-gram options. The project ranks options. It does not predict yield, profit, or prices.",
+    problemStatement:
+      "Rice farmers in the Ayeyarwady Delta need a practical way to inspect NASA Earth observations for a specific field and compare dry-season rotations after the monsoon harvest. Grid-cell satellite values are easy to misread as field measurements, and missing readings should stay visible.",
+    solutionStatement:
+      "Garvesty turns those records into a live workspace: visitors can open a demo field, inspect labelled NASA values, compare three rotations, try what-if scenarios, and follow a simulated 3D season. Every environmental value shows its dataset and status, and missing data stays missing.",
+    objectives: [
+      "Present NASA Earth observation data for Ayeyarwady Delta fields in a clear, explorable interface.",
+      "Help visitors compare rice-to-rice, rice-to-mung-bean, and rice-to-black-gram rotations for a selected field.",
+      "Keep unavailable or incomplete observations visible as missing data rather than invented values.",
+      "Support both English and Myanmar in the project experience.",
+    ],
+    keyFeatures: [
+      "Home dashboard for four demo fields in Myaungmya, Pathein, Bogale, and Twante, with a recommended dry-season crop.",
+      "My Fields map, farmer measurements, and labelled NASA POWER, IMERG, SMAP, and MODIS conditions.",
+      "Simulated 3D field view of the rice harvest and the next crop, labelled SIMULATED.",
+      "Crop Planner that ranks three rotations and shows reasons, missing information, and a cited fertiliser guide.",
+      "Scenario controls for irrigation, planting delay, residual moisture, drainage, and dry-season rainfall.",
+      "Analysis log that visualises the nine analysis steps, and an English and Myanmar interface.",
+    ],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Python",
+      "FastAPI",
+      "Leaflet",
+      "Three.js",
+      "NASA POWER",
+      "GPM IMERG",
+      "SMAP",
+      "MODIS",
+    ],
+    coverImage: "/images/projects/garvesty/screens/01-home.png",
+    projectLogo: "/images/projects/garvesty/garvesty-logo.png",
+    liveDemoUrl: "https://velluz-dev.github.io/NASA/",
+    githubUrl: "https://github.com/Alphathanlwin/NASA",
+    teamName: "Phantom6",
+    teamMembers: [{ name: "Aung Thanlwin Oo", role: "Team lead" }],
+    teamNote:
+      "Aung Thanlwin Oo publicly identified himself as the Phantom6 team lead and a UIT computer science student. He named teammates in a LinkedIn post, but that published list does not separate the names, so this page does not split them. Individual roles besides the published lead were not confirmed. The repository README and submission notes use the name Team Garvesty.",
+    screenshots: [
+      {
+        src: "/images/projects/garvesty/screens/01-home.png",
+        alt: "Garvesty home screen for the Myaungmya demo field with a satellite map and a black gram recommendation",
+        caption: "Live home screen from velluz-dev.github.io/NASA.",
+      },
+      {
+        src: "/images/projects/garvesty/screens/02-fields.png",
+        alt: "Garvesty My Fields page with the Myaungmya demo field map and environmental conditions",
+        caption: "My Fields page for the Myaungmya demo field.",
+      },
+      {
+        src: "/images/projects/garvesty/screens/03-field-view.png",
+        alt: "Garvesty simulated 3D field view with rice ready for harvest and ranked next-crop options",
+        caption: "Simulated 3D field view labelled SIMULATED.",
+      },
+      {
+        src: "/images/projects/garvesty/screens/04-planner.png",
+        alt: "Garvesty Crop Planner recommending black gram after monsoon rice",
+        caption: "Crop Planner recommendation after the six farmer questions.",
+      },
+      {
+        src: "/images/projects/garvesty/screens/05-scenarios.png",
+        alt: "Garvesty Scenarios page comparing rotations after a 14-day planting delay",
+        caption: "Scenario comparison after a 14-day planting delay.",
+      },
+      {
+        src: "/images/projects/garvesty/screens/06-analysis.png",
+        alt: "Garvesty Analysis log showing the nine labelled analysis steps",
+        caption: "Analysis log of the nine labelled steps.",
+      },
+    ],
+    demoVideo: {
+      src: "/media/demos/garvesty.mp4",
+      poster: "/images/projects/garvesty/screens/01-home.png",
+      captions: "/media/demos/garvesty.vtt",
+      title: "Garvesty live walkthrough",
+      note: "No team-published demonstration video was found. This silent walkthrough was recorded from the live Garvesty website.",
+    },
+    timeline: [
+      {
+        date: "13 November 2026",
+        title: "Public repository created",
+        detail: "The Garvesty GitHub repository was created on 13 November 2026.",
+      },
+      challengeOpen,
+      {
+        date: "19 November 2026",
+        title: "Outstanding Solution Award",
+        detail:
+          "Aung Thanlwin Oo and YOUTHs publicly shared that Team Phantom6 received the Outstanding Solution Award for Garvesty.",
+      },
+      awardDay,
+      {
+        date: "20 November 2026",
+        title: "Global judging stage",
+        detail: "Aung Thanlwin Oo publicly shared that Garvesty was moving forward to the Global Judging Stage.",
+      },
+      {
+        date: "24 November 2026",
+        title: "Latest public code update",
+        detail: "The public Garvesty repository shows a later code push after the challenge.",
+      },
+    ],
+    achievement: {
+      title: "Outstanding Solution Award",
+      event: "NASA Space Apps Challenge Yangon 2026",
+      date: "19 November 2026",
+      confirmed: true,
+      detail:
+        "Team Phantom6 received the Outstanding Solution Award for Garvesty. Aung Thanlwin Oo and YOUTHs publicly shared the award. The Myanmar Space Agency listed Outstanding Solution Award among the Yangon outstanding awards.",
+    },
+  },
 ];
 
 export function getProject(slug: string) {
