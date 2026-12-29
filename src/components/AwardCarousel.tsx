@@ -7,14 +7,20 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { MediaImage } from "@/components/MediaImage";
 import { getAwardProjects } from "@/data/projects";
 import { localizeProject } from "@/lib/project-copy";
+import { rotateDaily } from "@/lib/rotation";
 
-const awards = getAwardProjects();
+const defaultAwards = getAwardProjects();
 
 export function AwardCarousel() {
   const { lang, t } = useLanguage();
+  const [awards, setAwards] = useState(defaultAwards);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const current = awards[index] ? localizeProject(awards[index], lang) : null;
+
+  useEffect(() => {
+    setAwards(rotateDaily(defaultAwards));
+  }, []);
 
   useEffect(() => {
     if (paused || awards.length < 2) return;
@@ -24,7 +30,7 @@ export function AwardCarousel() {
       setIndex((value) => (value + 1) % awards.length);
     }, 7000);
     return () => window.clearInterval(timer);
-  }, [paused]);
+  }, [awards.length, paused]);
 
   if (!current) return null;
 
