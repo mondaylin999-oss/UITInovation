@@ -556,6 +556,121 @@ export const projects: Project[] = [
         "Team Phantom6 received the Outstanding Solution Award for Garvesty. Aung Thanlwin Oo and YOUTHs publicly shared the award. The Myanmar Space Agency listed Outstanding Solution Award among the Yangon outstanding awards.",
     },
   },
+  {
+    id: "orbitbridge",
+    slug: "orbitbridge",
+    title: "OrbitBridge: Space Mission Architect",
+    award: "Honorable Mention Award",
+    tagline: "Design a spacecraft, plan its mission, and operate it in Earth orbit.",
+    shortDescription:
+      "An educational satellite mission sandbox where visitors plan a mission, assemble a spacecraft, check flight readiness, and operate the craft in Earth orbit.",
+    fullDescription:
+      "OrbitBridge: Space Mission Architect is the showcase name for the live project titled OrbitBridge: Mission Architect. Team Push2Mars built it for NASA Space Apps Challenge 2026. The live site is a Godot 4 WebAssembly game with no login. Players move from Mission Control through Mission Creator, Spacecraft Builder, Flight Readiness, Mission Operations, and Debrief. Five prepared missions are available: Estuary Watch, Tropical Forest Watch, Polar Ice Survey, Communication, and Weather Monitoring. The repository README states that orbits, coverage, and many component values are simplified educational illustrations, not physical forecasts.",
+    problemStatement:
+      "Satellite mission design combines objectives, budgets, spacecraft parts, launch limits, power, storage, and ground contact. Those trade-offs are hard to inspect without a single place to try a design and see the result.",
+    solutionStatement:
+      "OrbitBridge turns that loop into a playable sandbox: visitors can start from a preset or a custom mission, choose spacecraft parts, resolve readiness checks, operate the craft, and review a scored debrief before trying another design.",
+    objectives: [
+      "Let visitors plan a satellite mission with an objective, targets, duration, and budget.",
+      "Show how spacecraft parts, mass, power, and launch choices affect flight readiness.",
+      "Let visitors operate a simplified Earth-orbit mission and review the calculated result.",
+      "Support both English and Myanmar in the project experience.",
+    ],
+    keyFeatures: [
+      "Mission Control with a custom mission start and five prepared presets.",
+      "Mission Creator for name, objective, targets, observation goals, duration, and budget, with an illustrative orbit preview.",
+      "Spacecraft Builder for bus, instrument, solar panels, battery, radio, storage, launcher, and orbit, with a 3D preview.",
+      "Flight Readiness checks for configuration, budget, mass, launcher capacity, and power.",
+      "Mission Operations for observations, data return, energy, and storage during a simulated orbit.",
+      "Debrief with score, goal explanations, run history, retry, and design comparison, plus English and Myanmar.",
+    ],
+    technologies: ["Godot 4", "GDScript", "WebAssembly"],
+    coverImage: "/images/projects/orbitbridge/screens/01-home.png",
+    projectLogo: "/images/projects/orbitbridge/orbitbridge-logo.png",
+    liveDemoUrl: "https://orbitbridge-mission-architect.netlify.app",
+    githubUrl: "https://github.com/taite-ang-saiyin/orbitbridge-mission-architect",
+    teamName: "Push2Mars",
+    teamMembers: [{ name: "Thiri Shwe Sin Htun", role: unpublishedRole }],
+    teamNote:
+      "Thiri Shwe Sin Htun publicly identified herself as a Push2Mars teammate and named the project OrbitBridge Mission Architect. The full roster and individual roles were not published.",
+    screenshots: [
+      {
+        src: "/images/projects/orbitbridge/screens/01-home.png",
+        alt: "OrbitBridge home screen with Start Mission, Settings, and Quit over Earth at night",
+        caption: "Live home screen from orbitbridge-mission-architect.netlify.app.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/02-mission-control.png",
+        alt: "OrbitBridge Mission Control with Earth orbit preview and five mission presets",
+        caption: "Mission Control with custom start and prepared presets.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/03-mission-creator.png",
+        alt: "OrbitBridge Mission Creator for the Estuary Watch preset with a polar orbit preview",
+        caption: "Mission Creator after choosing the Estuary Watch preset.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/04-spacecraft-builder.png",
+        alt: "OrbitBridge Satellite Builder with a 3D spacecraft preview and body and solar panel choices",
+        caption: "Satellite Builder with the default starter design.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/05-flight-readiness.png",
+        alt: "OrbitBridge Flight Readiness checklist with passing checks for Estuary Watch",
+        caption: "Flight Readiness checks before launch.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/06-mission-operations.png",
+        alt: "OrbitBridge Mission Operations showing Estuary Watch paused over Earth",
+        caption: "Mission Operations with orbit playback and resource totals.",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/07-debrief.png",
+        alt: "OrbitBridge Mission debrief showing Estuary Watch reached all goals with a score of 100",
+        caption: "Mission debrief after Estuary Watch reached all goals.",
+      },
+    ],
+    demoVideo: {
+      src: "/media/demos/orbitbridge.mp4",
+      poster: "/images/projects/orbitbridge/screens/01-home.png",
+      captions: "/media/demos/orbitbridge.vtt",
+      title: "OrbitBridge live walkthrough",
+      note: "No team-published demonstration video was found. This silent walkthrough was recorded from the live OrbitBridge website.",
+    },
+    timeline: [
+      {
+        date: "11 November 2026",
+        title: "Public repository created",
+        detail: "The OrbitBridge GitHub repository was created on 11 November 2026.",
+      },
+      challengeOpen,
+      {
+        date: "15 November 2026",
+        title: "Challenge build published",
+        detail: "The public repository’s last recorded push during the challenge weekend was on 15 November 2026.",
+      },
+      {
+        date: "19 November 2026",
+        title: "Honorable Mention Award",
+        detail:
+          "Thiri Shwe Sin Htun publicly shared that Team Push2Mars received an Honorable Mention Award for OrbitBridge Mission Architect.",
+      },
+      awardDay,
+      {
+        date: "Live site",
+        title: "Mission Architect published",
+        detail: "The playable WebAssembly build is published at orbitbridge-mission-architect.netlify.app.",
+      },
+    ],
+    achievement: {
+      title: "Honorable Mention Award",
+      event: "NASA Space Apps Challenge Yangon 2026",
+      date: "19 November 2026",
+      confirmed: true,
+      detail:
+        "Team Push2Mars received an Honorable Mention Award for OrbitBridge Mission Architect. Thiri Shwe Sin Htun publicly shared the award on 19 November 2026. The Myanmar Space Agency award report listed the special and outstanding awards and did not name this honorable mention.",
+    },
+  },
 ];
 
 export function getProject(slug: string) {

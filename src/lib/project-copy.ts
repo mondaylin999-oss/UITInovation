@@ -429,6 +429,112 @@ const myanmarCopy: Record<string, ProjectCopy> = {
       },
     ],
   },
+  orbitbridge: {
+    tagline: "အာကာသယာဉ်ကို ဒီဇိုင်းဆွဲ၊ မစ်ရှင်ကို စီစဉ်ပြီး ကမ္ဘာပတ်လမ်းတွင် လည်ပတ်ပါ။",
+    shortDescription:
+      "မစ်ရှင်စီစဉ်ခြင်း၊ အာကာသယာဉ် တပ်ဆင်ခြင်း၊ ပျံသန်းအဆင်သင့် စစ်ဆေးခြင်းနှင့် ကမ္ဘာပတ်လမ်းတွင် လည်ပတ်ခြင်းတို့ကို စမ်းနိုင်သော ပညာပေး ဂြိုဟ်တုမစ်ရှင် သဲပုံး။",
+    fullDescription:
+      "OrbitBridge: Space Mission Architect သည် တိုက်ရိုက်ပရောဂျက် OrbitBridge: Mission Architect အတွက် ဤပြခန်းတွင် သုံးသော အမည် ဖြစ်သည်။ Team Push2Mars က NASA Space Apps Challenge 2026 အတွက် တည်ဆောက်ခဲ့သည်။ တိုက်ရိုက်ဆိုက်သည် အကောင့်မလိုသော Godot 4 WebAssembly ဂိမ်း ဖြစ်သည်။ ကစားသူများသည် Mission Control မှ Mission Creator၊ Spacecraft Builder၊ Flight Readiness၊ Mission Operations နှင့် Debrief သို့ သွားသည်။ Estuary Watch, Tropical Forest Watch, Polar Ice Survey, Communication နှင့် Weather Monitoring ဟူသော ကြိုတင်မစ်ရှင် ငါးခု ရှိသည်။ သိုလှောင်ရုံ README က ပတ်လမ်း၊ လွှမ်းခြုံမှုနှင့် အစိတ်အပိုင်းတန်ဖိုးများစွာသည် ရိုးရှင်းသော ပညာပေး ပုံဖော်ချက်များ ဖြစ်ပြီး ရုပ်ပိုင်းဆိုင်ရာ ခန့်မှန်းချက် မဟုတ်ကြောင်း ဖော်ပြသည်။",
+    problemStatement:
+      "ဂြိုဟ်တုမစ်ရှင် ဒီဇိုင်းတွင် ရည်မှန်းချက်၊ ဘတ်ဂျက်၊ အာကာသယာဉ် အစိတ်အပိုင်း၊ လွှတ်တင်ကန့်သတ်ချက်၊ ပါဝါ၊ သိုလှောင်မှုနှင့် မြေပြင်ဆက်သွယ်မှုတို့ ပေါင်းစပ်နေသည်။ ဒီဇိုင်းတစ်ခုကို စမ်းပြီး ရလဒ်ကို မြင်ရန် တစ်နေရာတည်း မရှိလျှင် ထိုအပေးအယူများကို ကြည့်ရန် ခက်သည်။",
+    solutionStatement:
+      "OrbitBridge သည် ထိုလုပ်ငန်းစဉ်ကို ကစားနိုင်သော သဲပုံးအဖြစ် ပြောင်းသည်။ ဧည့်သည်များသည် ကြိုတင်မစ်ရှင် သို့မဟုတ် စိတ်ကြိုက်မစ်ရှင်ဖြင့် စတင်၊ အာကာသယာဉ် အစိတ်အပိုင်း ရွေး၊ အဆင်သင့်စစ်ဆေးမှုများကို ဖြေရှင်း၊ ယာဉ်ကို လည်ပတ်ပြီး အမှတ်ပေး Debrief ကို ကြည့်ကာ နောက်ဒီဇိုင်းကို ထပ်စမ်းနိုင်သည်။",
+    award: "Honorable Mention Award",
+    achievementTitle: "Honorable Mention Award",
+    achievementDetail:
+      "Team Push2Mars သည် OrbitBridge Mission Architect အတွက် Honorable Mention Award ရရှိခဲ့သည်။ Thiri Shwe Sin Htun က ၁၉ နိုဝင်ဘာ ၂၀၂၆ တွင် ဆုကို အများပြည်သူသို့ မျှဝေခဲ့သည်။ မြန်မာအာကာသအေဂျင်စီ၏ ဆုအစီရင်ခံစာတွင် အထူးဆုနှင့် ထူးချွန်ဆုများကို ဖော်ပြထားပြီး ဤဂုဏ်ပြုဆုကို အမည်မဖော်ပြပါ။",
+    achievementEvent: "NASA Space Apps Challenge Yangon 2026",
+    achievementDate: "၁၉ နိုဝင်ဘာ ၂၀၂၆",
+    objectives: [
+      "ရည်မှန်းချက်၊ ပစ်မှတ်၊ ကြာချိန်နှင့် ဘတ်ဂျက်ဖြင့် ဂြိုဟ်တုမစ်ရှင်ကို စီစဉ်နိုင်ရန်။",
+      "အာကာသယာဉ် အစိတ်အပိုင်း၊ ဒြပ်ထု၊ ပါဝါနှင့် လွှတ်တင်ရွေးချယ်မှုများက ပျံသန်းအဆင်သင့်ဖြစ်မှုကို မည်သို့ သက်ရောက်သည်ကို ပြရန်။",
+      "ရိုးရှင်းသော ကမ္ဘာပတ်လမ်း မစ်ရှင်ကို လည်ပတ်ပြီး တွက်ချက်ထားသော ရလဒ်ကို ပြန်လည်သုံးသပ်နိုင်ရန်။",
+      "ပရောဂျက်အတွေ့အကြုံတွင် အင်္ဂလိပ်နှင့် မြန်မာ နှစ်ဘာသာကို ပံ့ပိုးရန်။",
+    ],
+    keyFeatures: [
+      "စိတ်ကြိုက်မစ်ရှင် စတင်မှုနှင့် ကြိုတင်မစ်ရှင် ငါးခု ပါသော Mission Control။",
+      "အမည်၊ ရည်မှန်းချက်၊ ပစ်မှတ်၊ လေ့လာရေးပန်းတိုင်၊ ကြာချိန်နှင့် ဘတ်ဂျက်အတွက် Mission Creator နှင့် ပုံဖော်ထားသော ပတ်လမ်းအစမ်းမြင်ကွင်း။",
+      "ဘတ်စ်၊ ကိရိယာ၊ ဆိုလာပြား၊ ဘက်ထရီ၊ ရေဒီယို၊ သိုလှောင်မှု၊ လွှတ်တင်ယာဉ်နှင့် ပတ်လမ်း ရွေးချယ်နိုင်သော Spacecraft Builder နှင့် ၃D အစမ်းမြင်ကွင်း။",
+      "ဖွဲ့စည်းပုံ၊ ဘတ်ဂျက်၊ ဒြပ်ထု၊ လွှတ်တင်ယာဉ် စွမ်းရည်နှင့် ပါဝါအတွက် Flight Readiness စစ်ဆေးမှုများ။",
+      "ပုံစံတူ ပတ်လမ်းအတွင်း လေ့လာချက်၊ ဒေတာပြန်ပို့မှု၊ စွမ်းအင်နှင့် သိုလှောင်မှုအတွက် Mission Operations။",
+      "အမှတ်၊ ပန်းတိုင်ရှင်းလင်းချက်၊ လည်ပတ်မှတ်တမ်း၊ ထပ်စမ်းမှုနှင့် ဒီဇိုင်းနှိုင်းယှဉ်မှု ပါသော Debrief နှင့် အင်္ဂလိပ်၊ မြန်မာ မျက်နှာပြင်။",
+    ],
+    teamNote:
+      "Thiri Shwe Sin Htun သည် မိမိကိုယ်ကို Push2Mars အဖွဲ့ဝင်အဖြစ် အများပြည်သူသို့ ဖော်ပြပြီး ပရောဂျက်ကို OrbitBridge Mission Architect ဟု ခေါ်ခဲ့သည်။ အဖွဲ့ဝင်စာရင်းအပြည့်နှင့် တစ်ဦးချင်း အခန်းကဏ္ဍများကို မဖော်ပြထားပါ။",
+    demoNote: "အဖွဲ့က ထုတ်ပြန်သော သရုပ်ပြဗီဒီယို မတွေ့ပါ။ ဤအသံမပါ လမ်းညွှန်ကို တိုက်ရိုက် OrbitBridge ဝဘ်ဆိုက်မှ မှတ်တမ်းတင်ထားသည်။",
+    demoTitle: "OrbitBridge တိုက်ရိုက် လမ်းညွှန်",
+    timeline: [
+      {
+        date: "၁၁ နိုဝင်ဘာ ၂၀၂၆",
+        title: "အများပြည်သူ သိုလှောင်ရုံ ဖန်တီး",
+        detail: "OrbitBridge GitHub သိုလှောင်ရုံကို ၁၁ နိုဝင်ဘာ ၂၀၂၆ တွင် ဖန်တီးခဲ့သည်။",
+      },
+      {
+        date: "၁၄ နိုဝင်ဘာ ၂၀၂၆",
+        title: "UIT တွင် ပြိုင်ပွဲ စတင်",
+        detail:
+          "NASA Space Apps Challenge Yangon 2026 သည် မြန်မာအာကာသအေဂျင်စီ၏ ပံ့ပိုးမှုဖြင့် သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်တွင် စတင်ခဲ့သည်။",
+      },
+      {
+        date: "၁၅ နိုဝင်ဘာ ၂၀၂၆",
+        title: "ပြိုင်ပွဲ တည်ဆောက်မှု ထုတ်ပြန်",
+        detail: "အများပြည်သူ သိုလှောင်ရုံ၏ ပြိုင်ပွဲစနေ၊ တနင်္ဂနွေအတွင်း နောက်ဆုံး မှတ်တမ်းတင် ကုဒ်တင်မှုသည် ၁၅ နိုဝင်ဘာ ၂၀၂၆ တွင် ဖြစ်သည်။",
+      },
+      {
+        date: "၁၉ နိုဝင်ဘာ ၂၀၂၆",
+        title: "Honorable Mention Award",
+        detail:
+          "Thiri Shwe Sin Htun က Team Push2Mars သည် OrbitBridge Mission Architect အတွက် Honorable Mention Award ရရှိကြောင်း အများပြည်သူသို့ မျှဝေခဲ့သည်။",
+      },
+      {
+        date: "၁၉ နိုဝင်ဘာ ၂၀၂၆",
+        title: "ရန်ကုန် ဆုပေးပွဲ",
+        detail: "မြန်မာအာကာသအေဂျင်စီက NASA Space Apps Challenge Yangon 2026 အတွက် ဒေသဆိုင်ရာ ဆုပေးပွဲကို ကျင်းပခဲ့သည်။",
+      },
+      {
+        date: "တိုက်ရိုက်ဆိုက်",
+        title: "Mission Architect ထုတ်ပြန်",
+        detail: "ကစားနိုင်သော WebAssembly တည်ဆောက်မှုကို orbitbridge-mission-architect.netlify.app တွင် ထုတ်ပြန်ထားသည်။",
+      },
+    ],
+    screenshots: [
+      {
+        src: "/images/projects/orbitbridge/screens/01-home.png",
+        alt: "ညအချိန် ကမ္ဘာပေါ်တွင် Start Mission, Settings နှင့် Quit ပါသော OrbitBridge ပင်မမျက်နှာပြင်",
+        caption: "orbitbridge-mission-architect.netlify.app မှ တိုက်ရိုက် ပင်မမျက်နှာပြင်။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/02-mission-control.png",
+        alt: "ကမ္ဘာပတ်လမ်း အစမ်းမြင်ကွင်းနှင့် မစ်ရှင်ကြိုတင်သတ်မှတ်ချက် ငါးခု ပါသော OrbitBridge Mission Control",
+        caption: "စိတ်ကြိုက်စတင်မှုနှင့် ကြိုတင်မစ်ရှင်များ ပါသော Mission Control။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/03-mission-creator.png",
+        alt: "ဝင်ရိုးစွန်း ပတ်လမ်း အစမ်းမြင်ကွင်းနှင့် Estuary Watch ကြိုတင်မစ်ရှင်အတွက် OrbitBridge Mission Creator",
+        caption: "Estuary Watch ကြိုတင်မစ်ရှင် ရွေးပြီးနောက် Mission Creator။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/04-spacecraft-builder.png",
+        alt: "၃D အာကာသယာဉ် အစမ်းမြင်ကွင်းနှင့် ကိုယ်ထည်၊ ဆိုလာပြား ရွေးချယ်မှုများ ပါသော OrbitBridge Satellite Builder",
+        caption: "မူလ စတင်ဒီဇိုင်းနှင့် Satellite Builder။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/05-flight-readiness.png",
+        alt: "Estuary Watch အတွက် အောင်မြင်သော စစ်ဆေးမှုများ ပါသော OrbitBridge Flight Readiness စာရင်း",
+        caption: "လွှတ်တင်မီ Flight Readiness စစ်ဆေးမှုများ။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/06-mission-operations.png",
+        alt: "ကမ္ဘာပေါ်တွင် Estuary Watch ကို ခေတ္တရပ်ထားသော OrbitBridge Mission Operations",
+        caption: "ပတ်လမ်း ဖွင့်ခြင်းနှင့် အရင်းအမြစ် စုစုပေါင်းများ ပါသော Mission Operations။",
+      },
+      {
+        src: "/images/projects/orbitbridge/screens/07-debrief.png",
+        alt: "Estuary Watch သည် ပန်းတိုင်အားလုံး ပြည့်ပြီး အမှတ် ၁၀၀ ရကြောင်း ပြသော OrbitBridge Mission debrief",
+        caption: "Estuary Watch ပန်းတိုင်အားလုံး ပြည့်ပြီးနောက် Mission debrief။",
+      },
+    ],
+  },
 };
 
 export function localizeProject(project: Project, lang: Lang): Project {
