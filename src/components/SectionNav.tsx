@@ -11,7 +11,6 @@ const baseSections: { id: string; key: MessageKey }[] = [
   { id: "credentials", key: "credentials" },
   { id: "demo", key: "demoShort" },
   { id: "timeline", key: "timeline" },
-  { id: "team", key: "team" },
   { id: "tools", key: "tools" },
 ];
 

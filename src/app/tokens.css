@@ -153,20 +153,27 @@
   --duration-700: 700ms;
 
   /* Typography: faces
-     Headings: Poppins (Arial fallback). Body: Lora (Georgia fallback).
-     Mono: Geist Mono, used only for code, data and numbers. */
+     Headings and body: Poppins (Arial fallback).
+     Myanmar: Pyidaungsu.
+     Mono: Geist Mono, used only for code, data and numbers.
+     Myanmar type is scaled so 14px Myanmar matches 11px English. */
   --font-heading: var(--font-poppins), Poppins, Arial, sans-serif;
-  --font-body: var(--font-lora), Lora, Georgia, serif;
+  --font-body: var(--font-poppins), Poppins, Arial, sans-serif;
   --font-data: var(--font-geist-mono), "Geist Mono", ui-monospace, monospace;
+  --type-scale: 1;
+}
+
+html[data-lang="my"] {
+  --type-scale: 1.272727;
 }
 
 /* Color System / Light mode: every value is an alias to a Core Color */
 :root {
   /* Surface */
-  --color-surface-primary: var(--color-grayscale-00);
-  --color-surface-secondary: var(--color-grayscale-50);
-  --color-surface-subtle: var(--color-grayscale-100);
-  --color-surface-raised: var(--color-grayscale-00);
+  --color-surface-primary: #ffffff;
+  --color-surface-secondary: #f4f6f7;
+  --color-surface-subtle: #e8eef0;
+  --color-surface-raised: #ffffff;
   --color-surface-strong: var(--color-grayscale-1000);
   --color-surface-inverted: var(--color-grayscale-1000);
   --color-surface-error: var(--color-red-600);
@@ -348,60 +355,60 @@
 }
 
 .heading-1 {
-  font-size: 30px;
-  line-height: 36px;
+  font-size: calc(28px * var(--type-scale));
+  line-height: calc(36px * var(--type-scale));
   letter-spacing: -0.01em;
 }
 
 .heading-2 {
-  font-size: 30px;
-  line-height: 36px;
+  font-size: calc(28px * var(--type-scale));
+  line-height: calc(36px * var(--type-scale));
   letter-spacing: -0.01em;
 }
 
 .heading-3 {
-  font-size: 24px;
-  line-height: 32px;
+  font-size: calc(22px * var(--type-scale));
+  line-height: calc(30px * var(--type-scale));
   letter-spacing: -0.01em;
 }
 
 .heading-4 {
-  font-size: 24px;
-  line-height: 32px;
+  font-size: calc(22px * var(--type-scale));
+  line-height: calc(30px * var(--type-scale));
 }
 
 .heading-5 {
-  font-size: 24px;
-  line-height: 32px;
+  font-size: calc(20px * var(--type-scale));
+  line-height: calc(28px * var(--type-scale));
 }
 
 .heading-6 {
-  font-size: 20px;
-  line-height: 28px;
+  font-size: calc(18px * var(--type-scale));
+  line-height: calc(26px * var(--type-scale));
 }
 
 @media (min-width: 768px) {
   .heading-1 {
-    font-size: 60px;
-    line-height: 60px;
+    font-size: calc(40px * var(--type-scale));
+    line-height: calc(48px * var(--type-scale));
     letter-spacing: -0.02em;
   }
 
   .heading-2 {
-    font-size: 48px;
-    line-height: 48px;
+    font-size: calc(32px * var(--type-scale));
+    line-height: calc(40px * var(--type-scale));
     letter-spacing: -0.02em;
   }
 
   .heading-3 {
-    font-size: 36px;
-    line-height: 40px;
+    font-size: calc(26px * var(--type-scale));
+    line-height: calc(34px * var(--type-scale));
     letter-spacing: -0.01em;
   }
 
   .heading-4 {
-    font-size: 30px;
-    line-height: 36px;
+    font-size: calc(22px * var(--type-scale));
+    line-height: calc(30px * var(--type-scale));
     letter-spacing: -0.01em;
   }
 }
@@ -418,28 +425,28 @@
 }
 
 .title-1 {
-  font-size: 20px;
-  line-height: 28px;
+  font-size: calc(20px * var(--type-scale));
+  line-height: calc(28px * var(--type-scale));
 }
 
 .title-2 {
-  font-size: 18px;
-  line-height: 28px;
+  font-size: calc(18px * var(--type-scale));
+  line-height: calc(28px * var(--type-scale));
 }
 
 .title-3 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
 }
 
 .title-4 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
 }
 
 .title-5 {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: calc(12px * var(--type-scale));
+  line-height: calc(16px * var(--type-scale));
 }
 
 .body-1,
@@ -457,50 +464,50 @@
 }
 
 .body-1 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
   font-weight: 600;
 }
 
 .body-2 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
   font-weight: 500;
 }
 
 .body-3 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
   font-weight: 400;
 }
 
 .body-4 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
   font-weight: 600;
 }
 
 .body-5 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
   font-weight: 500;
 }
 
 .body-6 {
-  font-size: 16px;
-  line-height: 26px;
+  font-size: calc(15px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
   font-weight: 400;
 }
 
 .body-7 {
-  font-size: 18px;
-  line-height: 30px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(26px * var(--type-scale));
   font-weight: 400;
 }
 
 .body-8 {
-  font-size: 20px;
-  line-height: 32px;
+  font-size: calc(17px * var(--type-scale));
+  line-height: calc(28px * var(--type-scale));
   font-weight: 400;
 }
 
@@ -513,23 +520,23 @@
 }
 
 .button-lg {
-  font-size: 18px;
-  line-height: 28px;
+  font-size: calc(16px * var(--type-scale));
+  line-height: calc(24px * var(--type-scale));
 }
 
 .button-md {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(15px * var(--type-scale));
+  line-height: calc(22px * var(--type-scale));
 }
 
 .button-sm {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
 }
 
 .button-xsm {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: calc(12px * var(--type-scale));
+  line-height: calc(16px * var(--type-scale));
 }
 
 .caption-1,
@@ -543,32 +550,32 @@
 }
 
 .caption-1 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(22px * var(--type-scale));
   font-weight: 500;
 }
 
 .caption-2 {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: calc(14px * var(--type-scale));
+  line-height: calc(22px * var(--type-scale));
   font-weight: 400;
 }
 
 .caption-3 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(13px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
   font-weight: 600;
 }
 
 .caption-4 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(13px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
   font-weight: 500;
 }
 
 .caption-5 {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: calc(13px * var(--type-scale));
+  line-height: calc(20px * var(--type-scale));
   font-weight: 400;
 }
 

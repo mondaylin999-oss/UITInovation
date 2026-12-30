@@ -3,7 +3,6 @@ import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { AwardCarousel } from "@/components/AwardCarousel";
 import { FaqList } from "@/components/FaqList";
 import { GroundTrack } from "@/components/GroundTrack";
-import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { ProjectGrid } from "@/components/ProjectGrid";
 import { Reveal } from "@/components/Reveal";
 import { T } from "@/components/T";
@@ -16,7 +15,6 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd()) }} />
 
       <section className="hero" aria-labelledby="hero-title">
-        <HeroBackdrop />
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="hero-kicker caption-1">

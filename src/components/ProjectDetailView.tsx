@@ -41,13 +41,6 @@ export function ProjectDetailView({ project }: { project: Project }) {
             </p>
             <h1 className="heading-2">{localized.title}</h1>
             <p className="detail-tagline body-8">{localized.tagline}</p>
-            <div className="detail-meta">
-              {localized.teamName ? (
-                <p className="caption-1 text-tertiary">
-                  {t("teamPrefix")} {localized.teamName}
-                </p>
-              ) : null}
-            </div>
             <ShareButton title={localized.title} text={localized.shortDescription} />
           </div>
           <figure className="detail-cover">
@@ -181,39 +174,6 @@ export function ProjectDetailView({ project }: { project: Project }) {
               </ol>
             </section>
 
-            <section className="project-section" id="team" aria-labelledby="team-title">
-              <h2 className="heading-5" id="team-title">
-                {t("team")}
-              </h2>
-              {localized.teamName ? (
-                <p className="body-7">
-                  {t("teamPrefix")} {localized.teamName}
-                </p>
-              ) : null}
-              {localized.teamMembers && localized.teamMembers.length > 0 ? (
-                <ul className="team-grid">
-                  {localized.teamMembers.map((member) => (
-                    <li key={member.name} className="team-card">
-                      <span className="team-avatar" aria-hidden="true">
-                        {member.name
-                          .split(" ")
-                          .slice(0, 2)
-                          .map((part) => part[0])
-                          .join("")}
-                      </span>
-                      <span>
-                        <span className="title-3">{member.name}</span>
-                        <span className="caption-1 text-tertiary">{member.role}</span>
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="body-7">{t("namesMissing")}</p>
-              )}
-              {localized.teamNote ? <p className="body-6 text-tertiary">{localized.teamNote}</p> : null}
-            </section>
-
             <section className="project-section" id="tools" aria-labelledby="tools-title">
               <h2 className="heading-5" id="tools-title">
                 {t("tools")}
@@ -244,12 +204,6 @@ export function ProjectDetailView({ project }: { project: Project }) {
                 <dt className="caption-4">{t("award")}</dt>
                 <dd className="title-3">{localized.award}</dd>
               </div>
-              {localized.teamName ? (
-                <div>
-                  <dt className="caption-4">{t("team")}</dt>
-                  <dd className="title-3">{localized.teamName}</dd>
-                </div>
-              ) : null}
               <div>
                 <dt className="caption-4">{t("toolsLabel")}</dt>
                 <dd className="title-3">

@@ -82,10 +82,7 @@ export function AwardCarousel() {
               </Link>
             </h3>
             <p className="body-7">{current.achievement.detail}</p>
-            <p className="caption-1 text-tertiary">
-              {current.teamName ? `${t("teamPrefix")} ${current.teamName} · ` : ""}
-              {current.achievement.date}
-            </p>
+            <p className="caption-1 text-tertiary">{current.achievement.date}</p>
             <div className="award-carousel-controls">
               <button className="icon-button" type="button" aria-label={t("previousAward")} onClick={() => move(-1)}>
                 <ArrowLeft size={18} weight="regular" aria-hidden="true" />

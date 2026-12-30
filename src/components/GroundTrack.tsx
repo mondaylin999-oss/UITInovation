@@ -1,9 +1,9 @@
 export function GroundTrack() {
   return (
-    <figure className="track-panel glass-card">
+    <figure className="track-panel">
       <div className="track-head">
-        <span className="caption-4 mono text-muted-on-strong">Ground track</span>
-        <span className="caption-4 mono text-muted-on-strong">Yangon, Myanmar</span>
+        <span className="caption-4 mono">Ground track</span>
+        <span className="caption-4 mono">Yangon, Myanmar</span>
       </div>
       <svg
         className="track-svg"
@@ -28,8 +28,8 @@ export function GroundTrack() {
         </g>
       </svg>
       <figcaption className="track-foot">
-        <span className="caption-5 mono text-muted-on-strong">16.84° N, 96.17° E</span>
-        <span className="caption-5 mono text-muted-on-strong">NASA Space Apps, Yangon</span>
+        <span className="caption-5 mono">16.84° N, 96.17° E</span>
+        <span className="caption-5 mono">NASA Space Apps, Yangon</span>
       </figcaption>
     </figure>
   );

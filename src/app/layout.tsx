@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist_Mono, Lora, Poppins } from "next/font/google";
+import { Geist_Mono, Poppins } from "next/font/google";
 import localFont from "next/font/local";
 import { Suspense } from "react";
 import { BackToTop } from "@/components/BackToTop";
@@ -20,12 +20,6 @@ const poppins = Poppins({
   display: "swap",
 });
 
-const lora = Lora({
-  subsets: ["latin"],
-  variable: "--font-lora",
-  display: "swap",
-});
-
 const geistMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-geist-mono",
@@ -34,12 +28,14 @@ const geistMono = Geist_Mono({
 
 const myanmar = localFont({
   src: [
-    { path: "../fonts/NotoSansMyanmar-Regular.ttf", weight: "400", style: "normal" },
-    { path: "../fonts/NotoSansMyanmar-Medium.ttf", weight: "500", style: "normal" },
-    { path: "../fonts/NotoSansMyanmar-SemiBold.ttf", weight: "600", style: "normal" },
+    { path: "../fonts/Pyidaungsu-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../fonts/Pyidaungsu-Bold.ttf", weight: "500", style: "normal" },
+    { path: "../fonts/Pyidaungsu-Bold.ttf", weight: "600", style: "normal" },
+    { path: "../fonts/Pyidaungsu-Bold.ttf", weight: "700", style: "normal" },
   ],
   variable: "--font-myanmar",
   display: "swap",
+  adjustFontFallback: false,
 });
 
 const themeScript = `(function(){try{var t=localStorage.getItem("uit-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;var l=localStorage.getItem("uit-lang");if(l!=="en"&&l!=="my"){l="en";}document.documentElement.lang=l;document.documentElement.dataset.lang=l;}catch(e){}})();`;
@@ -62,7 +58,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f8f8" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
     { media: "(prefers-color-scheme: dark)", color: "#0e1a1f" },
   ],
 };
@@ -71,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${poppins.variable} ${lora.variable} ${geistMono.variable} ${myanmar.variable}`}
+      className={`${poppins.variable} ${geistMono.variable} ${myanmar.variable}`}
       suppressHydrationWarning
     >
       <head>

@@ -25,11 +25,6 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
           </Link>
         </h3>
         <p className="mission-desc body-7">{localized.shortDescription}</p>
-        {localized.teamName ? (
-          <p className="caption-1 text-tertiary">
-            {t("teamPrefix")} {localized.teamName}
-          </p>
-        ) : null}
       </div>
 
       <div className="project-row-meta glass-card">
