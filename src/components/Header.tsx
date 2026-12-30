@@ -22,7 +22,6 @@ export function Header() {
   const drawerRef = useRef<HTMLDivElement>(null);
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
   const wasOpen = useRef(false);
-  const [shortcut, setShortcut] = useState("Ctrl K");
 
   useEffect(() => {
     setOpen(false);
@@ -33,10 +32,6 @@ export function Header() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  useEffect(() => {
-    if (/Mac|iPhone|iPad/.test(navigator.platform)) setShortcut("⌘K");
   }, []);
 
   useEffect(() => {
@@ -101,9 +96,8 @@ export function Header() {
         <Link href="/" className="brand" aria-label={t("uitHome")} onClick={() => setOpen(false)}>
           <Image src={site.logo} alt="" width={44} height={44} className="brand-logo" loading="eager" />
           <span className="brand-copy">
-            <span className="brand-university title-4">{t("universityName")}</span>
-            <span className="brand-name caption-4">UIT Innovation</span>
             <span className="brand-short title-3">UIT</span>
+            <span className="brand-name caption-4">UIT Innovation</span>
           </span>
         </Link>
         <nav className="nav-desktop" aria-label={t("primaryNav")}>
@@ -130,8 +124,7 @@ export function Header() {
             onClick={() => window.dispatchEvent(new Event("uit-open-search"))}
           >
             <MagnifyingGlass size={18} weight="regular" aria-hidden="true" />
-            <span className="search-trigger-label caption-1">{t("search")}</span>
-            <kbd className="caption-5">{shortcut}</kbd>
+            <span className="sr-only">{t("search")}</span>
           </button>
           <LanguageSwitcher />
           <ThemeToggle />

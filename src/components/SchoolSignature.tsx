@@ -11,25 +11,17 @@ export function SchoolSignature() {
   const home = pathname === "/";
 
   return (
-    <section className={`school-signature${home ? " is-home" : ""}`} aria-label={t("universityName")}>
-      <Image
-        src={site.campus}
-        alt={t("campusPhoto")}
-        width={1440}
-        height={1080}
-        sizes="100vw"
-        className="school-signature-photo"
-        loading={home ? "eager" : "lazy"}
-        fetchPriority={home ? "high" : "auto"}
-      />
-      <div className="school-signature-panel">
-        <div className="container school-signature-inner">
-          <Image src={site.logo} alt="" width={72} height={72} className="school-signature-logo" />
-          <div>
-            <p className="school-signature-name heading-5">{t("universityName")}</p>
-            <p className="caption-1">{t("universityYangon")}</p>
-          </div>
-        </div>
+    <section className={`school-signature${home ? " is-home" : ""}`} aria-label={t("campusPhoto")}>
+      <div className="school-signature-media">
+        <Image
+          src={site.campus}
+          alt={t("campusPhoto")}
+          fill
+          sizes="100vw"
+          className="school-signature-photo"
+          loading={home ? "eager" : "lazy"}
+          fetchPriority={home ? "high" : "auto"}
+        />
       </div>
     </section>
   );

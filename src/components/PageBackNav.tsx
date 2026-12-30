@@ -37,14 +37,7 @@ export function PageBackNav() {
   }
 
   if (pathname === "/") {
-    return (
-      <nav className="project-corner-nav" aria-label={t("pageNav")}>
-        <Link className="back-link title-4" href="/projects">
-          {t("allProjects")}
-          <ArrowRight size={16} weight="regular" aria-hidden="true" />
-        </Link>
-      </nav>
-    );
+    return null;
   }
 
   return (

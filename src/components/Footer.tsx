@@ -29,7 +29,7 @@ export function Footer() {
           </div>
 
           <nav className="footer-col" aria-label={t("explore")}>
-            <h2 className="title-4 text-muted-on-strong">{t("explore")}</h2>
+            <h2 className="title-4 text-muted-on-strong footer-heading">{t("explore")}</h2>
             {exploreLinks.map((link) => {
               const active = isNavActive(link.href, pathname);
               const label = t(link.href === "/" ? "home" : link.href === "/projects" ? "projects" : "about");
@@ -47,7 +47,7 @@ export function Footer() {
           </nav>
 
           <div className="footer-col">
-            <h2 className="title-4 text-muted-on-strong">{t("university")}</h2>
+            <h2 className="title-4 text-muted-on-strong footer-heading">{t("university")}</h2>
             <a className="title-3" href={site.officialWebsite} target="_blank" rel="noopener noreferrer">
               uit.edu.mm
             </a>

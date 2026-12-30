@@ -40,17 +40,17 @@ export function AwardCarousel() {
   }
 
   return (
-    <section className="section award-carousel-section" aria-labelledby="award-carousel-title">
+    <section className="section award-carousel-section" id="awards" aria-labelledby="award-carousel-title">
       <div className="container">
-        <div className="section-head">
-          <h2 className="heading-2" id="award-carousel-title">
+        <div className="section-bar">
+          <h2 className="heading-4" id="award-carousel-title">
             {t("awardsTitle")}
           </h2>
-          <p className="body-7">{t("awardsLead")}</p>
         </div>
+        <p className="section-bar-lead body-7">{t("awardsLead")}</p>
 
         <div
-          className="award-carousel glass-card"
+          className="award-carousel"
           tabIndex={0}
           onKeyDown={(event) => {
             if (event.key === "ArrowRight") {
@@ -72,7 +72,7 @@ export function AwardCarousel() {
             />
           </div>
           <div className="award-carousel-copy">
-            <p className="caption-1">
+            <p className="award-badge caption-1">
               <Trophy size={16} weight="regular" aria-hidden="true" />
               {current.achievement.title}
             </p>
@@ -83,6 +83,10 @@ export function AwardCarousel() {
             </h3>
             <p className="body-7">{current.achievement.detail}</p>
             <p className="caption-1 text-tertiary">{current.achievement.date}</p>
+            <Link className="button button--primary button-md" href={`/projects/${current.slug}`}>
+              {t("readMore")}
+              <ArrowRight size={16} weight="regular" aria-hidden="true" />
+            </Link>
             <div className="award-carousel-controls">
               <button className="icon-button" type="button" aria-label={t("previousAward")} onClick={() => move(-1)}>
                 <ArrowLeft size={18} weight="regular" aria-hidden="true" />

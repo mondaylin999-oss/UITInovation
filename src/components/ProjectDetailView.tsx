@@ -49,8 +49,8 @@ export function ProjectDetailView({ project }: { project: Project }) {
               alt={t("screenshotOf", { title: localized.title })}
               width={1440}
               height={900}
-              priority
               loading="eager"
+              fetchPriority="high"
             />
           </figure>
         </header>

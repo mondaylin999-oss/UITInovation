@@ -15,13 +15,16 @@ export function LanguageSwitcher() {
       >
         EN
       </button>
+      <span className="lang-switch-sep" aria-hidden="true">
+        |
+      </span>
       <button
         className={`lang-switch-btn${lang === "my" ? " is-active" : ""}`}
         type="button"
         aria-pressed={lang === "my"}
         onClick={() => setLang("my")}
       >
-        မြန်
+        MY
       </button>
     </div>
   );

@@ -8,9 +8,11 @@ export function ProjectsIntro({ technology, empty }: { technology: string; empty
 
   return (
     <section className="container page-head">
-      <h1 className="heading-2">
-        {technology ? t("projectsUsing", { tech: technology }) : t("projectsTitle")}
-      </h1>
+      <div className="section-bar">
+        <h1 className="heading-4">
+          {technology ? t("projectsUsing", { tech: technology }) : t("projectsTitle")}
+        </h1>
+      </div>
       <p className="page-lead body-8">{technology ? t("projectsUsingLead") : t("projectsLead")}</p>
       {technology ? (
         <p>

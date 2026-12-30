@@ -13,17 +13,18 @@ export default function AboutPage() {
   return (
     <>
       <section className="container page-head">
-        <h1 className="heading-2">
-          <T k="aboutTitle" />
-        </h1>
+        <div className="section-bar">
+          <h1 className="heading-4">
+            <T k="aboutTitle" />
+          </h1>
+        </div>
         <p className="page-lead body-8">
           <T k="aboutLead" />
         </p>
       </section>
 
       <div className="container about-layout">
-        <Reveal>
-          <hr className="rule" />
+        <Reveal className="about-card">
           <section className="about-section" aria-labelledby="purpose-title">
             <h2 className="heading-4" id="purpose-title">
               <T k="purpose" />
@@ -33,7 +34,6 @@ export default function AboutPage() {
             </p>
           </section>
 
-          <hr className="rule" />
           <section className="about-section" aria-labelledby="guide-title">
             <h2 className="heading-4" id="guide-title">
               <T k="howToUse" />
@@ -43,7 +43,6 @@ export default function AboutPage() {
             </p>
           </section>
 
-          <hr className="rule" />
           <section className="about-section" aria-labelledby="university-title">
             <h2 className="heading-4" id="university-title">
               <T k="university" />
@@ -57,7 +56,6 @@ export default function AboutPage() {
             </p>
           </section>
 
-          <hr className="rule" />
           <section className="about-section" aria-labelledby="built-title">
             <h2 className="heading-4" id="built-title">
               <T k="builtTitle" />
@@ -66,7 +64,6 @@ export default function AboutPage() {
               <T k="builtBody" />
             </p>
           </section>
-          <hr className="rule" />
         </Reveal>
       </div>
     </>

@@ -1,6 +1,7 @@
 export const site = {
   name: "UIT Innovation",
   university: "University of Information Technology",
+  universityMy: "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်",
   universityShort: "UIT",
   event: "NASA Space Apps Challenge",
   officialWebsite: "https://www.uit.edu.mm",
