@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { Suspense } from "react";
 import { BackToTop } from "@/components/BackToTop";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageBackNav } from "@/components/PageBackNav";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { LanguageProvider } from "@/components/LanguageProvider";
@@ -84,6 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Suspense fallback={null}>
               <Breadcrumbs />
             </Suspense>
+            <PageBackNav />
             {children}
           </main>
           <Footer />

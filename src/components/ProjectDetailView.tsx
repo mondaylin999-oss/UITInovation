@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ArrowSquareOut, Trophy } from "@phosphor-icons/react/dist/ssr";
+import { ArrowSquareOut, Trophy } from "@phosphor-icons/react/dist/ssr";
 import { useLanguage } from "@/components/LanguageProvider";
 import { MediaImage } from "@/components/MediaImage";
 import { Reveal } from "@/components/Reveal";
@@ -12,36 +12,12 @@ import { ShareButton } from "@/components/ShareButton";
 import { getProjectsByTechnology, type Project } from "@/data/projects";
 import { localizeProject } from "@/lib/project-copy";
 
-type Adjacent = {
-  previous: Project | null;
-  next: Project | null;
-};
-
-export function ProjectDetailView({ project, previous, next }: { project: Project } & Adjacent) {
+export function ProjectDetailView({ project }: { project: Project }) {
   const { lang, t } = useLanguage();
   const localized = localizeProject(project, lang);
 
   return (
     <article className="project-detail">
-      <nav className="project-corner-nav" aria-label={t("projectNav")}>
-        <Link className="back-link title-4" href="/projects">
-          <ArrowLeft size={16} weight="regular" aria-hidden="true" />
-          {t("allProjects")}
-        </Link>
-        {previous ? (
-          <Link className="corner-nav-link caption-1" href={`/projects/${previous.slug}`}>
-            <ArrowLeft size={14} weight="regular" aria-hidden="true" />
-            {previous.title}
-          </Link>
-        ) : null}
-        {next ? (
-          <Link className="corner-nav-link caption-1" href={`/projects/${next.slug}`}>
-            {next.title}
-            <ArrowRight size={14} weight="regular" aria-hidden="true" />
-          </Link>
-        ) : null}
-      </nav>
-
       {localized.liveDemoUrl ? (
         <a
           className="sticky-demo button button--primary button-md"

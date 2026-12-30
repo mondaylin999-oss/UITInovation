@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProjectDetailView } from "@/components/ProjectDetailView";
-import { getAdjacentProjects, getProject, projects } from "@/data/projects";
+import { getProject, projects } from "@/data/projects";
 
 type ProjectPageProps = {
   params: Promise<{ slug: string }>;
@@ -28,7 +28,5 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
   const project = getProject(slug);
   if (!project) notFound();
 
-  const { previous, next } = getAdjacentProjects(project.slug);
-
-  return <ProjectDetailView project={project} previous={previous} next={next} />;
+  return <ProjectDetailView project={project} />;
 }
