@@ -99,8 +99,12 @@ export function Header() {
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`} style={{ viewTransitionName: "site-header" }}>
       <div className="nav-bar">
         <Link href="/" className="brand" aria-label={t("uitHome")} onClick={() => setOpen(false)}>
-          <Image src={site.logo} alt="" width={32} height={32} className="brand-logo" priority />
-          <span className="brand-name title-3">UIT Innovation</span>
+          <Image src={site.logo} alt="" width={44} height={44} className="brand-logo" loading="eager" />
+          <span className="brand-copy">
+            <span className="brand-university title-4">{t("universityName")}</span>
+            <span className="brand-name caption-4">UIT Innovation</span>
+            <span className="brand-short title-3">UIT</span>
+          </span>
         </Link>
         <nav className="nav-desktop" aria-label={t("primaryNav")}>
           {links.map((link) => {

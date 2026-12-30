@@ -7,6 +7,7 @@ export const site = {
   email: "contact@uit.edu.mm",
   address: "Parami Road, Hlaing Campus, Yangon, Myanmar",
   logo: "/images/uit-logo.png",
+  campus: "/images/campus/uit-campus.jpg",
   description:
     "Official showcase of NASA Space Apps Challenge projects from the University of Information Technology, Myanmar, including teams that received awards.",
 };

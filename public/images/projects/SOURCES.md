@@ -1,6 +1,7 @@
 # Project image sources
 
 - `uit-logo.png` is the official University of Information Technology logo downloaded from https://www.uit.edu.mm/wp-content/uploads/2020/04/UIT-Logo-big.png
+- `campus/uit-campus.jpg` is the official UIT campus photograph from https://www.uit.edu.mm/wp-content/uploads/2020/04/UIT_New_Campus.jpg
 - `chainsa/chainsa-logo.png` is the ChainSa brand icon from the ChainSa project files.
 - `garvesty/garvesty-logo.png` is the Garvesty logo from https://velluz-dev.github.io/NASA/garvesty-logo.png
 - `orbitbridge/orbitbridge-logo.png` is the OrbitBridge apple-touch icon from https://orbitbridge-mission-architect.netlify.app

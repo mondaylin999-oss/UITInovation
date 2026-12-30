@@ -8,6 +8,7 @@ import { PageBackNav } from "@/components/PageBackNav";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { LanguageProvider } from "@/components/LanguageProvider";
+import { SchoolSignature } from "@/components/SchoolSignature";
 import { SearchDialog } from "@/components/SearchDialog";
 import { SkipLink } from "@/components/SkipLink";
 import { site } from "@/lib/site";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LanguageProvider>
           <SkipLink />
           <Header />
+          <SchoolSignature />
           <main id="main" tabIndex={-1}>
             <Suspense fallback={null}>
               <Breadcrumbs />

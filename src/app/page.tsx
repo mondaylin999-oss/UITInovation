@@ -41,7 +41,7 @@ export default function HomePage() {
               <T k="homeProof" />
             </p>
             <p className="hero-credit caption-5">
-              <T k="homeCredit" />
+              <T k="campusCredit" />
             </p>
           </div>
           <GroundTrack />

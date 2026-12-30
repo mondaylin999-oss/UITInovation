@@ -330,15 +330,82 @@ summary::-webkit-details-marker {
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   flex: none;
   border-radius: var(--radius-4);
   object-fit: contain;
 }
 
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
 .brand-name {
   white-space: nowrap;
+}
+
+.brand-university {
+  max-width: 18rem;
+  color: var(--color-text-primary);
+  white-space: normal;
+}
+
+.brand-name {
+  color: var(--color-text-secondary);
+}
+
+.brand-short {
+  display: none;
+}
+
+.school-signature {
+  background: var(--color-surface-primary);
+  border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.school-signature-photo {
+  display: block;
+  width: 100%;
+  height: 168px;
+  object-fit: cover;
+  object-position: center 78%;
+}
+
+.school-signature.is-home .school-signature-photo {
+  height: min(48vh, 420px);
+}
+
+.school-signature-panel {
+  background: var(--color-surface-primary);
+  border-top: 3px solid var(--color-primary-500);
+}
+
+.school-signature-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  min-height: 88px;
+  padding-block: var(--space-16);
+}
+
+.school-signature-logo {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  object-fit: contain;
+}
+
+.school-signature-name {
+  color: var(--color-text-primary);
+}
+
+.school-signature-inner .caption-1 {
+  margin-top: var(--space-4);
+  color: var(--color-text-secondary);
 }
 
 .nav-desktop {
@@ -2113,12 +2180,19 @@ body.image-viewer-open .sticky-demo {
 }
 
 .footer-mark img {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
   padding: var(--space-4);
   border-radius: var(--radius-8);
   background: var(--color-surface-primary);
   object-fit: contain;
+}
+
+.footer-mark span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .footer-brand .body-6 {
@@ -2925,8 +2999,31 @@ body.nav-drawer-open .back-to-top {
     display: none;
   }
 
+  .brand-university,
   .brand-name {
     display: none;
+  }
+
+  .brand-short {
+    display: inline;
+  }
+
+  .school-signature-photo {
+    height: 132px;
+  }
+
+  .school-signature.is-home .school-signature-photo {
+    height: 220px;
+  }
+
+  .school-signature-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .school-signature-inner {
+    min-height: 72px;
+    padding-block: var(--space-12);
   }
 
   .nav-bar {

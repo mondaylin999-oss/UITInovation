@@ -19,8 +19,11 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="footer-mark">
-              <Image src={site.logo} alt="University of Information Technology logo" width={40} height={40} />
-              <strong className="title-1 text-on-strong">UIT Innovation</strong>
+              <Image src={site.logo} alt="" width={48} height={48} />
+              <span>
+                <strong className="title-1 text-on-strong">{t("universityName")}</strong>
+                <span className="caption-4 text-muted-on-strong">UIT Innovation</span>
+              </span>
             </div>
             <p className="body-6">{t("footerBlurb")}</p>
           </div>
