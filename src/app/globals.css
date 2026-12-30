@@ -1048,6 +1048,130 @@ summary::-webkit-details-marker {
 
 /* Mission cards */
 
+.project-index {
+  display: grid;
+  gap: var(--space-16);
+  margin: 0;
+  padding: var(--space-16);
+  list-style: none;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-24);
+  background: color-mix(in srgb, var(--color-surface-primary) 78%, transparent);
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1.2fr) minmax(220px, 0.9fr) 28px minmax(180px, 0.8fr);
+  gap: var(--space-16);
+  align-items: center;
+  padding: var(--space-16);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-16);
+  background: var(--glass-bg);
+}
+
+.project-row-no {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--radius-full);
+  color: var(--color-text-primary);
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.project-row-copy {
+  display: grid;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.project-row-meta {
+  display: grid;
+  gap: var(--space-8);
+  padding: var(--space-16);
+  border-radius: var(--radius-16);
+}
+
+.project-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.project-row-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--color-text-tertiary);
+}
+
+.project-row-media {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-16);
+  background: var(--color-surface-subtle);
+}
+
+.project-row-media img,
+.project-row-media .media-frame {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-row:hover {
+  border-color: var(--color-primary-400);
+}
+
+.project-row:hover .project-row-media img {
+  transform: scale(1.02);
+}
+
+.project-row-media img {
+  transition: transform var(--duration-500) var(--ease-base);
+}
+
+@media (max-width: 1023px) {
+  .project-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .project-row-meta,
+  .project-row-media {
+    grid-column: 2;
+  }
+
+  .project-row-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .project-index {
+    padding: var(--space-12);
+  }
+
+  .project-row {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: var(--space-12);
+    padding: var(--space-12);
+  }
+
+  .project-row-no {
+    width: 36px;
+    height: 36px;
+  }
+
+  .project-row-meta,
+  .project-row-media {
+    grid-column: 1 / -1;
+  }
+}
+
 .mission-marquee {
   position: relative;
   width: 100vw;
