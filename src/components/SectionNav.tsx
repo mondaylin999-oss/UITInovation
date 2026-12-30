@@ -4,18 +4,22 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { MessageKey } from "@/lib/i18n";
 
-const sections: { id: string; key: MessageKey }[] = [
+const baseSections: { id: string; key: MessageKey }[] = [
   { id: "overview", key: "overview" },
   { id: "story", key: "problem" },
   { id: "gallery", key: "gallery" },
+  { id: "credentials", key: "credentials" },
   { id: "demo", key: "demoShort" },
   { id: "timeline", key: "timeline" },
   { id: "team", key: "team" },
   { id: "tools", key: "tools" },
 ];
 
-export function SectionNav() {
+export function SectionNav({ hasCredentials = false }: { hasCredentials?: boolean }) {
   const { t } = useLanguage();
+  const sections = hasCredentials
+    ? baseSections
+    : baseSections.filter((section) => section.id !== "credentials");
   const [active, setActive] = useState(sections[0].id);
 
   useEffect(() => {
@@ -35,7 +39,7 @@ export function SectionNav() {
 
     nodes.forEach((node) => observer.observe(node));
     return () => observer.disconnect();
-  }, []);
+  }, [hasCredentials]);
 
   return (
     <nav className="section-nav" aria-label={t("sections")}>

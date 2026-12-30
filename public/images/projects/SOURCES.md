@@ -4,6 +4,8 @@
 - `chainsa/chainsa-logo.png` is the ChainSa brand icon from the ChainSa project files.
 - `garvesty/garvesty-logo.png` is the Garvesty logo from https://velluz-dev.github.io/NASA/garvesty-logo.png
 - `orbitbridge/orbitbridge-logo.png` is the OrbitBridge apple-touch icon from https://orbitbridge-mission-architect.netlify.app
+- `astromed/astromed-logo.png` is the AstroMed mark cropped from the live login page at https://astro-med-ashy.vercel.app/login
+- `astromed/favicon.ico` is the live favicon from https://astro-med-ashy.vercel.app
 - `orbitbridge/index.icon.png` and `orbitbridge/splash.png` are the live favicon and splash image from the same site.
 - Other logo SVGs are showcase identity graphics created for this directory. They are not screenshots of the live project websites.
 - Screenshot galleries under `*/screens/` were captured from the live project websites:
@@ -13,5 +15,6 @@
   - Lunaspis: https://www.lunaspis.com/ (28 December 2026)
   - Garvesty: https://velluz-dev.github.io/NASA/ Home, My Fields, Field view, Crop Planner, Scenarios, and Analysis log (29 December 2026)
   - OrbitBridge: https://orbitbridge-mission-architect.netlify.app/ Home, Mission Control, Mission Creator, Satellite Builder, Flight Readiness, Mission Operations, and Debrief (29 December 2026)
-- Current project slugs: `chainsa`, `moonbound`, `anyar`, `lunaspis`, `garvesty`, `orbitbridge`.
+  - AstroMed: https://astro-med-ashy.vercel.app/login landing and sign-in, then the astronaut console, body map, daily check, habitat, flight surgeon oversight, and super admin pages after demo sign-in (30 December 2026)
+- Current project slugs: `chainsa`, `moonbound`, `anyar`, `lunaspis`, `garvesty`, `orbitbridge`, `astromed`.
 - Hero video `public/media/earth-night.mp4` and poster `public/images/hero/earth-night.jpg` are NASA Scientific Visualization Studio media: Rotating Earth at Night, visualization 30082. NASA media is generally not subject to copyright in the United States. Credit: NASA/GSFC Scientific Visualization Studio.

@@ -47,6 +47,11 @@ export const messages = {
     team: "Team",
     tools: "Technologies",
     toolsLead: "Select a tool to see the other showcase projects that use it.",
+    credentials: "Demo login",
+    credentialsFileNote: "This live site asks visitors to sign in. The demo accounts are listed on this page.",
+    viewCredentials: "See demo accounts",
+    demoPassword: "Password for every demo account",
+    copyCredential: "Copy",
     projectFile: "Project file",
     sourceCode: "Source code",
     githubRepo: "GitHub repository",
@@ -67,23 +72,23 @@ export const messages = {
     projectCountOne: "project",
     projectCountMany: "projects",
     homeKicker: "University of Information Technology · Yangon",
-    homeTitle1: "Six student tools",
+    homeTitle1: "Seven student tools",
     homeTitle2: "for Earth and orbit",
     homeLead:
       "Teams from the University of Information Technology built them for the NASA Space Apps Challenge. Open each project and try its live website.",
     seeProjects: "See the projects",
     homeProof:
-      "ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. Garvesty won the Outstanding Solution Award. OrbitBridge received an Honorable Mention Award. No account is needed, and every live website opens in a new tab.",
+      "ChainSa won the Best Innovation Award. Lunaspis won the Youth Scientific Excellence Award. Garvesty won the Outstanding Solution Award. OrbitBridge received an Honorable Mention Award. AstroMed won the Best Presentation Award and was named a Global Nominee. Every live website opens in a new tab. AstroMed uses the demo login on its project page.",
     homeCredit: "Earth at night imagery: NASA Scientific Visualization Studio",
     tagline1: "They turned open data",
-    tagline2: "into six working tools.",
+    tagline2: "into seven working tools.",
     awardsTitle: "Award-winning entries",
     awardsLead: "Browse the Yangon awards confirmed in public sources, then open the project page.",
     previousAward: "Previous award",
     nextAward: "Next award",
     awardSlides: "Award slides",
     tryTitle: "What you can try",
-    tryLead: "Six projects from UIT teams. Each project page gives the award, the goal, and the link to the live website.",
+    tryLead: "Seven projects from UIT teams. Each project page gives the award, the goal, and the link to the live website.",
     howTitle: "From this page to the team's website",
     howLead: "The showcase is a directory. Each team still builds and runs its own project.",
     step1Title: "Open a project",
@@ -94,17 +99,17 @@ export const messages = {
     step3Body: "The live link opens the team's own website in a new tab.",
     faqTitle: "Questions people ask",
     faqLead: "Short answers about the teams, the awards, and the live websites.",
-    ctaTitle: "Start with one of the six projects",
+    ctaTitle: "Start with one of the seven projects",
     ctaLead: "Read the project file, then open the team's live website.",
-    ctaNote: "No account needed. Every live site opens in a new tab.",
-    projectsTitle: "Six projects to explore",
+    ctaNote: "Every live site opens in a new tab. AstroMed uses the demo login on its project page.",
+    projectsTitle: "Seven projects to explore",
     projectsLead:
       "Every project here was presented for the NASA Space Apps Challenge. Open a project page for the details, or use the live link to visit the team's own website.",
     projectsUsing: "Projects using {tech}",
     projectsUsingLead: "These showcase projects list the same tool. Open a project page for screenshots, the demo, and the live website.",
     showAllProjects: "Show all projects",
     techEmptyTitle: "No showcase project lists {tech}",
-    techEmptyBody: "That tool is not in the current six project records. Open the full list to compare the teams and their published technologies.",
+    techEmptyBody: "That tool is not in the current seven project records. Open the full list to compare the teams and their published technologies.",
     aboutTitle: "About the showcase",
     aboutLead:
       "One place to find the UIT student projects that took part in the NASA Space Apps Challenge, and to open each team's live work.",
@@ -187,6 +192,11 @@ export const messages = {
     team: "အဖွဲ့",
     tools: "နည်းပညာများ",
     toolsLead: "တူညီသော ကိရိယာကို သုံးထားသည့် အခြားပရောဂျက်များကို ကြည့်ရန် ကိရိယာတစ်ခုကို ရွေးပါ။",
+    credentials: "ဒီမို ဝင်ရောက်မှု",
+    credentialsFileNote: "ဤတိုက်ရိုက်ဆိုက်သည် ဝင်ရောက်ရန် တောင်းသည်။ ဒီမိုအကောင့်များကို ဤစာမျက်နှာတွင် ဖော်ပြထားသည်။",
+    viewCredentials: "ဒီမိုအကောင့်များ ကြည့်ရန်",
+    demoPassword: "ဒီမိုအကောင့်တိုင်းအတွက် စကားဝှက်",
+    copyCredential: "ကူးရန်",
     projectFile: "ပရောဂျက် ဖိုင်",
     sourceCode: "ရင်းမြစ်ကုဒ်",
     githubRepo: "GitHub သိုလှောင်ရုံ",
@@ -207,23 +217,23 @@ export const messages = {
     projectCountOne: "ပရောဂျက်",
     projectCountMany: "ပရောဂျက်",
     homeKicker: "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် · ရန်ကုန်",
-    homeTitle1: "ကျောင်းသားကိရိယာ ခြောက်ခု",
+    homeTitle1: "ကျောင်းသားကိရိယာ ခုနစ်ခု",
     homeTitle2: "ကမ္ဘာနှင့် ပတ်လမ်းအတွက်",
     homeLead:
       "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်မှ အဖွဲ့များက NASA Space Apps Challenge အတွက် တည်ဆောက်ခဲ့သည်။ ပရောဂျက်တစ်ခုချင်းကို ဖွင့်ပြီး တိုက်ရိုက်ဝဘ်ဆိုက်ကို စမ်းကြည့်ပါ။",
     seeProjects: "ပရောဂျက်များကို ကြည့်ရန်",
     homeProof:
-      "ChainSa သည် Best Innovation Award ရရှိခဲ့သည်။ Lunaspis သည် Youth Scientific Excellence Award ရရှိခဲ့သည်။ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ OrbitBridge သည် Honorable Mention Award ရရှိခဲ့သည်။ အကောင့် မလိုအပ်ဘဲ တိုက်ရိုက်ဝဘ်ဆိုက်တိုင်းကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
+      "ChainSa သည် Best Innovation Award ရရှိခဲ့သည်။ Lunaspis သည် Youth Scientific Excellence Award ရရှိခဲ့သည်။ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ OrbitBridge သည် Honorable Mention Award ရရှိခဲ့သည်။ AstroMed သည် Best Presentation Award ရရှိခဲ့ပြီး Global Nominee အဖြစ် သတ်မှတ်ခံခဲ့သည်။ တိုက်ရိုက်ဝဘ်ဆိုက်တိုင်းကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။ AstroMed သည် ၎င်း၏ ပရောဂျက်စာမျက်နှာရှိ ဒီမိုဝင်ရောက်မှုကို သုံးသည်။",
     homeCredit: "ညအချိန် ကမ္ဘာပုံ- NASA Scientific Visualization Studio",
     tagline1: "ဖွင့်ထားသော ဒေတာကို",
-    tagline2: "အလုပ်လုပ်သော ကိရိယာ ခြောက်ခု ဖြစ်စေခဲ့သည်။",
+    tagline2: "အလုပ်လုပ်သော ကိရိယာ ခုနစ်ခု ဖြစ်စေခဲ့သည်။",
     awardsTitle: "ဆုရ ပရောဂျက်များ",
     awardsLead: "အများပြည်သူ ရင်းမြစ်များတွင် အတည်ပြုထားသော ရန်ကုန်ဆုများကို ကြည့်ပြီး ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ။",
     previousAward: "ယခင် ဆု",
     nextAward: "နောက် ဆု",
     awardSlides: "ဆု ဆလိုက်များ",
     tryTitle: "စမ်းကြည့်နိုင်သည်များ",
-    tryLead: "UIT အဖွဲ့များ၏ ပရောဂျက် ခြောက်ခု။ ပရောဂျက်စာမျက်နှာတိုင်းတွင် ဆု၊ ရည်မှန်းချက်နှင့် တိုက်ရိုက်ဝဘ်ဆိုက် လင့်ခ် ပါသည်။",
+    tryLead: "UIT အဖွဲ့များ၏ ပရောဂျက် ခုနစ်ခု။ ပရောဂျက်စာမျက်နှာတိုင်းတွင် ဆု၊ ရည်မှန်းချက်နှင့် တိုက်ရိုက်ဝဘ်ဆိုက် လင့်ခ် ပါသည်။",
     howTitle: "ဤစာမျက်နှာမှ အဖွဲ့ဝဘ်ဆိုက်သို့",
     howLead: "ဤပြခန်းသည် လမ်းညွှန်ဖြစ်သည်။ အဖွဲ့တစ်ဖွဲ့ချင်းက မိမိပရောဂျက်ကို ဆက်လက် တည်ဆောက်ပြီး လည်ပတ်သည်။",
     step1Title: "ပရောဂျက် ဖွင့်ရန်",
@@ -234,17 +244,17 @@ export const messages = {
     step3Body: "တိုက်ရိုက်လင့်ခ်သည် အဖွဲ့၏ ကိုယ်ပိုင်ဝဘ်ဆိုက်ကို တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
     faqTitle: "မေးလေ့ရှိသော မေးခွန်းများ",
     faqLead: "အဖွဲ့များ၊ ဆုများနှင့် တိုက်ရိုက်ဝဘ်ဆိုက်များအကြောင်း အတိုချုပ် အဖြေများ။",
-    ctaTitle: "ပရောဂျက် ခြောက်ခုအနက် တစ်ခုဖြင့် စတင်ပါ",
+    ctaTitle: "ပရောဂျက် ခုနစ်ခုအနက် တစ်ခုဖြင့် စတင်ပါ",
     ctaLead: "ပရောဂျက်ဖိုင်ကို ဖတ်ပြီး အဖွဲ့၏ တိုက်ရိုက်ဝဘ်ဆိုက်ကို ဖွင့်ပါ။",
-    ctaNote: "အကောင့် မလိုအပ်ပါ။ တိုက်ရိုက်ဆိုက်တိုင်း တက်ဘ်အသစ်တွင် ဖွင့်သည်။",
-    projectsTitle: "လေ့လာရန် ပရောဂျက် ခြောက်ခု",
+    ctaNote: "တိုက်ရိုက်ဆိုက်တိုင်း တက်ဘ်အသစ်တွင် ဖွင့်သည်။ AstroMed သည် ၎င်း၏ ပရောဂျက်စာမျက်နှာရှိ ဒီမိုဝင်ရောက်မှုကို သုံးသည်။",
+    projectsTitle: "လေ့လာရန် ပရောဂျက် ခုနစ်ခု",
     projectsLead:
       "ဤနေရာရှိ ပရောဂျက်တိုင်းကို NASA Space Apps Challenge အတွက် တင်ပြခဲ့သည်။ အသေးစိတ်အတွက် ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ၊ သို့မဟုတ် အဖွဲ့ဝဘ်ဆိုက်သို့ တိုက်ရိုက်လင့်ခ်ကို သုံးပါ။",
     projectsUsing: "{tech} သုံးထားသော ပရောဂျက်များ",
     projectsUsingLead: "ဤပြခန်းပရောဂျက်များသည် တူညီသော ကိရိယာကို ဖော်ပြထားသည်။ ဓာတ်ပုံ၊ သရုပ်ပြနှင့် တိုက်ရိုက်ဝဘ်ဆိုက်အတွက် ပရောဂျက်စာမျက်နှာကို ဖွင့်ပါ။",
     showAllProjects: "ပရောဂျက်အားလုံး ပြရန်",
     techEmptyTitle: "{tech} ကို ဖော်ပြထားသော ပြခန်းပရောဂျက် မရှိပါ",
-    techEmptyBody: "ထိုကိရိယာသည် လက်ရှိ ပရောဂျက် ခြောက်ခု၏ မှတ်တမ်းတွင် မပါဝင်ပါ။ အဖွဲ့များနှင့် ဖော်ပြထားသော နည်းပညာများကို နှိုင်းယှဉ်ရန် စာရင်းအပြည့်ကို ဖွင့်ပါ။",
+    techEmptyBody: "ထိုကိရိယာသည် လက်ရှိ ပရောဂျက် ခုနစ်ခု၏ မှတ်တမ်းတွင် မပါဝင်ပါ။ အဖွဲ့များနှင့် ဖော်ပြထားသော နည်းပညာများကို နှိုင်းယှဉ်ရန် စာရင်းအပြည့်ကို ဖွင့်ပါ။",
     aboutTitle: "ပြခန်းအကြောင်း",
     aboutLead:
       "NASA Space Apps Challenge တွင် ပါဝင်ခဲ့သော UIT ကျောင်းသားပရောဂျက်များကို ရှာပြီး အဖွဲ့တစ်ဖွဲ့ချင်း၏ တိုက်ရိုက်အလုပ်ကို ဖွင့်ရန် တစ်နေရာတည်း။",
@@ -310,12 +320,12 @@ export const faqsByLang = {
     {
       question: "Who built these projects?",
       answer:
-        "Student teams from the University of Information Technology in Yangon built all six. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, Lunaspis comes from Team INTERFELLAS, Garvesty comes from Team Phantom6, and OrbitBridge comes from Team Push2Mars. Anyar does not list a team name on this site.",
+        "Student teams from the University of Information Technology in Yangon built all seven. ChainSa comes from Team DUWIN, Mission: Moonbound comes from Team Star Devs, Lunaspis comes from Team INTERFELLAS, Garvesty comes from Team Phantom6, OrbitBridge comes from Team Push2Mars, and AstroMed comes from Team Planet Coders. Anyar does not list a team name on this site.",
     },
     {
       question: "Which projects won awards?",
       answer:
-        "ChainSa won the Best Innovation Award, Lunaspis won the Youth Scientific Excellence Award, Garvesty won the Outstanding Solution Award, and OrbitBridge received an Honorable Mention Award. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
+        "ChainSa won the Best Innovation Award, Lunaspis won the Youth Scientific Excellence Award, Garvesty won the Outstanding Solution Award, OrbitBridge received an Honorable Mention Award, and AstroMed won the Best Presentation Award and was named a Global Nominee. Mission: Moonbound and Anyar were presented for NASA Space Apps Challenge 2026.",
     },
     {
       question: "Do the projects run on this website?",
@@ -325,11 +335,12 @@ export const faqsByLang = {
     {
       question: "What NASA data do the projects use?",
       answer:
-        "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station. Garvesty uses NASA POWER, GPM IMERG, SMAP, and MODIS. OrbitBridge is an educational satellite sandbox that cites CubeSat engineering references and NASA spacecraft resources; its orbits and coverage views are labelled as illustrations.",
+        "ChainSa uses NASA POWER observations. Mission: Moonbound draws on NASA SDO and NASA DONKI. Anyar uses NASA POWER, GPM IMERG, MODIS, and SMAP, plus the FAO crop calendar. Lunaspis focuses on orbital transit and the International Space Station. Garvesty uses NASA POWER, GPM IMERG, SMAP, and MODIS. OrbitBridge is an educational satellite sandbox that cites CubeSat engineering references and NASA spacecraft resources; its orbits and coverage views are labelled as illustrations. AstroMed uses NASA Human Research Program hazard summaries, NASA-STD-3001, NASA OSDR Inspiration4 baselines, and NOAA space weather feeds.",
     },
     {
       question: "Do I need an account to open a live project?",
-      answer: "No. The showcase has no accounts and no sign in. Every live link opens the team's website directly.",
+      answer:
+        "The showcase itself has no accounts and no sign in. Most live links open the team's website directly. AstroMed asks visitors to sign in with the demo accounts listed on its project page. The password for those demo accounts is password.",
     },
     {
       question: "Where is the University of Information Technology?",
@@ -346,12 +357,12 @@ export const faqsByLang = {
     {
       question: "ဤပရောဂျက်များကို မည်သူ တည်ဆောက်ခဲ့သနည်း။",
       answer:
-        "ရန်ကုန်ရှိ သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် ကျောင်းသားအဖွဲ့များက ခြောက်ခုလုံးကို တည်ဆောက်ခဲ့သည်။ ChainSa သည် Team DUWIN မှ ဖြစ်ပြီး Mission: Moonbound သည် Team Star Devs မှ ဖြစ်ကာ Lunaspis သည် Team INTERFELLAS မှ ဖြစ်သည်။ Garvesty သည် Team Phantom6 မှ ဖြစ်ပြီး OrbitBridge သည် Team Push2Mars မှ ဖြစ်သည်။ Anyar အတွက် အဖွဲ့အမည်ကို ဤဆိုက်တွင် မဖော်ပြထားပါ။",
+        "ရန်ကုန်ရှိ သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ် ကျောင်းသားအဖွဲ့များက ခုနစ်ခုလုံးကို တည်ဆောက်ခဲ့သည်။ ChainSa သည် Team DUWIN မှ ဖြစ်ပြီး Mission: Moonbound သည် Team Star Devs မှ ဖြစ်ကာ Lunaspis သည် Team INTERFELLAS မှ ဖြစ်သည်။ Garvesty သည် Team Phantom6 မှ ဖြစ်ပြီး OrbitBridge သည် Team Push2Mars မှ ဖြစ်ကာ AstroMed သည် Team Planet Coders မှ ဖြစ်သည်။ Anyar အတွက် အဖွဲ့အမည်ကို ဤဆိုက်တွင် မဖော်ပြထားပါ။",
     },
     {
       question: "မည်သည့် ပရောဂျက်များ ဆုရခဲ့သနည်း။",
       answer:
-        "ChainSa သည် Best Innovation Award ရရှိပြီး Lunaspis သည် Youth Scientific Excellence Award ရရှိကာ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ OrbitBridge သည် Honorable Mention Award ရရှိခဲ့သည်။ Mission: Moonbound နှင့် Anyar ကို NASA Space Apps Challenge 2026 အတွက် တင်ပြခဲ့သည်။",
+        "ChainSa သည် Best Innovation Award ရရှိပြီး Lunaspis သည် Youth Scientific Excellence Award ရရှိကာ Garvesty သည် Outstanding Solution Award ရရှိခဲ့သည်။ OrbitBridge သည် Honorable Mention Award ရရှိခဲ့သည်။ AstroMed သည် Best Presentation Award ရရှိခဲ့ပြီး Global Nominee အဖြစ် သတ်မှတ်ခံခဲ့သည်။ Mission: Moonbound နှင့် Anyar ကို NASA Space Apps Challenge 2026 အတွက် တင်ပြခဲ့သည်။",
     },
     {
       question: "ပရောဂျက်များသည် ဤဝဘ်ဆိုက်ပေါ်တွင် အလုပ်လုပ်သလား။",
@@ -361,11 +372,12 @@ export const faqsByLang = {
     {
       question: "ပရောဂျက်များက မည်သည့် NASA ဒေတာကို သုံးသနည်း။",
       answer:
-        "ChainSa သည် NASA POWER လေ့လာချက်များကို သုံးသည်။ Mission: Moonbound သည် NASA SDO နှင့် NASA DONKI ကို သုံးသည်။ Anyar သည် NASA POWER, GPM IMERG, MODIS, SMAP နှင့် FAO သီးနှံပြက္ခဒိန်ကို သုံးသည်။ Lunaspis သည် ပတ်လမ်းကူးပြောင်းမှုနှင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းကို အာရုံစိုက်သည်။ Garvesty သည် NASA POWER, GPM IMERG, SMAP နှင့် MODIS ကို သုံးသည်။ OrbitBridge သည် CubeSat အင်ဂျင်နီယာ ကိုးကားချက်များနှင့် NASA အာကာသယာဉ် အရင်းအမြစ်များကို ကိုးကားသော ပညာပေး ဂြိုဟ်တု သဲပုံး ဖြစ်ပြီး ပတ်လမ်းနှင့် လွှမ်းခြုံမှု မြင်ကွင်းများကို ပုံဖော်ချက်အဖြစ် တံဆိပ်တပ်ထားသည်။",
+        "ChainSa သည် NASA POWER လေ့လာချက်များကို သုံးသည်။ Mission: Moonbound သည် NASA SDO နှင့် NASA DONKI ကို သုံးသည်။ Anyar သည် NASA POWER, GPM IMERG, MODIS, SMAP နှင့် FAO သီးနှံပြက္ခဒိန်ကို သုံးသည်။ Lunaspis သည် ပတ်လမ်းကူးပြောင်းမှုနှင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းကို အာရုံစိုက်သည်။ Garvesty သည် NASA POWER, GPM IMERG, SMAP နှင့် MODIS ကို သုံးသည်။ OrbitBridge သည် CubeSat အင်ဂျင်နီယာ ကိုးကားချက်များနှင့် NASA အာကာသယာဉ် အရင်းအမြစ်များကို ကိုးကားသော ပညာပေး ဂြိုဟ်တု သဲပုံး ဖြစ်ပြီး ပတ်လမ်းနှင့် လွှမ်းခြုံမှု မြင်ကွင်းများကို ပုံဖော်ချက်အဖြစ် တံဆိပ်တပ်ထားသည်။ AstroMed သည် NASA Human Research Program အန္တရာယ် အကျဉ်းများ၊ NASA-STD-3001၊ NASA OSDR Inspiration4 အခြေခံတန်ဖိုးများနှင့် NOAA အာကာသရာသီဥတု ဒေတာများကို သုံးသည်။",
     },
     {
       question: "တိုက်ရိုက်ပရောဂျက် ဖွင့်ရန် အကောင့် လိုအပ်သလား။",
-      answer: "မလိုအပ်ပါ။ ပြခန်းတွင် အကောင့်နှင့် ဝင်ရောက်မှု မရှိပါ။ တိုက်ရိုက်လင့်ခ်တိုင်းသည် အဖွဲ့ဝဘ်ဆိုက်ကို တိုက်ရိုက် ဖွင့်သည်။",
+      answer:
+        "ပြခန်းကိုယ်တိုင်တွင် အကောင့်နှင့် ဝင်ရောက်မှု မရှိပါ။ တိုက်ရိုက်လင့်ခ်အများစုသည် အဖွဲ့ဝဘ်ဆိုက်ကို တိုက်ရိုက် ဖွင့်သည်။ AstroMed သည် ၎င်း၏ ပရောဂျက်စာမျက်နှာတွင် ဖော်ပြထားသော ဒီမိုအကောင့်များဖြင့် ဝင်ရောက်ရန် တောင်းသည်။ ထိုဒီမိုအကောင့်များ၏ စကားဝှက်မှာ password ဖြစ်သည်။",
     },
     {
       question: "သတင်းအချက်အလက်နည်းပညာ တက္ကသိုလ်သည် မည်သည့်နေရာတွင် ရှိသနည်း။",

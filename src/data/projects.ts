@@ -31,6 +31,17 @@ export type DemoVideo = {
   note: string;
 };
 
+export type DemoAccount = {
+  role: string;
+  email: string;
+};
+
+export type DemoCredentials = {
+  password: string;
+  note: string;
+  accounts: DemoAccount[];
+};
+
 export type Project = {
   id: string;
   slug: string;
@@ -53,6 +64,7 @@ export type Project = {
   teamNote?: string;
   screenshots: Screenshot[];
   demoVideo: DemoVideo;
+  demoCredentials?: DemoCredentials;
   timeline: TimelineEvent[];
   achievement: Achievement;
   detailsPending?: boolean;
@@ -669,6 +681,159 @@ export const projects: Project[] = [
       confirmed: true,
       detail:
         "Team Push2Mars received an Honorable Mention Award for OrbitBridge Mission Architect. Thiri Shwe Sin Htun publicly shared the award on 19 November 2026. The Myanmar Space Agency award report listed the special and outstanding awards and did not name this honorable mention.",
+    },
+  },
+  {
+    id: "astromed",
+    slug: "astromed",
+    title: "AstroMed — Intelligent Healthcare Beyond Earth's Reach",
+    award: "Global Nominee · Best Presentation Award",
+    tagline: "Intelligent Healthcare Beyond Earth's Reach",
+    shortDescription:
+      "An offline-first astronaut health console for Mars-transit crews, with a daily self-check, 3D body map, AI co-pilot, space weather, and mission oversight portals.",
+    fullDescription:
+      "AstroMed was built by Team Planet Coders for NASA Space Apps Challenge Yangon 2026. The live site is an offline-first healthcare platform for astronauts when real-time medical help from Earth is unavailable. Crew members sign in to a personal console, complete a daily self-check, inspect an interactive 3D body map, follow vital signs, and ask an on-device AI co-pilot. Habitat pages show cabin air, radiation, exercise, sleep, and live NOAA space weather. Flight surgeons, commanders, ground control, and a super admin use dedicated oversight portals. The live demo requires one of the published demo accounts.",
+    problemStatement:
+      "On a Mars transit, a crew can be about twenty light-minutes from Earth. Instant medical support is unavailable, so astronauts need a way to check their own health, understand organ-specific spaceflight risks, and keep working when the link to Earth is down.",
+    solutionStatement:
+      "AstroMed turns NASA space-health research into a signed-in mission console. Astronauts record daily readings, review a 3D body map filtered by RIDGE hazards, watch vitals and habitat conditions, and get guidance from an offline AI co-pilot. Oversight roles can follow assigned crews, answer the hotline, and manage mission groups.",
+    objectives: [
+      "Help astronauts assess their own health when real-time support from Earth is unavailable.",
+      "Show organ-specific spaceflight risks on an interactive 3D body map.",
+      "Keep medical guidance available offline through an on-device AI co-pilot and a local sync queue.",
+      "Give commanders, flight surgeons, ground control, and administrators separate mission portals.",
+    ],
+    keyFeatures: [
+      "Daily self-check for blood pressure, blood sugar, temperature, mood, sleep, and hydration.",
+      "Interactive 3D human body map with RIDGE hazard filters and organ-specific guidance.",
+      "Personalized vital monitoring with ECG, heart rate, SpO₂, and HRV.",
+      "Offline AI medical co-pilot with a deterministic fallback when the on-device model cannot load.",
+      "Habitat and routine view with cabin air, radiation, exercise, sleep, and live NOAA space weather.",
+      "Hotline to Earth, offline sync queue, and role portals for crew, oversight, and super admin.",
+    ],
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Three.js",
+      "WebLLM",
+      "Prisma",
+      "PostgreSQL",
+      "NOAA SWPC",
+    ],
+    coverImage: "/images/projects/astromed/screens/01-login.png",
+    projectLogo: "/images/projects/astromed/astromed-logo.png",
+    liveDemoUrl: "https://astro-med-ashy.vercel.app/login",
+    githubUrl: "https://github.com/Planet-Coders/AstroMed",
+    teamName: "Planet Coders",
+    teamMembers: [
+      { name: "Kay Thi Lwin", role: unpublishedRole },
+      { name: "Pwint Wai Wai Tha", role: unpublishedRole },
+      { name: "Ye Min Khant", role: unpublishedRole },
+      { name: "Myo Set Paing", role: unpublishedRole },
+      { name: "Myint Myat Aung", role: unpublishedRole },
+    ],
+    teamNote:
+      "These names appear in public posts about Team Planet Coders and AstroMed. The official Space Apps team page describes a team of five. Individual roles were not published on that page.",
+    screenshots: [
+      {
+        src: "/images/projects/astromed/screens/01-login.png",
+        alt: "AstroMed login landing page with the headline Healthy all the way to Mars",
+        caption: "Live login landing page from astro-med-ashy.vercel.app.",
+      },
+      {
+        src: "/images/projects/astromed/screens/02-signin.png",
+        alt: "AstroMed crew access panel with email and password fields",
+        caption: "Crew sign-in panel. The live demo requires a published demo account.",
+      },
+      {
+        src: "/images/projects/astromed/screens/03-vitals.png",
+        alt: "AstroMed astronaut My vitals console for John with heart rate, SpO2, and ECG",
+        caption: "Astronaut My vitals console after signing in as John.",
+      },
+      {
+        src: "/images/projects/astromed/screens/04-body.png",
+        alt: "AstroMed interactive 3D body map with organ status and RIDGE hazards",
+        caption: "Interactive 3D body map for organ-specific risk assessment.",
+      },
+      {
+        src: "/images/projects/astromed/screens/05-daily.png",
+        alt: "AstroMed daily self-check with guided health readings",
+        caption: "Daily self-check on the astronaut console.",
+      },
+      {
+        src: "/images/projects/astromed/screens/06-habitat.png",
+        alt: "AstroMed habitat and routine page with cabin air, radiation, space weather, exercise, and sleep",
+        caption: "Habitat and routine with cabin conditions and live space weather.",
+      },
+      {
+        src: "/images/projects/astromed/screens/07-oversight.png",
+        alt: "AstroMed flight surgeon crew oversight dashboard for MTV-1",
+        caption: "Flight surgeon oversight portal for the MTV-1 crew.",
+      },
+      {
+        src: "/images/projects/astromed/screens/08-admin.png",
+        alt: "AstroMed super admin console listing mission groups MTV-1, MTV-2, and SIM-1",
+        caption: "Super admin console for mission groups and accounts.",
+      },
+    ],
+    demoVideo: {
+      src: "/media/demos/astromed.mp4",
+      poster: "/images/projects/astromed/screens/03-vitals.png",
+      captions: "/media/demos/astromed.vtt",
+      title: "AstroMed live walkthrough",
+      note: "No team-published demonstration video was found on the live site. This silent walkthrough was recorded from the live AstroMed website after signing in with a demo account.",
+    },
+    demoCredentials: {
+      password: "password",
+      note: "The live AstroMed site requires sign-in. Use any of these published demo accounts. The password for every account is password.",
+      accounts: [
+        { role: "Astronaut", email: "john@aahms.demo" },
+        { role: "Flight Surgeon", email: "surgeon@aahms.demo" },
+        { role: "Mission Commander", email: "vance@aahms.demo" },
+        { role: "Ground Control", email: "ground@aahms.demo" },
+        { role: "Super Admin", email: "admin@aahms.demo" },
+      ],
+    },
+    timeline: [
+      {
+        date: "14 November 2026",
+        title: "Public repository created",
+        detail: "The AstroMed GitHub repository was created on 14 November 2026.",
+      },
+      challengeOpen,
+      {
+        date: "15 November 2026",
+        title: "Challenge build published",
+        detail: "The public repository’s last recorded push during the challenge weekend was on 15 November 2026.",
+      },
+      {
+        date: "19 November 2026",
+        title: "Best Presentation Award",
+        detail:
+          "Kay Thi Lwin and Pwint Wai Wai Tha publicly shared that Team Planet Coders received the Best Presentation Award for AstroMed at the Yangon local event.",
+      },
+      awardDay,
+      {
+        date: "Global judging",
+        title: "Global Nominee",
+        detail:
+          "The official NASA Space Apps Challenge team page lists Planet Coders as a Global Nominee for the 2026 challenge.",
+      },
+      {
+        date: "Live site",
+        title: "Mission console published",
+        detail: "The live demo is published at astro-med-ashy.vercel.app and opens on the login page.",
+      },
+    ],
+    achievement: {
+      title: "Global Nominee and Best Presentation Award",
+      event: "NASA Space Apps Challenge 2026",
+      date: "19 November 2026",
+      confirmed: true,
+      detail:
+        "Team Planet Coders received the Best Presentation Award for AstroMed at NASA Space Apps Challenge Yangon 2026. Kay Thi Lwin and Pwint Wai Wai Tha publicly shared the local award. The Myanmar Space Agency listed Best Presentation Award among the Yangon outstanding awards. The official Space Apps team page lists Planet Coders as a Global Nominee.",
     },
   },
 ];

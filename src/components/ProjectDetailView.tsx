@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, ArrowSquareOut, Trophy } from "@phosphor-icons/r
 import { useLanguage } from "@/components/LanguageProvider";
 import { MediaImage } from "@/components/MediaImage";
 import { Reveal } from "@/components/Reveal";
+import { DemoCredentials } from "@/components/DemoCredentials";
 import { ScreenshotGallery } from "@/components/ScreenshotGallery";
 import { SectionNav } from "@/components/SectionNav";
 import { ShareButton } from "@/components/ShareButton";
@@ -55,7 +56,7 @@ export function ProjectDetailView({ project, previous, next }: { project: Projec
       ) : null}
 
       <div className="container">
-        <SectionNav />
+        <SectionNav hasCredentials={Boolean(localized.demoCredentials)} />
         <header className="detail-hero">
           <div className="detail-title-block">
             <p className={`achievement-kicker caption-1${localized.achievement.confirmed ? " is-award" : ""}`}>
@@ -153,6 +154,15 @@ export function ProjectDetailView({ project, previous, next }: { project: Projec
               <p className="body-7">{t("galleryLead")}</p>
               <ScreenshotGallery screenshots={localized.screenshots} projectTitle={localized.title} />
             </section>
+
+            {localized.demoCredentials ? (
+              <section className="project-section" id="credentials" aria-labelledby="credentials-title">
+                <h2 className="heading-5" id="credentials-title">
+                  {t("credentials")}
+                </h2>
+                <DemoCredentials credentials={localized.demoCredentials} />
+              </section>
+            ) : null}
 
             <section className="project-section" id="demo" aria-labelledby="demo-title">
               <h2 className="heading-5" id="demo-title">
@@ -283,6 +293,16 @@ export function ProjectDetailView({ project, previous, next }: { project: Projec
                 </dd>
               </div>
             </dl>
+
+            {localized.demoCredentials ? (
+              <div className="file-credentials">
+                <p className="caption-4">{t("credentials")}</p>
+                <p className="body-6">{t("credentialsFileNote")}</p>
+                <a className="title-4" href="#credentials">
+                  {t("viewCredentials")}
+                </a>
+              </div>
+            ) : null}
 
             {localized.liveDemoUrl ? (
               <div className="file-actions">
