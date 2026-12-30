@@ -9,6 +9,7 @@
    ========================================================================== */
 
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 108px;
   background: var(--color-surface-primary);
@@ -1047,14 +1048,83 @@ summary::-webkit-details-marker {
 
 /* Mission cards */
 
+.mission-marquee {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  overflow: hidden;
+  padding-block: var(--space-16);
+}
+
+.mission-track {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  will-change: transform;
+  animation: mission-spin 32s linear infinite;
+}
+
+.mission-marquee:hover .mission-track,
+.mission-marquee:focus-within .mission-track {
+  animation-play-state: paused;
+}
+
+.mission-group {
+  display: flex;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  align-items: stretch;
+}
+
+.mission-slide {
+  flex: 0 0 320px;
+  width: 320px;
+  margin-right: 24px;
+  display: flex;
+}
+
+@media (min-width: 768px) {
+  .mission-slide {
+    flex: 0 0 380px;
+    width: 380px;
+    margin-right: 28px;
+  }
+}
+
+@keyframes mission-spin {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mission-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .mission-track {
+    animation: none;
+  }
+}
+
 .mission-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-24);
+  align-items: stretch;
 }
 
 .mission {
-  display: grid;
-  gap: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: var(--space-16);
   padding: var(--space-16);
   border-radius: var(--radius-24);
   transition: border-color var(--duration-300) var(--ease-base), transform var(--duration-500) var(--ease-base);
@@ -1088,9 +1158,15 @@ summary::-webkit-details-marker {
 .mission-body {
   display: flex;
   flex-direction: column;
+  flex: 1;
   align-items: flex-start;
   gap: var(--space-12);
   padding: var(--space-8);
+}
+
+.mission .heading-4 {
+  font-size: 22px;
+  line-height: 28px;
 }
 
 .mission-award {
@@ -1117,7 +1193,8 @@ summary::-webkit-details-marker {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-8);
-  margin-top: var(--space-8);
+  margin-top: auto;
+  padding-top: var(--space-8);
 }
 
 /* Dark band: how it works */
@@ -2254,7 +2331,8 @@ body.image-viewer-open .sticky-demo {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .feature-grid {
+  .feature-grid,
+  .mission-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -2291,18 +2369,12 @@ body.image-viewer-open .sticky-demo {
     gap: var(--space-64);
   }
 
-  .mission {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: var(--space-32);
-    align-items: center;
-  }
-
-  .mission:nth-child(even) .mission-media {
-    order: 2;
+  .mission-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .mission-body {
-    padding: var(--space-16);
+    padding: var(--space-12);
   }
 
   .band-grid {
