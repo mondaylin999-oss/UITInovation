@@ -1,15 +1,20 @@
+"use client";
+
+import { useLanguage } from "@/components/LanguageProvider";
+
 export function GroundTrack() {
+  const { t } = useLanguage();
   return (
     <figure className="track-panel">
       <div className="track-head">
-        <span className="caption-4 mono">Ground track</span>
-        <span className="caption-4 mono">Yangon, Myanmar</span>
+        <span className="caption-4 mono">{t("groundTrack")}</span>
+        <span className="caption-4 mono">{t("yangonMyanmar")}</span>
       </div>
       <svg
         className="track-svg"
         viewBox="0 0 480 360"
         role="img"
-        aria-label="An orbit track that crosses a ground station in Yangon."
+        aria-label={t("groundTrackLabel")}
       >
         <circle className="track-limb" cx="240" cy="560" r="330" strokeWidth="1.25" />
         <path className="track-lat" d="M-20 292 Q 240 214 500 292" strokeWidth="1" />
@@ -23,13 +28,13 @@ export function GroundTrack() {
           <circle className="track-pin-ring" cx="252" cy="128" r="10" strokeWidth="1.25" />
           <circle className="track-pin-dot" cx="252" cy="128" r="4" />
           <text className="track-label" x="270" y="132">
-            Yangon
+            {t("yangon")}
           </text>
         </g>
       </svg>
       <figcaption className="track-foot">
         <span className="caption-5 mono">16.84° N, 96.17° E</span>
-        <span className="caption-5 mono">NASA Space Apps, Yangon</span>
+        <span className="caption-5 mono">{t("nasaSpaceAppsYangon")}</span>
       </figcaption>
     </figure>
   );

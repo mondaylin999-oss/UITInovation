@@ -54,14 +54,14 @@ export function Footer() {
             <a className="title-3" href={`mailto:${site.email}`}>
               {site.email}
             </a>
-            <p className="body-6">{site.address}</p>
+            <p className="body-6">{t("address")}</p>
           </div>
         </div>
 
         <div className="footer-bottom">
           <hr className="rule rule--on-strong" />
           <p className="copyright caption-5 mono">
-            © {new Date().getFullYear()} University of Information Technology
+            © {new Date().getFullYear()} {t("universityName")}
           </p>
         </div>
       </div>

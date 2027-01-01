@@ -163,6 +163,12 @@ export const messages = {
     videoUnsupported: "Your browser does not support the video tag.",
     openSearch: "Open search",
     notFoundSearch: "Search the showcase",
+    address: "Parami Road, Hlaing Campus, Yangon, Myanmar",
+    groundTrack: "Ground track",
+    yangonMyanmar: "Yangon, Myanmar",
+    yangon: "Yangon",
+    groundTrackLabel: "An orbit track that crosses a ground station in Yangon.",
+    nasaSpaceAppsYangon: "NASA Space Apps, Yangon",
   },
   my: {
     skip: "အကြောင်းအရာသို့ ကျော်ရန်",
@@ -324,6 +330,12 @@ export const messages = {
     videoUnsupported: "သင့်ဘရောက်ဇာသည် ဗီဒီယိုကို မပံ့ပိုးပါ။",
     openSearch: "ရှာဖွေမှု ဖွင့်ရန်",
     notFoundSearch: "ပြခန်းကို ရှာရန်",
+    address: "ပရမီလမ်း၊ လှိုင်နယ်မြေ၊ ရန်ကုန်၊ မြန်မာနိုင်ငံ",
+    groundTrack: "မြေပြင် လမ်းကြောင်း",
+    yangonMyanmar: "ရန်ကုန်၊ မြန်မာနိုင်ငံ",
+    yangon: "ရန်ကုန်",
+    groundTrackLabel: "ရန်ကုန်ရှိ မြေပြင်စခန်းကို ဖြတ်သွားသော ပတ်လမ်း။",
+    nasaSpaceAppsYangon: "NASA Space Apps၊ ရန်ကုန်",
   },
 } as const;
 

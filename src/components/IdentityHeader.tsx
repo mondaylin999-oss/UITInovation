@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { site } from "@/lib/site";
 
 export function IdentityHeader() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <div className="identity-header">
@@ -14,8 +14,11 @@ export function IdentityHeader() {
         <Link href="/" className="identity-brand" aria-label={t("uitHome")}>
           <Image src={site.logo} alt="" width={72} height={72} className="identity-logo" loading="eager" />
           <span>
-            <span className="identity-name">{site.university}</span>
-            <span className="identity-name-my">{site.universityMy}</span>
+            {lang === "my" ? (
+              <span className="identity-name-my">{site.universityMy}</span>
+            ) : (
+              <span className="identity-name">{site.university}</span>
+            )}
           </span>
         </Link>
       </div>

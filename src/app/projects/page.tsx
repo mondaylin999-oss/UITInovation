@@ -24,7 +24,7 @@ export default async function ProjectsPage({ searchParams }: ProjectsPageProps) 
     <>
       <ProjectsIntro technology={technology} empty={empty} />
       {empty ? null : (
-        <section className="section section-flush-top" aria-label="Project list">
+        <section className="section section-flush-top">
           <div className="container">
             <Reveal>
               <ProjectGrid projects={matches ?? undefined} />

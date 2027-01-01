@@ -685,7 +685,12 @@ export function localizeProject(project: Project, lang: Lang): Project {
     teamNote: copy.teamNote ?? project.teamNote,
     teamMembers: project.teamMembers?.map((member) => ({
       ...member,
-      role: member.role === "Role not published" ? unpublishedRoleMy : member.role,
+      role:
+        member.role === "Role not published"
+          ? unpublishedRoleMy
+          : member.role === "Team lead"
+            ? "အဖွဲ့ခေါင်းဆောင်"
+            : member.role,
     })),
     screenshots: copy.screenshots,
     demoVideo: {
