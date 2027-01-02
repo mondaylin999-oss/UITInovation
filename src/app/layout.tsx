@@ -9,7 +9,6 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { IdentityHeader } from "@/components/IdentityHeader";
 import { LanguageProvider } from "@/components/LanguageProvider";
-import { NewsTicker } from "@/components/NewsTicker";
 import { SchoolSignature } from "@/components/SchoolSignature";
 import { SearchDialog } from "@/components/SearchDialog";
 import { SkipLink } from "@/components/SkipLink";
@@ -79,7 +78,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <LanguageProvider>
           <SkipLink />
-          <NewsTicker />
           <IdentityHeader />
           <SchoolSignature />
           <Header />
